@@ -97,6 +97,11 @@ footer{border-top:1px solid var(--rule);color:var(--mute);font-size:14px}
 footer p{margin:0 0 8px;max-width:80ch}
 footer .fine{font-size:13px;opacity:.6}
 footer .fine a{font-weight:400}
+footer .report{border:1px solid var(--rule);border-radius:12px;background:var(--soft);padding:16px 18px;margin:16px 0;max-width:80ch}
+footer .report .rt{color:var(--ink);font-weight:600;font-size:15px}
+footer .btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 8px}
+footer a.flag{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}
+footer .report .fine{margin:0}
 @media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.count{margin-left:0;width:100%}.fig{height:300px}}
 @media(prefers-reduced-motion:reduce){.flow{animation:none}}
@@ -310,9 +315,12 @@ document.getElementById("foot").innerHTML =
   `<p>Собрал Alex Zhdankov — из того, что сам читаю и использую в поиске работы. Компании и job boards помогает находить мой open-source проект <a href="https://github.com/ZhdankovAlex/job_hunter" target="_blank" rel="noopener">job_hunter</a>.</p>` +
   `<p>Список бесплатный и останется бесплатным. Делитесь с теми, кто сейчас ищет работу.</p>` +
   `<p>Связаться: <a href="https://www.linkedin.com/in/alex-zhdankov" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/ZhdankovAlex" target="_blank" rel="noopener">GitHub</a></p>` +
-  `<p class="fine">Данные собраны из открытых источников и могут содержать неточности. Если вы представляете компанию и хотите исправить или удалить информацию о ней — напишите мне.</p>` +
-  `<p><strong>Обновлено: ${esc(updated)}.</strong></p>` +
-  `<p>У некоторых компаний не удалось найти отдельную страницу с вакансиями. Ссылки могут устаревать. В таком случае ищите раздел Careers на официальном сайте компании.</p>`;
+  `<div class="report"><p class="rt">Нашли ошибку или знаете, что добавить?</p>` +
+  `<p>Данные собраны из открытых источников, и ссылки со временем устаревают. Если ссылка не открывается или у компании её нет, поищите раздел Careers на официальном сайте компании — и сообщите мне, я поправлю.</p>` +
+  `<p>Представляете компанию и хотите исправить или удалить информацию о ней — тоже напишите. Знаете хорошую доску, канал или компанию — предложите.</p>` +
+  `<p class="btns"><a class="flag" href="https://github.com/ZhdankovAlex/it-jobs-sources/issues/new?title=%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%3A%20&body=%2A%2A%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%B8%D0%BB%D0%B8%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0%3A%2A%2A%0A%0A%2A%2A%D0%A7%D1%82%D0%BE%20%D0%BD%D0%B5%20%D1%82%D0%B0%D0%BA%3A%2A%2A%0A%0A%2A%2A%D0%9A%D0%B0%D0%BA%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%3A%2A%2A%0A" target="_blank" rel="noopener">Сообщить об ошибке</a><a class="flag" href="https://github.com/ZhdankovAlex/it-jobs-sources/issues/new?title=%D0%98%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%3A%20&body=%2A%2A%D0%9D%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3A%2A%2A%0A%0A%2A%2A%D0%A1%D1%81%D1%8B%D0%BB%D0%BA%D0%B0%3A%2A%2A%0A%0A%2A%2A%D0%A7%D0%B5%D0%BC%20%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%B5%D0%BD%3A%2A%2A%0A" target="_blank" rel="noopener">Предложить источник</a></p>` +
+  `<p class="fine">Форма откроется на GitHub, нужен аккаунт. Без аккаунта — напишите в <a href="https://www.linkedin.com/in/alex-zhdankov" target="_blank" rel="noopener">LinkedIn</a>.</p></div>` +
+  `<p><strong>Обновлено: ${esc(updated)}.</strong></p>`;
 }
 </script>
 </body>
