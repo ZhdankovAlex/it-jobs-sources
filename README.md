@@ -153,7 +153,7 @@
 - [MADFIN Tech](https://apply.workable.com/madfintech/) — борд, ▂▄, свежие, en
 - mano.bank
 - [Maroo](https://www.ycombinator.com/companies/maroo/jobs) — RU
-- [Mbanq](https://apply.workable.com/mbanq/) — RU
+- [Mbanq](https://apply.workable.com/mbanq/) — RU, борд
 - [Mediacube](https://mediacube.io/en-AR/vacancies) — RU
 - [Mercury](https://job-boards.greenhouse.io/mercury) — борд, ▂▄▆, свежие, en
 - [Mercuryo](https://mercuryo.bamboohr.com/careers) — RU, борд, ▂▄, en
@@ -391,7 +391,7 @@
 - [MoonPay](https://jobs.lever.co/moonpay) — RU, борд, ▂▄▆, свежие, релокация, en
 - [OKX](https://job-boards.greenhouse.io/okx) — борд, ▂▄▆, свежие, en
 - [OpenZeppelin](https://job-boards.greenhouse.io/openzeppelin) — борд, ▂▄▆, свежие, en
-- [P2P.org](https://apply.workable.com/p2p/) — RU
+- [P2P.org](https://apply.workable.com/p2p/) — RU, борд
 - [Paybis](https://paybis.com/uk/career/) — RU, ▂, en
 - [Phantom](https://jobs.ashbyhq.com/phantom) — борд, ▂▄, свежие, en
 - [Sensorium](https://www.linkedin.com/company/sensoriumxr/jobs/) — RU
@@ -518,7 +518,7 @@
 - Postman
 - [Prefect](https://jobs.ashbyhq.com/prefect) — борд, ▂▄, en
 - ProxySQL
-- [Qdrant](https://apply.workable.com/qdrant/) — RU
+- [Qdrant](https://apply.workable.com/qdrant/) — RU, борд
 - [Railway](https://jobs.ashbyhq.com/railway) — борд, ▂, en
 - [Render](https://jobs.ashbyhq.com/render) — борд, ▂▄▆, свежие, en
 - Replicate
