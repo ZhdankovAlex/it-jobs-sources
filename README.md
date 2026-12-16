@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок — 30, Telegram-каналов — 21, компаний — 1184.
+Досок — 30, Telegram-каналов — 22, компаний — 1184.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -90,6 +90,7 @@
 - [@vibecodingjob](https://t.me/vibecodingjob) — вакансии разработчиков, AI и fullstack, часто удалёнка
 - [@jobscode](https://t.me/jobscode) — вакансии продуктовых и аутсорс-компаний (Evrone и др.), полный текст
 - [@vibejobsru](https://t.me/vibejobsru) — автопостинг с vibejobs.ru: должность, компания, вилка, место; РФ и международные
+- [@opento_cyprus](https://t.me/opento_cyprus) — Кипр, вакансии с релокацией
 
 ## Компании по отраслям
 
