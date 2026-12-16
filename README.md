@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок — 28, Telegram-каналов — 21, компаний — 1184.
+Досок — 30, Telegram-каналов — 21, компаний — 1184.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -44,6 +44,7 @@
 - [Hacker News «Who is hiring?» — ежемесячная ветка](https://news.ycombinator.com/submitted?id=whoishiring)
 - [EU Remote Jobs — удалёнка в Европе; у каждой вакансии список стран, много открытых Сербии](https://euremotejobs.com/)
 - [Jobicy — remote-вакансии с фильтром по регионам (Europe, EMEA), есть открытый API](https://jobicy.com)
+- [RemoteYeah — удалённые вакансии, RSS по стеку](https://remoteyeah.com)
 
 **Русскоязычные (не hh.ru):**
 
@@ -57,6 +58,7 @@
 - [idagent.pro — 333 компании с русскоязычными корнями за рубежом](https://www.idagent.pro/companies)
 - [vibejobs.ru — доска вакансий (разработка, AI), у каждой вакансии формат и локация](https://vibejobs.ru)
 - [flowjob — агрегатор: 390+ источников (Telegram-каналы, доски, карьерные страницы), AI-подбор под анкету, фильтр «RU-команда»; часть вакансий — по подписке](https://flowjob.live/list)
+- [Talnexa — агрегатор 150+ Telegram-каналов и сайтов компаний](https://talnexa.ru)
 
 **Нишевые:**
 
