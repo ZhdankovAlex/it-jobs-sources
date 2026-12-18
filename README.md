@@ -479,7 +479,7 @@
 - [Fireworks AI](https://jobs.ashbyhq.com/fireworks) — борд, ▂▄▆, свежие, релокация, en
 - [Fivetran](https://job-boards.greenhouse.io/fivetran) — борд, ▂▄▆, свежие, en
 - FusionAuth
-- Gcore — RU
+- [Gcore](https://careers.smartrecruiters.com/Gcore) — RU, борд
 - GitHub
 - [GitLab](https://job-boards.greenhouse.io/gitlab) — RU, борд, ▂▄▆, свежие, en
 - [Grafana Labs](https://job-boards.greenhouse.io/grafanalabs) — борд, ▂▄▆, свежие, en
