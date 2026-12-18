@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок — 30, Telegram-каналов — 22, компаний — 1176.
+Досок — 33, Telegram-каналов — 22, компаний — 1176.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -45,6 +45,7 @@
 - [EU Remote Jobs — удалёнка в Европе; у каждой вакансии список стран, много открытых Сербии](https://euremotejobs.com/)
 - [Jobicy — remote-вакансии с фильтром по регионам (Europe, EMEA), есть открытый API](https://jobicy.com)
 - [RemoteYeah — удалённые вакансии, RSS по стеку](https://remoteyeah.com)
+- [Alion — удалённые роли, доступные из конкретной страны (агрегатор ATS, проверка каждые 48 ч)](https://alion.io/remote-jobs/backend-developer/serbia)
 
 **Русскоязычные (не hh.ru):**
 
@@ -66,6 +67,8 @@
 - [Cryptocurrency Jobs — крипто](https://cryptocurrencyjobs.co)
 - [SpinHire — iGaming](https://spinhire.io)
 - [Big Bet Jobs — iGaming](https://bigbetjobs.com)
+- [LetsGo Cyprus — IT-вакансии на Кипре, в том числе с релокацией](https://jobs.letsgo.cy/en/it)
+- [HelloWorld.rs — сербский IT-рынок](https://www.helloworld.rs/oglasi-za-posao/python)
 
 ## Telegram-каналы
 
