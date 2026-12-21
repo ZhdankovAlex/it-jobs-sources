@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок — 35, Telegram-каналов — 22, компаний — 1195.
+Досок — 35, Telegram-каналов — 22, компаний — 1197.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -413,7 +413,7 @@
 - [XProtocol](https://destinyx.com/careers) — RU
 - [Zerion](https://jobs.lever.co/zerion) — RU, борд
 
-### Adtech / martech (33)
+### Adtech / martech (35)
 
 - [Adapty](https://adapty.peopleforce.io/careers) — RU
 - Admitad — RU
@@ -427,6 +427,7 @@
 - [Appodeal](https://job-boards.greenhouse.io/appodeal) — RU, борд, ▂, релокация, en
 - [Braze](https://job-boards.greenhouse.io/braze) — борд, ▂▄▆, свежие, релокация, en
 - [Buffer](https://jobs.ashbyhq.com/buffer) — борд, ▂, en
+- [Carrot quest](https://www.carrotquest.io/vacancy/) — RU
 - [Criteo](https://careers.criteo.com/en/jobs) — RU
 - [Customer.io](https://job-boards.greenhouse.io/customerio) — борд, ▂▄, свежие, en
 - [Disqo](https://jobs.lever.co/disqo) — RU, борд, ▂, en
@@ -435,6 +436,7 @@
 - [Influ2](https://jobs.lever.co/influ2) — RU, борд, ▂▄, свежие, en
 - [Iterable](https://jobs.ashbyhq.com/iterable) — борд, ▂▄▆, свежие, en
 - [Lemon AI](https://www.linkedin.com/company/lemon-ai/jobs/) — RU
+- [Mindbox](https://jobs.mindbox.ru/) — RU
 - [Mixpanel](https://job-boards.greenhouse.io/mixpanel) — борд, ▂▄▆, свежие, en
 - Optimizely
 - [PropellerAds](https://www.linkedin.com/company/propeller-ads-media/jobs/) — RU
