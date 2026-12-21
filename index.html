@@ -129,12 +129,7 @@ footer .report .fine{margin:0}
 
 <section class="band dots" id="companies"><div class="wrap">
 <h2 style="--c:var(--red)"><i></i>Компании по отраслям</h2>
-<dl class="key"><div><dt>Компания</dt><dd><span><span class="tag ru">RU</span>русскоязычные корни или команда</span><span><span class="tag bd">борд</span>ссылка ведёт прямо на список вакансий (Greenhouse, Lever, Ashby…)</span></dd></div><div><dt>Активность</dt><dd><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px"></i></span>высокая</span><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px" class=o></i></span>средняя</span><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px" class=o></i><i style="height:12px" class=o></i></span>низкая</span></dd></div><div><dt>Вакансии</dt><dd><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11"/></svg>свежие — за 14 дней до даты среза</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3z"/></svg>упоминание релокации или визы</span><span><span class="lang">ru en</span>язык вакансий</span></dd></div></dl>
-<p id="coverage"></p>
-<details><summary>Как читать метки</summary>
-<p>Язык оценивается по заголовкам и описаниям. Фильтр «были на русском» также учитывает проверенные вручную примеры. У проверенных вручную примеров название вакансии и дата проверки доступны при наведении на ru. Она могла закрыться.</p>
-<p>Активность оценивается по числу новых вакансий за 30 дней. Если дат мало, учитывается число открытых позиций. Упоминание релокации или визы не гарантирует поддержку переезда.</p>
-<p>Фильтры отбирают компании. У одной компании разные условия могут встречаться в разных вакансиях.</p></details>
+<dl class="key"><div><dt>Компания</dt><dd><span><span class="tag ru">RU</span>русскоязычные корни или команда</span><span><span class="tag bd">борд</span>ссылка ведёт прямо на список вакансий (Greenhouse, Lever, Ashby…)</span></dd></div><div><dt>Активность</dt><dd><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px"></i></span>высокая</span><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px" class=o></i></span>средняя</span><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px" class=o></i><i style="height:12px" class=o></i></span>низкая</span></dd></div><div><dt>Вакансии</dt><dd><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11"/></svg>свежие — за последние 14 дней</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3z"/></svg>упоминание релокации или визы</span><span><span class="lang">ru en</span>язык вакансий</span></dd></div></dl>
 <svg id="snake" class="snake" role="group" aria-label="Отрасль"></svg>
 <div class="ctl">
 <input type="search" id="q" placeholder="Название компании" aria-label="Поиск по названию">
@@ -265,9 +260,6 @@ const drawSnake = () => {
 };
 new ResizeObserver(drawSnake).observe(snake);
 
-const observed = D.co.filter(c => ST[c[0]]?.l).length;
-document.getElementById("coverage").textContent =
-  `Автоматический срез от ${D.snapshot.split("-").reverse().join(".")}. Язык вакансий отмечен у ${observed} из ${D.co.length} компаний. Отсутствие метки может означать, что данных недостаточно.`;
 const RANK = {A: 0, B: 1, C: 2};
 const BOLT = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11"/></svg>', PLANE = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3z"/></svg>';
 const SIG = {A: '<span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px"></i></span>'.replace('aria-hidden="true"', 'title="высокая"'),
@@ -293,7 +285,7 @@ const render = () => {
     const rt = SIG[s.r] || '<span class="nosig"></span>';
     const proof = D.ruExamples?.[c[1]];
     const hint = proof ? esc(`Вакансия на русском «${proof.title}». Проверено ${proof.day.split("-").reverse().join(".")}`) : "";
-    const mk = (s.h ? `<span title="новая вакансия за 14 дней до даты среза">${BOLT}</span>` : "") +
+    const mk = (s.h ? `<span title="новая вакансия за последние 14 дней">${BOLT}</span>` : "") +
       (s.rl ? `<span title="упоминание релокации или визы">${PLANE}</span>` : "") + (s.l ? `<span class="lang"${hint ? ` title="${hint}"` : ""}>${esc(s.l.toLowerCase().replace("/", " "))}</span>` : "");
     const meta = chkNote(c[1]);
     return `<li>${rt}${name}${mk ? ` <span class="mk">${mk}</span>` : ""}${c[3] ? '<span class="tag ru">RU</span>' : ""}${c[4] ? '<span class="tag bd">борд</span>' : ""}` +
