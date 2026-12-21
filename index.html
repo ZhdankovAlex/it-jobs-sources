@@ -119,8 +119,6 @@ footer .report .fine{margin:0}
 <div style="--c:var(--blue)">
 <h2><i></i>Доски и агрегаторы</h2>
 <div id="bl"></div>
-<h2 style="margin-top:2rem"><i></i>Каталоги работодателей (<span id="nd"></span>)</h2>
-<div id="dl"></div>
 </div>
 <div style="--c:var(--green)" id="tg">
 <h2><i></i>Telegram-каналы</h2>
@@ -220,10 +218,10 @@ const linkList = items => '<ul class="ln">' + items.map(b => {
     return `<li><a href="${safe(b.u)}" target="_blank" rel="noopener">${esc(name)}</a>${rest.length ? ` <span>— ${esc(rest.join(" — "))}</span>` : ""}` +
       (note ? ` <span class="chk">· ${note}</span>` : "") + "</li>";
   }).join("") + "</ul>";
+const subsection = (title, items) => `<p class="sub">${title}</p>` + linkList(items);
 document.getElementById("bl").innerHTML = groups.map(([g, t]) =>
-  `<p class="sub">${t}</p>` + linkList(D.boards.filter(b => b.g === g))).join("");
-document.getElementById("nd").textContent = D.directories.length;
-document.getElementById("dl").innerHTML = linkList(D.directories);
+  subsection(t, D.boards.filter(b => b.g === g))).join("") +
+  subsection("Каталоги работодателей", D.directories);
 document.getElementById("tl").innerHTML = D.tg.map(t =>
   `<li><a href="https://t.me/s/${encodeURIComponent(t.c)}" target="_blank" rel="noopener">@${esc(t.c)}</a>${t.d ? ` <span>— ${esc(t.d)}</span>` : ""}</li>`).join("");
 

@@ -68,7 +68,7 @@
 - [LetsGo Cyprus — IT-вакансии на Кипре, в том числе с релокацией](https://jobs.letsgo.cy/en/it)
 - [HelloWorld.rs — сербский IT-рынок](https://www.helloworld.rs/oglasi-za-posao/python)
 
-## Каталоги работодателей
+**Каталоги работодателей:**
 
 - [idagent.pro — 333 компании с русскоязычными корнями за рубежом](https://www.idagent.pro/companies)
 - [Куда податься — 321 карьерная страница компаний из РФ, KZ, UZ и BY с фильтрами](https://n.belov.design/where-to-go)
