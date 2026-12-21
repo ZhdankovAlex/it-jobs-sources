@@ -159,13 +159,13 @@ const day = s => s ? s.slice(8, 10) + "." + s.slice(5, 7) : "";
 // дату у живых ссылок не пишем — её говорит «Обновлено» внизу; отмечаем только ссылки, которые не открылись
 const chkNote = u => { const v = CHK[u]; if (!v || v[1]) return "";
   return `ссылка не открылась ${day(v[0])} — поищите раздел Careers на сайте компании`; };
-const nb = D.boards.length, nt = D.tg.length, nc = D.co.length;
+const nb = D.boards.length + D.directories.length, nt = D.tg.length, nc = D.co.length;
 const label = Object.fromEntries(D.ind.map(i => [i.k, i.l]));
 
 // --- карта: hh.ru и три линии
 const svg = document.getElementById("map");
 const lines = [
-  {n: nb, t: "досок и агрегаторов", r: "boards", c: "var(--blue)", h: "#boards"},
+  {n: nb, t: "источника", r: "boards", c: "var(--blue)", h: "#boards"},
   {n: nt, t: "Telegram-каналов", r: "telegram", c: "var(--green)", h: "#tg"},
   {n: nc, t: "компаний", r: "companies", c: "var(--red)", h: "#companies"},
 ];
