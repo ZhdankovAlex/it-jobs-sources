@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок, агрегаторов и каталогов — 35, Telegram-каналов — 38, компаний — 1253.
+Досок, агрегаторов и каталогов — 60, Telegram-каналов — 40, компаний — 1253.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -28,47 +28,87 @@
 
 ## Доски и агрегаторы
 
-**Международные:**
+**Python и бэкенд:**
+
+- [Brenxor — remote Python](https://brenxor.com/remote-python-developer-jobs)
+- [PyJobs — Python](https://www.pyjobs.com)
+- [Python.org — вакансии на официальном сайте Python, их немного](https://www.python.org/jobs/)
+
+**Международная удалёнка и релокация:**
 
 - [freehire.me — агрегатор с фильтрами (страна, remote, релокация, виза)](https://freehire.me/jobs)
 - [Remote Rocketship](https://www.remoterocketship.com)
 - [Himalayas](https://himalayas.app)
 - [RemoteOK](https://remoteok.com)
 - [We Work Remotely](https://weworkremotely.com)
-- [Arbeitnow — Германия / Европа](https://www.arbeitnow.com)
-- [justjoin.it — Польша](https://justjoin.it)
-- [Sottava — Сербия, Балканы, remote](https://sottava.com)
-- [Brenxor — remote Python](https://brenxor.com/remote-python-developer-jobs)
-- [PyJobs — Python](https://www.pyjobs.com)
 - [Hacker News «Who is hiring?» — ежемесячная ветка](https://news.ycombinator.com/submitted?id=whoishiring)
 - [EU Remote Jobs — удалёнка в Европе; у каждой вакансии список стран, много открытых Сербии](https://euremotejobs.com/)
 - [Jobicy — remote-вакансии с фильтром по регионам (Europe, EMEA), есть открытый API](https://jobicy.com)
 - [RemoteYeah — удалённые вакансии, RSS по стеку](https://remoteyeah.com)
 - [Alion — удалённые роли, доступные из конкретной страны (агрегатор ATS, проверка каждые 48 ч)](https://alion.io/remote-jobs/backend-developer/serbia)
+- [Relocate.me — вакансии с релокацией](https://relocate.me)
 
-**Русскоязычные (не hh.ru):**
+**Отдельные страны:**
+
+- [Arbeitnow — Германия / Европа](https://www.arbeitnow.com)
+- [justjoin.it — Польша](https://justjoin.it)
+- [Sottava — Сербия, Балканы, remote](https://sottava.com)
+- [Astana Hub — вакансии участников казахстанского технопарка](https://astanahub.com/ru/vacancy/)
+- [LetsGo Cyprus — IT-вакансии на Кипре, в том числе с релокацией](https://jobs.letsgo.cy/en/it)
+- [HelloWorld.rs — сербский IT-рынок](https://www.helloworld.rs/oglasi-za-posao/python)
+
+**Стартапы и технологические компании:**
+
+- [Y Combinator — удалённая разработка в стартапах; чтобы откликнуться, нужен аккаунт](https://www.ycombinator.com/jobs/role/software-engineer/remote)
+- [Accel — Nebius, Perplexity, Celonis, Vinted; бывает Сербия](https://jobs.accel.com/jobs?q=python)
+- [General Catalyst — Mistral AI, GitLab, Deel; бывает Сербия](https://jobs.generalcatalyst.com/jobs?q=python)
+- [Insight Partners — Vinted, Veeam, SentinelOne, GitGuardian](https://jobs.insightpartners.com/jobs?q=python)
+- [Khosla Ventures — OpenAI, ClickHouse, Stripe, Lovable; больше США](https://jobs.khoslaventures.com/jobs?q=python)
+- [Techstars — DataCamp, TradingView, Telnyx и много маленьких стартапов](https://jobs.techstars.com/jobs?q=python)
+- [Speedinvest — Европа: Mistral AI, Tide, Taxfix, Bitpanda](https://careers.speedinvest.com/jobs?q=python)
+- [Earlybird — в основном Германия: Aiven, N26, Black Forest Labs](https://jobs.earlybird.com/jobs?q=python)
+- [Point Nine — Европа: Revolut, Clio, Algolia, DocPlanner](https://jobs.pointnine.com/jobs?q=python)
+- [Octopus Ventures — в основном Великобритания: Permutive, Elliptic, Automata](https://talent.octopusventures.com/jobs?q=python)
+- [Antler — молодые стартапы: Lovable, NetBird, Airalo; бывает Сербия](https://careers.antler.co/jobs?q=python)
+- [Entrepreneur First — молодые стартапы: Cleo, PolyAI, Omnea](https://portfolio.joinef.com/jobs?q=python)
+- [imec.istart — молодые стартапы Бельгии](https://jobs.imecistart.com/jobs?q=python)
+
+**Русскоязычные:**
 
 - [Хабр Карьера](https://career.habr.com)
 - [getmatch](https://getmatch.ru)
 - [Hirify](https://hirify.me)
 - [Talanto](https://talanto.work)
 - [HireHi](https://hirehi.ru)
-- [Relocate.me — вакансии с релокацией](https://relocate.me)
 - [vibejobs.ru — доска вакансий (разработка, AI), у каждой вакансии формат и локация](https://vibejobs.ru)
 - [flowjob — агрегатор: 390+ источников (Telegram-каналы, доски, карьерные страницы), AI-подбор под анкету, фильтр «RU-команда»; часть вакансий — по подписке](https://flowjob.live/list)
 - [Talnexa — агрегатор 150+ Telegram-каналов и сайтов компаний](https://talnexa.ru)
-- [Astana Hub — вакансии участников казахстанского технопарка](https://astanahub.com/ru/vacancy/)
 - [TeleOffer — IT-вакансии из Telegram-каналов и чатов в одной ленте, фильтры по стеку, городу и формату](https://teleoffer.app/vacancies)
 
-**Нишевые:**
+**Крипта, Web3 и финтех:**
 
 - [web3.career — крипто](https://web3.career)
 - [web3coverage Jobs — вакансии криптокомпаний с фильтрами по навыкам, странам и зарплате](https://web3coverage.com/jobs)
 - [Cryptocurrency Jobs — крипто](https://cryptocurrencyjobs.co)
+- [FinTech Careers — финтех, форекс и крипта; много Европы и Кипра](https://www.fintechcareers.com/jobs/)
+
+**iGaming и игры:**
+
 - [SpinHire — iGaming](https://spinhire.io)
 - [Big Bet Jobs — iGaming](https://bigbetjobs.com)
-- [LetsGo Cyprus — IT-вакансии на Кипре, в том числе с релокацией](https://jobs.letsgo.cy/en/it)
-- [HelloWorld.rs — сербский IT-рынок](https://www.helloworld.rs/oglasi-za-posao/python)
+- [Games Jobs Direct — разработка игр](https://www.gamesjobsdirect.com/)
+
+**Другие отрасли:**
+
+- [Climate Change Careers — климат и энергетика](https://www.climatechangecareers.com/jobs/)
+- [Space-Careers — космос, раздел разработки ПО](https://www.space-careers.com/jobs/space_software_engineer)
+- [Digital Health Jobs — медицина](https://digital-health-jobs.com/)
+- [MobilityJobs — транспорт и робототехника](https://mobilityjobs.com/)
+- [Motion Ventures — морские перевозки и логистика](https://jobs.motion.vc/jobs)
+- [Travel Tech Essentialist — путешествия: Airbnb, Expedia, Navan](https://jobs.traveltechessentialist.com/jobs)
+- [HotelTechJobs — софт для отелей и ресторанов, удалёнка](https://hoteltechjobs.com/remote/)
+- [Pi Labs — недвижимость, в основном Великобритания и Европа](https://jobs.pilabs.vc/jobs)
+- [Fifth Wall — недвижимость и строительство, больше США](https://jobs.fifthwall.com/jobs)
 
 **Каталоги работодателей:**
 
@@ -125,6 +165,7 @@
 - [@IT_iGaming](https://t.me/IT_iGaming) — IT, AI, BI в iGaming (LENKEP)
 - [@igaming_work](https://t.me/igaming_work) — iGaming: маркетинг, продажи, продукт, иногда разработка; около 18 постов в день, роли повторяются
 - [@opento_igaming](https://t.me/opento_igaming) — iGaming: медиабаинг, SEO, affiliate, менеджеры; разработки почти нет
+- [@igaming_lenkep](https://t.me/igaming_lenkep) — iGaming: Сербия и удалёнка (LENKEP); часть постов общая с @youritjob и @IT_iGaming
 
 **Каналы работодателей:**
 
@@ -138,6 +179,7 @@
 - [@jtbl_vacancy](https://t.me/jtbl_vacancy) — Jobs to be Loved: IT и Digital — РФ, СНГ, удалёнка
 - [@vibejobsru](https://t.me/vibejobsru) — автопостинг с vibejobs.ru: должность, компания, вилка, место; РФ и международные
 - [@Jobs_for_IT](https://t.me/Jobs_for_IT) — IT-вакансии с прямыми контактами рекрутеров
+- [@ITjobsFeed](https://t.me/ITjobsFeed) — собирает вакансии из десятков IT-каналов, источник указан; около 45 постов в день, много РФ
 
 ## Компании по отраслям
 
