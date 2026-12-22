@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок, агрегаторов и каталогов — 34, Telegram-каналов — 23, компаний — 1253.
+Досок, агрегаторов и каталогов — 34, Telegram-каналов — 31, компаний — 1253.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -99,6 +99,14 @@
 - [@vibejobsru](https://t.me/vibejobsru) — автопостинг с vibejobs.ru: должность, компания, вилка, место; РФ и международные
 - [@opento_cyprus](https://t.me/opento_cyprus) — Кипр, вакансии с релокацией
 - [@forpython](https://t.me/forpython) — Python-вакансии от GeekJob: удалёнка, офис и релокация, со ссылкой на оригинал
+- [@job_web3](https://t.me/job_web3) — Web3 и крипта: разработка, продукт, аналитика; в основном удалёнка в зарубежных компаниях
+- [@cryptoheadhunter](https://t.me/cryptoheadhunter) — крипта и финтех: разработка, маркетинг, поддержка; много удалёнки
+- [@workingincrypto](https://t.me/workingincrypto) — крипта и финтех, часть вакансий общая с @cryptoheadhunter
+- [@igaming_work](https://t.me/igaming_work) — iGaming: маркетинг, продажи, продукт, иногда разработка; около 18 постов в день, роли повторяются
+- [@opento_igaming](https://t.me/opento_igaming) — iGaming: медиабаинг, SEO, affiliate, менеджеры; разработки почти нет
+- [@paymentcardjobs](https://t.me/paymentcardjobs) — платежи и финтех: комплаенс, продажи, руководители; разработка редко
+- [@betboom_career](https://t.me/betboom_career) — канал компании BetBoom: вакансии и новости, несколько постов в месяц
+- [@hr1win](https://t.me/hr1win) — канал компании 1win: вакансии с подробностями на telegra.ph
 
 ## Компании по отраслям
 
