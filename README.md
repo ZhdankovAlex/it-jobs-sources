@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок, агрегаторов и каталогов — 34, Telegram-каналов — 31, компаний — 1253.
+Досок, агрегаторов и каталогов — 35, Telegram-каналов — 38, компаний — 1253.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -63,6 +63,7 @@
 **Нишевые:**
 
 - [web3.career — крипто](https://web3.career)
+- [web3coverage Jobs — вакансии криптокомпаний с фильтрами по навыкам, странам и зарплате](https://web3coverage.com/jobs)
 - [Cryptocurrency Jobs — крипто](https://cryptocurrencyjobs.co)
 - [SpinHire — iGaming](https://spinhire.io)
 - [Big Bet Jobs — iGaming](https://bigbetjobs.com)
@@ -76,37 +77,67 @@
 
 ## Telegram-каналы
 
-- [@youritjob](https://t.me/youritjob) — IT-вакансии в Сербии и на удалёнке (LENKEP)
-- [@af_job_board](https://t.me/af_job_board) — AgileFluent: удалёнка, релокация, компании с русскоязычными корнями
-- [@IT_iGaming](https://t.me/IT_iGaming) — IT, AI, BI в iGaming (LENKEP)
-- [@choicy_work](https://t.me/choicy_work) — глобальный рынок: стартапы, удалёнка, IT и Digital
-- [@JobOfferInside](https://t.me/JobOfferInside) — Offer Inside: международные компании с русскоязычными фаундерами и командами
+**Python и бэкенд:**
+
+- [@forpython](https://t.me/forpython) — Python-вакансии от GeekJob: удалёнка, офис и релокация, со ссылкой на оригинал
 - [@pythonrabota](https://t.me/pythonrabota) — Python, в основном РФ, контакты HR напрямую
 - [@job_python](https://t.me/job_python) — Python, РФ: вакансии и стажировки
-- [@habr_career](https://t.me/habr_career) — Хабр Карьера: подборки вакансий и статьи
-- [@career_sports](https://t.me/career_sports) — вакансии Sports.ru
-- [@zarubezhom_jobs](https://t.me/zarubezhom_jobs) — Connectable Jobs: 450+ зарубежных компаний с русскоязычными командами
-- [@relocatesme](https://t.me/relocatesme) — вакансии с переездом, контакты HR в Telegram
-- [@jtbl_vacancy](https://t.me/jtbl_vacancy) — Jobs to be Loved: IT и Digital — РФ, СНГ, удалёнка
-- [@hiddengurus](https://t.me/hiddengurus) — удалёнка по всему миру
+- [@remote_python_jobs](https://t.me/remote_python_jobs) — удалённые Python-вакансии с указанием стран и уровня
+- [@pydevjob](https://t.me/pydevjob) — Python-вакансии с кратким описанием задач и условий
+- [@python_vakansii_jobs](https://t.me/python_vakansii_jobs) — Python, Django и FastAPI, в том числе в финтехе
+
+**Разработка и AI:**
+
 - [@dev_connectablejobs](https://t.me/dev_connectablejobs) — Connectable Jobs: разработка и ML
 - [@opento_dev](https://t.me/opento_dev) — разработка, только вне РФ и РБ
-- [@cyithr](https://t.me/cyithr) — IT-компании Кипра: офис и удалёнка
-- [@jobs404](https://t.me/jobs404) — удалёнка, Сербия и релокация; зарубежные компании с русскоязычными командами
-- [@deffic_vacancies](https://t.me/deffic_vacancies) — вакансии от рекрутеров, много senior и релокации, свободный формат
 - [@vibecodingjob](https://t.me/vibecodingjob) — вакансии разработчиков, AI и fullstack, часто удалёнка
 - [@jobscode](https://t.me/jobscode) — вакансии продуктовых и аутсорс-компаний (Evrone и др.), полный текст
-- [@vibejobsru](https://t.me/vibejobsru) — автопостинг с vibejobs.ru: должность, компания, вилка, место; РФ и международные
+
+**Международная удалёнка и релокация:**
+
+- [@af_job_board](https://t.me/af_job_board) — AgileFluent: удалёнка, релокация, компании с русскоязычными корнями
+- [@choicy_work](https://t.me/choicy_work) — глобальный рынок: стартапы, удалёнка, IT и Digital
+- [@JobOfferInside](https://t.me/JobOfferInside) — Offer Inside: международные компании с русскоязычными фаундерами и командами
+- [@zarubezhom_jobs](https://t.me/zarubezhom_jobs) — Connectable Jobs: 450+ зарубежных компаний с русскоязычными командами
+- [@relocatesme](https://t.me/relocatesme) — вакансии с переездом, контакты HR в Telegram
+- [@hiddengurus](https://t.me/hiddengurus) — удалёнка по всему миру
+- [@deffic_vacancies](https://t.me/deffic_vacancies) — вакансии от рекрутеров, много senior и релокации, свободный формат
+- [@Remoteit](https://t.me/Remoteit) — удалённая работа в IT с указанием региона
+- [@Relocats](https://t.me/Relocats) — международные вакансии с релокацией и удалёнкой
+- [@young_relocate](https://t.me/young_relocate) — зарубежные компании и условия переезда
+
+**Сербия и Кипр:**
+
+- [@youritjob](https://t.me/youritjob) — IT-вакансии в Сербии и на удалёнке (LENKEP)
+- [@jobs404](https://t.me/jobs404) — удалёнка, Сербия и релокация; зарубежные компании с русскоязычными командами
+- [@cyithr](https://t.me/cyithr) — IT-компании Кипра: офис и удалёнка
 - [@opento_cyprus](https://t.me/opento_cyprus) — Кипр, вакансии с релокацией
-- [@forpython](https://t.me/forpython) — Python-вакансии от GeekJob: удалёнка, офис и релокация, со ссылкой на оригинал
+
+**Крипта, Web3 и платежи:**
+
 - [@job_web3](https://t.me/job_web3) — Web3 и крипта: разработка, продукт, аналитика; в основном удалёнка в зарубежных компаниях
 - [@cryptoheadhunter](https://t.me/cryptoheadhunter) — крипта и финтех: разработка, маркетинг, поддержка; много удалёнки
 - [@workingincrypto](https://t.me/workingincrypto) — крипта и финтех, часть вакансий общая с @cryptoheadhunter
+- [@paymentcardjobs](https://t.me/paymentcardjobs) — платежи и финтех: комплаенс, продажи, руководители; разработка редко
+
+**iGaming и беттинг:**
+
+- [@IT_iGaming](https://t.me/IT_iGaming) — IT, AI, BI в iGaming (LENKEP)
 - [@igaming_work](https://t.me/igaming_work) — iGaming: маркетинг, продажи, продукт, иногда разработка; около 18 постов в день, роли повторяются
 - [@opento_igaming](https://t.me/opento_igaming) — iGaming: медиабаинг, SEO, affiliate, менеджеры; разработки почти нет
-- [@paymentcardjobs](https://t.me/paymentcardjobs) — платежи и финтех: комплаенс, продажи, руководители; разработка редко
+
+**Каналы работодателей:**
+
 - [@betboom_career](https://t.me/betboom_career) — канал компании BetBoom: вакансии и новости, несколько постов в месяц
 - [@hr1win](https://t.me/hr1win) — канал компании 1win: вакансии с подробностями на telegra.ph
+- [@career_sports](https://t.me/career_sports) — вакансии Sports.ru
+
+**Общие IT-вакансии:**
+
+- [@habr_career](https://t.me/habr_career) — Хабр Карьера: подборки вакансий и статьи
+- [@jtbl_vacancy](https://t.me/jtbl_vacancy) — Jobs to be Loved: IT и Digital — РФ, СНГ, удалёнка
+- [@vibejobsru](https://t.me/vibejobsru) — автопостинг с vibejobs.ru: должность, компания, вилка, место; РФ и международные
+- [@Jobs_for_IT](https://t.me/Jobs_for_IT) — IT-вакансии с прямыми контактами рекрутеров
 
 ## Компании по отраслям
 
