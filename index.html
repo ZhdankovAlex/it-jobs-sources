@@ -8,11 +8,11 @@
 <style>
 /* VOICE everyday reference, calm and useful, for tired job seekers
    IDEA a git graph: from main (hh.ru) three branches leave — boards, telegram, companies
-   PICTURE branches with commit dots and ref labels at the tips; industries are commits on the companies branch (a snake that wraps)
+   PICTURE branches with commit dots and ref labels at the tips; industries are expandable groups
    COLOUR job-hunter palette (web/static/tokens.css): graphite dark by default, light by data-theme=light;
           a colour means a source type only: boards green, Telegram amber, companies violet; filters and tags inside companies are violet or neutral
    TYPE system-ui, bold 700 display; mono for counts and ref labels
-   LAYOUT title over full-width graph; boards | telegram in two columns; companies with commit snake, pill filters and grid; phone stacks */
+   LAYOUT title over full-width graph; three collapsible branches with sticky subgroup headings */
 :root{color-scheme:dark;--bg:light-dark(#f6f7f9,#101114);--ink:light-dark(#18202b,#f1f2f4);--mute:light-dark(#5d6878,#a3aab6);--rule:light-dark(#e3e7ed,#2b3038);--soft:light-dark(#fff,#15171b);--red:light-dark(#5f4bdb,#8b7cf6);--blue:light-dark(#047857,#34d399);--green:light-dark(#b45309,#fbbf24);--amber:light-dark(#b45309,#fbbf24)}
 :root{--accent-soft:light-dark(rgba(95,75,219,.12),rgba(139,124,246,.16));--chip:light-dark(#eef1f5,#20242b);--mono:ui-monospace,"JetBrains Mono",Consolas,monospace;--dot:light-dark(rgba(24,32,43,.08),rgba(241,242,244,.07))}
 :root[data-theme=light]{color-scheme:light}
@@ -22,10 +22,30 @@ html{scroll-padding-top:16px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
 a{color:inherit}
 .band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
+.wrap{max-width:920px;margin:0 auto}
 .dots{background-image:radial-gradient(var(--dot) 1px,transparent 1.2px);background-size:22px 22px}
-.flow{stroke-dasharray:2 10;animation:flow 1.2s linear infinite}
-@keyframes flow{to{stroke-dashoffset:-24}}
+#map .branch{transition:opacity .25s}
+#map:has(.branch:is(:hover,:focus-within)) .branch:not(:hover,:focus-within){opacity:.35}
+.branch:is(:hover,:focus-within) .edge,.branch .st,.spark{filter:drop-shadow(0 0 5px currentColor)}
+.spark,.ring{pointer-events:none;opacity:0}
+@media(prefers-reduced-motion:no-preference){
+  .edge{stroke-dasharray:100 100;animation:grow .85s ease-out var(--delay) backwards}
+  .branch a,.commit{animation:rise .4s ease-out calc(var(--delay) + .55s) backwards}
+  .spark{animation:send 5s ease-in-out var(--pulse) infinite}
+  .ring{animation:ping 5s linear var(--pulse) infinite}
+}
+@keyframes grow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes rise{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+@keyframes send{
+  0%{stroke-dashoffset:15;opacity:0}
+  6%,32%{opacity:1}
+  35%,100%{stroke-dashoffset:-100;opacity:0}
+}
+@keyframes ping{
+  0%,30%{opacity:0;r:9px}
+  34%{opacity:.85;r:10px}
+  48%,100%{opacity:0;r:25px}
+}
 h1{font-weight:700;font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance;max-width:18ch}
 h2{font-weight:700;font-size:26px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px;display:flex;align-items:center;gap:12px}
 h2 i{flex:none;width:26px;height:26px;border-radius:50%;border:6px solid var(--c);background:var(--bg)}
@@ -36,21 +56,12 @@ svg text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;paint-
 .fig a{cursor:pointer}
 .fig a:hover circle.st,.fig a:focus circle.st{r:12}
 .fig a:focus-visible{outline:none}
-.cols{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.sub{font-weight:600;font-size:14px;color:var(--mute);margin:18px 0 6px}
 ul.ln{list-style:none;margin:0;padding:0 0 0 13px;border-left:6px solid var(--c)}
 ul.ln li{position:relative;padding:5px 0 5px 18px}
 ul.ln li::before{content:"";position:absolute;left:-22px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--c)}
 ul.ln a{font-weight:600;text-decoration:none}
 ul.ln a:hover{text-decoration:underline}
 ul.ln span{color:var(--mute)}
-.snake{display:block;width:100%;margin:6px 0 4px;overflow:visible}
-.snake .cm{cursor:pointer;outline:none}
-.snake text{paint-order:stroke}
-.snake .l{font-size:13px;font-weight:600;fill:var(--ink)}
-.snake .n{font-size:12px;fill:var(--mute);font-family:var(--mono)}
-.snake .cm:hover .l,.snake .cm[aria-pressed=true] .l{fill:var(--red)}
-.snake .cm:focus-visible .hit{stroke:var(--red);stroke-width:2}
 .hint{color:var(--mute);margin:8px 0 0}
 .ref{font-family:var(--mono);font-size:13px;padding:1px 9px;border-radius:999px;border:1.5px solid currentColor;white-space:nowrap}
 .ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 18px}
@@ -102,9 +113,106 @@ footer .report .rt{color:var(--ink);font-weight:600;font-size:15px}
 footer .btns{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 8px}
 footer a.flag{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}
 footer .report .fine{margin:0}
-@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.count{margin-left:0;width:100%}.fig{height:300px}}
-@media(prefers-reduced-motion:reduce){.flow{animation:none}}
+
+.tree summary{cursor:pointer;display:flex;align-items:center;gap:12px;list-style:none;position:relative;padding:12px 4px 12px 0}
+.tree summary::-webkit-details-marker{display:none}
+.tree summary:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+.tree summary:after{content:"";height:8px;width:8px;flex:none;border:solid var(--mute);border-width:0 2px 2px 0;transform:rotate(-45deg);margin:0 8px 0 3px}
+.tree details[open]>summary:after{transform:rotate(45deg);border-color:var(--c)}
+.tree h2{font-size:clamp(18px,2.1vw,25px);margin:0}
+.tree h2 i{position:relative;background:var(--soft);border-width:5px;width:24px;height:24px}
+.tree summary b{margin-left:auto;color:var(--c);font:600 14px var(--mono)}
+.tree .group{position:relative;margin-left:9px;border-left:2px solid var(--rule);padding-left:23px}
+.tree .group>summary{font-size:15px;font-weight:550;line-height:1.35;min-height:48px;border-bottom:1px solid var(--rule)}
+.tree .group>summary:before{content:"";box-sizing:border-box;position:absolute;left:-30px;width:12px;height:12px;background:var(--soft);border:3px solid var(--c);border-radius:50%}
+.tree .group[open]>summary:before{background:var(--c);box-shadow:0 0 12px color-mix(in srgb,var(--c) 60%,transparent)}
+.tree .group[open]>summary,.tree summary:hover{color:var(--c)}
+.tree .group b{font-size:13px;color:var(--mute)}
+.tree .ln{padding:6px 0 10px 14px;border:0;position:relative;font-size:15px;overflow-wrap:anywhere}
+.tree .ln:before{content:"";position:absolute;left:-25px;top:-1px;width:38px;height:calc(100% - 10px);border:2px solid var(--c);border-bottom:0;border-left:0;border-radius:0 18px 0 0;mask-image:linear-gradient(#000 75%,transparent);pointer-events:none}
+.tree .ln li:before{left:-5px;width:8px;height:8px}
+#boards .tree p{font-size:13px;color:var(--mute);margin:12px 0 0 36px}
+
+@media(prefers-reduced-motion:no-preference){
+ .tree summary:after{transition:transform .24s}
+ .tree details::details-content{display:block;overflow:clip;transition:height .32s ease,content-visibility .32s allow-discrete;interpolate-size:allow-keywords;height:0}
+ .tree details[open]::details-content{height:auto}
+ .tree .root[open] .group>summary:before,.tree .group[open] .ln li{animation:unfold .32s ease-out backwards;animation-delay:calc(var(--i) * 30ms)}
+ .tree .group[open]>summary:before{animation:commitPulse .65s ease-out}
+ .tree .group[open] .ln:before{animation:trace .45s ease-out}
+ .tree .root[open] h2 i,#companies:target h2 i{animation:commitPulse .65s ease-out}
+}
+@keyframes unfold{from{opacity:0;transform:translateY(-5px)}}
+@keyframes trace{from{clip-path:inset(0 0 100%)}to{clip-path:inset(0)}}
+@keyframes commitPulse{from{box-shadow:0 0 0 0 var(--c)}to{box-shadow:0 0 0 13px transparent}}
+
+header.band{padding-block:28px 8px}
+h1{max-width:100%;font-size:clamp(30px,3.4vw,44px)}
+.lead{max-width:none;font-size:15px}
+.by{margin-top:6px}
+.fig{height:clamp(240px,26vh,270px);margin-top:4px}
+#boards,#companies{padding-block:0;background:var(--soft)}
+#tg,#companies .wrap{border-top:1px solid var(--rule)}
+.tree .root[open]{padding-bottom:16px}
+.tree h2{font-size:clamp(17px,1.7vw,22px)}
+.tree h2 i{width:20px;height:20px;border-width:4px}
+.tree .root[open]>summary h2{color:var(--c)}
+.companyBody{padding-block:10px}
+footer.band{padding-block:16px}
+footer .report{margin:0 0 20px;max-width:none;border-color:var(--rule)}
+footer .report .rt{margin:0;font-size:17px}
+footer .report .btns{margin:8px 0}
+footer .report p{max-width:none}
+@media(min-width:950px){
+ footer .report{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:14px}
+ footer .report .btns{grid-area:1/2/3/3;margin:0}
+ footer .report .fine{grid-area:2/1}
+}
+@media(max-width:625px){
+ header.band{padding-top:16px}
+ .fig{height:240px}
+ .lead{font-size:14px;line-height:1.4}
+ .by{font-size:12px}
+ .tree h2{gap:8px}
+ footer .report{padding:12px}
+ footer .report .rt{font-size:15px}
+ footer .report a.flag{font-size:13px;padding:6px 9px}
+}
+@media(max-width:370px){.tree h2{font-size:15px}.tree summary b{font-size:12px}}
+
+.tree .root>summary{padding-inline:0;min-height:54px}
+.tree .root>summary b{margin:0;flex:none;font-size:14px;letter-spacing:.01em}
+.tree .root>summary:after{margin-left:auto}
+.tree .root>summary h2{font-size:20px}
+.tree .group>summary b{margin-left:0}
+.tree .group>summary:after{margin-left:auto}
+.tree .group>summary{gap:10px}
+h1{font-size:clamp(30px,4.2vw,42px)}
+.lead{text-wrap:pretty}
+footer.band{padding-top:0}
+footer .report{background:none;border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:20px 0;margin-bottom:16px}
+footer .report .fine{opacity:1}
+footer p{max-width:none;text-wrap:pretty}
+footer .btns a{white-space:nowrap}
+@media(max-width:1000px){footer .report{display:block}}
+@media(max-width:625px){
+ header.band{padding-top:16px}
+ .tree .root>summary h2{font-size:16px}
+ .tree .root>summary b{font-size:12px}
+ .tree .root>summary{min-height:48px}
+ footer .report{padding:14px 0}
+}
+@media(max-width:365px){
+ .tree .root>summary h2{font-size:14px}
+ .tree .root>summary{gap:5px}
+ .tree h2 i{width:16px;height:16px}
+}
+#cl .grid{margin:0;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
+.tree details.group[open]>summary{position:sticky;top:0;z-index:2;background:var(--soft);box-shadow:0 5px 12px -9px #0009}
+.tree .group a{scroll-margin-top:88px}
+.tree details.group[open]>summary:after{transform:rotate(225deg)}
+@media(prefers-reduced-motion:no-preference){#cl .group[open] .grid li{animation:unfold .28s backwards}}
 </style>
 </head>
 <body>
@@ -112,40 +220,39 @@ footer .report .fine{margin:0}
 <h1>Где искать работу в IT, кроме hh.ru</h1>
 <p class="lead" id="lead">Доски, Telegram-каналы и компании со ссылками прямо на их вакансии. Уклон — backend и Python, remote, релокация и компании с русскоязычными корнями за пределами РФ, но большая часть подойдёт любой роли.</p>
 <p class="by">Автор — <a href="https://github.com/ZhdankovAlex" target="_blank" rel="noopener">Alex Zhdankov</a> · бесплатно и без регистрации</p>
-<div class="fig"><svg id="map" role="img" aria-label="Схема: от ветки main (hh.ru) отходят три ветки — доски, Telegram-каналы и компании"></svg></div>
+<div class="fig"><svg id="map" role="group" aria-label="Схема: от ветки main (hh.ru) отходят три ветки — доски, Telegram-каналы и компании"></svg></div>
 </div></header>
 
-<section class="band" style="background:var(--soft)" id="boards"><div class="wrap cols">
+<section class="band" style="background:var(--soft)" id="boards"><div class="wrap tree">
 <div style="--c:var(--blue)">
-<h2><i></i>Доски и агрегаторы</h2>
-<div id="bl"></div>
+<details class="root"><summary><h2><i></i>Доски и агрегаторы</h2><b id="bn"></b></summary>
+<div id="bl"></div></details>
 </div>
 <div style="--c:var(--green)" id="tg">
-<h2><i></i>Telegram-каналы</h2>
-<p>Каналы открываются в браузере без приложения.</p>
-<div id="tl"></div>
+<details class="root"><summary><h2><i></i>Telegram-каналы</h2><b id="tn"></b></summary>
+<div id="tl"></div><p>Каналы открываются в браузере без приложения.</p></details>
 </div>
 </div></section>
 
-<section class="band dots" id="companies"><div class="wrap">
-<h2 style="--c:var(--red)"><i></i>Компании по отраслям</h2>
+<section class="band tree" id="companies" style="--c:var(--red)"><div class="wrap">
+<details class="root"><summary><h2><i></i>Компании по отраслям</h2><b id="cn"></b></summary>
+<div class="companyBody">
 <dl class="key"><div><dt>Компания</dt><dd><span><span class="tag ru">RU</span>русскоязычные корни или команда</span><span><span class="tag bd">борд</span>ссылка ведёт прямо на список вакансий (Greenhouse, Lever, Ashby…)</span></dd></div><div><dt>Активность</dt><dd><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px"></i></span>высокая</span><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px" class=o></i></span>средняя</span><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px" class=o></i><i style="height:12px" class=o></i></span>низкая</span></dd></div><div><dt>Вакансии</dt><dd><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11"/></svg>свежие — за последние 14 дней</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3z"/></svg>упоминание релокации или визы</span><span><span class="lang">ru en</span>язык вакансий</span></dd></div></dl>
-<svg id="snake" class="snake" role="group" aria-label="Отрасль"></svg>
+
 <div class="ctl">
-<input type="search" id="q" placeholder="Название компании" aria-label="Поиск по названию">
+<input type="search" id="q" placeholder="Поиск по всем отраслям" aria-label="Поиск по названию">
 <button type="button" class="flag" id="fru" aria-pressed="false">RU-корни или команда</button>
 <button type="button" class="flag" id="fbd" aria-pressed="false">есть борд</button>
 <button type="button" class="flag" data-f="h" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11"/></svg>свежие</button>
 <button type="button" class="flag" data-f="rl" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3z"/></svg>упоминание релокации</button>
 <button type="button" class="flag" data-f="rul" aria-pressed="false"><span class="lang">ru</span>&nbsp;были на русском</button>
 <button type="button" class="flag" data-f="sort" aria-pressed="false"><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px"></i></span>сначала активные</button>
-<button type="button" class="flag" id="find" aria-pressed="true" hidden></button>
 <button type="button" class="flag" id="reset">сбросить</button>
 <span class="count" id="cnt"></span>
 </div>
-<ul class="grid" id="cl"></ul>
+<div id="cl"></div>
 <p class="empty" id="none" hidden>Ничего не нашлось. Попробуйте другую отрасль или снимите фильтры.</p>
-</div></section>
+</div></details></div></section>
 
 <footer class="band"><div class="wrap" id="foot"></div></footer>
 
@@ -160,7 +267,6 @@ const day = s => s ? s.slice(8, 10) + "." + s.slice(5, 7) : "";
 const chkNote = u => { const v = CHK[u]; if (!v || v[1]) return "";
   return `ссылка не открылась ${day(v[0])} — поищите раздел Careers на сайте компании`; };
 const nb = D.boards.length + D.directories.length, nt = D.tg.length, nc = D.co.length;
-const label = Object.fromEntries(D.ind.map(i => [i.k, i.l]));
 
 // --- карта: hh.ru и три линии
 const svg = document.getElementById("map");
@@ -173,37 +279,44 @@ const pw = s => s.length * 7.8 + 20;
 const pill = (x, y, s, c, mid) => { const w = pw(s), x0 = mid ? x - w / 2 : x;
   return `<rect x="${x0}" y="${y - 12}" width="${w}" height="24" rx="12" fill="var(--bg)" stroke="${c}" stroke-width="1.5"/>` +
     `<text x="${x0 + w / 2}" y="${y + 5}" text-anchor="middle" font-size="13" fill="${c}" style="font-family:var(--mono);stroke:none">${s}</text>`; };
+const branch = (l, i, d, x, y) => `
+  <g class="branch" style="color:${l.c};--delay:${i * .16}s;--pulse:${.9 + i * 1.48}s">
+    <g fill="none" stroke="currentColor" stroke-linecap="round">
+      <path d="${d}" stroke="transparent" stroke-width="22"/>
+      <path class="edge" pathLength="100" d="${d}" stroke-width="3"/>
+      <path class="spark" pathLength="100" d="${d}" stroke-width="6" stroke-dasharray="10 120"/>
+      <path class="spark" pathLength="100" d="${d}" stroke="white" stroke-linecap="butt" stroke-width="4" stroke-dasharray="0 9 1 120"/>
+      <circle class="ring" cx="${x}" cy="${y}" r="10" stroke-width="2"/>
+    </g>`;
 const draw = () => {
   const W = svg.clientWidth, H = svg.clientHeight;
   if (!W || !H) return;
   const narrow = W < 560;
   let out = "";
   if (narrow) {  // телефон: main вертикально слева, ветки уходят вправо
-    const sx = 22, sy = 26, x = 96;
+    const sx = 10, sy = 22, x = Math.max(48, W - 226);
     out += pill(sx + 22, sy, "main · hh.ru", "var(--mute)");
     lines.forEach((l, i) => {
-      const y = 92 + i * ((H - 120) / 2), d = `M${sx} ${sy} L${sx} ${y - 30} Q${sx} ${y} ${sx + 30} ${y} L${x} ${y}`;
-      out += `<path d="${d}" fill="none" stroke="${l.c}" stroke-width="5" stroke-linecap="round"/>`;
-      out += `<path class="flow" d="${d}" fill="none" stroke="var(--bg)" stroke-width="1.5"/>`;
+      const y = 74 + i * ((H - 106) / 2), d = `M${sx} ${sy} L${sx} ${y - 30} Q${sx} ${y} ${sx + 30} ${y} L${x} ${y}`;
+      out += branch(l, i, d, x, y);
       out += `<a href="${l.h}" aria-label="${l.n} ${l.t}"><circle class="st" cx="${x}" cy="${y}" r="9" fill="${l.c}"/>` + pill(x + 18, y - 14, l.r, l.c) +
-        `<text x="${x + 18}" y="${y + 26}" font-size="30" font-weight="700" fill="${l.c}" style="font-family:var(--mono)">${l.n}</text>` +
-        `<text x="${x + 24 + String(l.n).length * 18}" y="${y + 22}" font-size="15" fill="var(--mute)">${l.t}</text></a>`;
+        `<text x="${W - 3}" text-anchor="end" y="${y + 10}" font-size="29" font-weight="700" fill="${l.c}" style="font-family:var(--mono)">${l.n}</text>` +
+        `<text x="${x + 18}" y="${y + 18}" font-size="14" fill="var(--mute)">${l.t}</text></a></g>`;
     });
     out += `<circle cx="${sx}" cy="${sy}" r="8" fill="var(--mute)"/>`;
   } else {
-    const sx = 40, sy = H / 2, fx = Math.min(W * 0.2, 230), tip = Math.min(W * 0.56, 600), big = Math.max(32, Math.min(52, W / 20));
+    const sx = 10, sy = H / 2, fx = Math.max(140, W * .21), big = Math.max(32, Math.min(48, W / 19)), tip = W - 150 - big * 2.55;
     out += `<line x1="${sx}" y1="${sy}" x2="${fx}" y2="${sy}" stroke="var(--mute)" stroke-width="5" opacity=".6"/>`;
     lines.forEach((l, i) => {
       const y = H * (0.18 + i * 0.32), d = `M${fx} ${sy} C ${fx + 90} ${sy}, ${fx + 70} ${y}, ${fx + 170} ${y} L ${tip} ${y}`;
-      out += `<path d="${d}" fill="none" stroke="${l.c}" stroke-width="5" stroke-linecap="round"/>`;
-      out += `<path class="flow" d="${d}" fill="none" stroke="var(--bg)" stroke-width="1.5"/>`;
-      for (let x = fx + 230; x < tip - 30; x += 75) out += `<circle cx="${x}" cy="${y}" r="5" fill="${l.c}"/>`;
+      out += branch(l, i, d, tip, y);
+      for (let x = fx + 150; x < tip - 28; x += 72) out += `<circle cx="${x}" cy="${y}" class="commit" r="6" fill="var(--bg)" stroke="${l.c}" stroke-width="3"/>`;
       out += `<a href="${l.h}" aria-label="${l.n} ${l.t}"><circle class="st" cx="${tip}" cy="${y}" r="9" fill="${l.c}"/>` + pill(tip + 22, y, l.r, l.c) +
-        `<text x="${tip + 34 + pw(l.r)}" y="${y + big * 0.36}" font-size="${big}" font-weight="700" fill="${l.c}" style="font-family:var(--mono)">${l.n}</text>` +
-        `<text x="${tip + 24}" y="${y + 34}" font-size="15" fill="var(--mute)">${l.t}</text></a>`;
+        `<text text-anchor="end" x="${W - 3}" y="${y + big * 0.36}" font-size="${big}" font-weight="700" fill="${l.c}" style="font-family:var(--mono)">${l.n}</text>` +
+        `<text x="${tip + 24}" y="${y + 34}" font-size="15" fill="var(--mute)">${l.t}</text></a></g>`;
     });
     out += `<circle cx="${fx}" cy="${sy}" r="7" fill="var(--bg)" stroke="var(--mute)" stroke-width="3"/>`;
-    out += `<circle cx="${sx}" cy="${sy}" r="9" fill="var(--mute)"/>` + pill(sx - 10, sy - 34, "main · hh.ru", "var(--mute)");
+    out += `<circle cx="${sx}" cy="${sy}" r="9" fill="var(--mute)"/>` + pill(1, sy - 34, "main · hh.ru", "var(--mute)");
   }
   svg.innerHTML = out;
 };
@@ -211,13 +324,13 @@ const mapObs = new ResizeObserver(draw);
 mapObs.observe(svg);
 
 // --- доски и каналы
-const linkList = items => '<ul class="ln">' + items.map(b => {
+const linkList = items => '<ul class="ln">' + items.map((b,i) => {
     const [name, ...rest] = b.n.split(" — ");
     const note = chkNote(b.u);
-    return `<li><a href="${safe(b.u)}" target="_blank" rel="noopener">${esc(name)}</a>${rest.length ? ` <span>— ${esc(rest.join(" — "))}</span>` : ""}` +
+    return `<li style="--i:${Math.min(i,8)}"><a href="${safe(b.u)}" target="_blank" rel="noopener">${esc(name)}</a>${rest.length ? ` <span>— ${esc(rest.join(" — "))}</span>` : ""}` +
       (note ? ` <span class="chk">· ${note}</span>` : "") + "</li>";
   }).join("") + "</ul>";
-const subsection = (title, items) => `<p class="sub">${title}</p>` + linkList(items);
+const subsection = (title, items) => items.length ? `<details class="group"><summary>${title}<b>${items.length}</b></summary>${linkList(items)}</details>` : "";
 document.getElementById("bl").innerHTML = D.boardGroups.map(([g, t]) =>
   subsection(esc(t), D.boards.filter(b => b.g === g))).join("") +
   subsection("Каталоги работодателей", D.directories);
@@ -230,61 +343,50 @@ document.getElementById("tl").innerHTML = Array.from(tgGroups.values())
   .filter(group => group.items.length)
   .map(group => subsection(esc(group.title), group.items)).join("");
 
+document.getElementById("bn").textContent=nb;
+document.getElementById("tn").textContent=nt;
+document.getElementById("cn").textContent=nc;
+const roots=[...document.querySelectorAll(".tree .root")];
+roots.forEach(root=>{
+ root.open=false;
+ root.querySelectorAll(".group").forEach((g,i)=>g.style.setProperty("--i",i));
+});
+function revealBranch(hash){
+ const target=hash==="#tg"?roots[1]:hash==="#boards"?roots[0]:hash==="#companies"?roots[2]:null;
+ if(target) target.open=true;
+}
+revealBranch(location.hash);
+window.addEventListener("hashchange",()=>revealBranch(location.hash));
+svg.addEventListener("click",e=>revealBranch(e.target.closest("a")?.getAttribute("href")));
 // --- компании
 const byInd = {};
 D.co.forEach(c => { byInd[c[2]] = (byInd[c[2]] || 0) + 1; });
 const inds = D.ind.filter(i => byInd[i.k]);
-const max = Math.max(...inds.map(i => byInd[i.k]));
-const snake = document.getElementById("snake");
-const drawSnake = () => {
-  const W = snake.clientWidth;
-  if (!W || !inds.length) return;
-  const per = Math.max(2, Math.floor((W - 40) / 160)), gap = (W - 40) / per, RH = 96, top = 40;
-  const H = top + (Math.ceil(inds.length / per) - 1) * RH + 62;
-  snake.setAttribute("viewBox", `0 0 ${W} ${H}`); snake.style.height = H + "px";
-  const pos = inds.map((_, i) => { const r = Math.floor(i / per), c = i % per, cc = r % 2 ? per - 1 - c : c;
-    return [20 + gap * cc + gap / 2, top + r * RH]; });
-  let d = `M${pos[0][0]} ${pos[0][1]}`;
-  for (let i = 1; i < pos.length; i++) {
-    const [x, y] = pos[i], [px, py] = pos[i - 1], o = p => p > W / 2 ? gap / 2 : -gap / 2;
-    d += y === py ? ` L${x} ${y}` : ` C ${px + o(px)} ${py}, ${x + o(x)} ${y}, ${x} ${y}`;
-  }
-  const fit = Math.max(8, Math.floor(gap / 7.6));
-  let out = `<path d="${d}" fill="none" stroke="var(--red)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`;
-  inds.forEach((ind, i) => {
-    const [x, y] = pos[i], on = state.k === ind.k, n = byInd[ind.k], l = ind.l.length > fit ? ind.l.slice(0, fit - 1) + "…" : ind.l;
-    out += `<g class="cm" role="button" tabindex="0" data-k="${esc(ind.k)}" aria-pressed="${on}" aria-label="${esc(ind.l)}: ${n} ${plural(n)}">` +
-      `<title>${esc(ind.l)}</title><circle class="hit" cx="${x}" cy="${y}" r="16" fill="transparent"/>` +
-      (on ? `<circle cx="${x}" cy="${y}" r="11" fill="none" stroke="var(--red)" stroke-width="2"/>` : "") +
-      `<circle cx="${x}" cy="${y}" r="6" fill="var(--red)"/>` +
-      `<text class="l" x="${x}" y="${y + 30}" text-anchor="middle">${esc(l)}</text>` +
-      `<text class="n" x="${x}" y="${y + 47}" text-anchor="middle">${n}</text>` +
-      (on ? pill(x, y - 26, "HEAD", "var(--ink)", true) : "") + "</g>";
-  });
-  snake.innerHTML = out;
-};
-new ResizeObserver(drawSnake).observe(snake);
-
 const RANK = {A: 0, B: 1, C: 2};
 const BOLT = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11"/></svg>', PLANE = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3z"/></svg>';
 const SIG = {A: '<span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px"></i></span>'.replace('aria-hidden="true"', 'title="высокая"'),
   B: '<span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px" class=o></i></span>'.replace('aria-hidden="true"', 'title="средняя"'),
   C: '<span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px" class=o></i><i style="height:12px" class=o></i></span>'.replace('aria-hidden="true"', 'title="низкая"')};
-const EMPTY = {k: "", q: "", ru: false, bd: false, h: false, rl: false, rul: false, sort: false};
+const EMPTY = {q: "", ru: false, bd: false, h: false, rl: false, rul: false, sort: false};
 let state = {...EMPTY};
-try { Object.assign(state, JSON.parse(localStorage.getItem("srcFilter") || "{}")); } catch (e) {}
+try {
+  const saved = JSON.parse(localStorage.getItem("srcFilter") || "{}");
+  for (const key of Object.keys(EMPTY)) {
+    if (typeof saved[key] === typeof EMPTY[key]) state[key] = saved[key];
+  }
+ } catch (e) {}
 const flags = [...document.querySelectorAll(".flag[data-f]")];
-const q = document.getElementById("q"), fru = document.getElementById("fru"), fbd = document.getElementById("fbd"), find = document.getElementById("find");
+const q = document.getElementById("q"), fru = document.getElementById("fru"), fbd = document.getElementById("fbd");
 const cl = document.getElementById("cl"), cnt = document.getElementById("cnt"), none = document.getElementById("none");
 const plural = n => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? "компания" : a >= 2 && a <= 4 && (b < 12 || b > 14) ? "компании" : "компаний"; };
 const render = () => {
   const needle = state.q.trim().toLowerCase();
   const rows = D.co.filter(c => { const s = ST[c[0]] || {};
-    return (!state.k || c[2] === state.k) && (!state.ru || c[3]) && (!state.bd || c[4])
+    return (!state.ru || c[3]) && (!state.bd || c[4])
       && (!state.h || s.h) && (!state.rl || s.rl) && (!state.rul || (s.l || "").includes("RU"))
       && (!needle || c[0].toLowerCase().includes(needle)); });
   if (state.sort) rows.sort((a, b) => ((RANK[(ST[a[0]] || {}).r] ?? 3) - (RANK[(ST[b[0]] || {}).r] ?? 3)));
-  cl.innerHTML = rows.map(c => {
+  const card = c => {
     const u = safe(c[1]), s = ST[c[0]] || {};
     const name = u ? `<a href="${u}" target="_blank" rel="noopener">${esc(c[0])}</a>` : `<span class="nolink">${esc(c[0])}</span>`;
     const rt = SIG[s.r] || '<span class="nosig"></span>';
@@ -295,41 +397,60 @@ const render = () => {
     const meta = chkNote(c[1]);
     return `<li>${rt}${name}${mk ? ` <span class="mk">${mk}</span>` : ""}${c[3] ? '<span class="tag ru">RU</span>' : ""}${c[4] ? '<span class="tag bd">борд</span>' : ""}` +
       (meta ? `<span class="meta">${meta}</span>` : "") + "</li>";
-  }).join("");
-  cnt.textContent = `${rows.length} ${plural(rows.length)}` + (state.k ? ` · ${label[state.k]}` : "");
+  };
+  const opened = new Set([...cl.querySelectorAll("details[open]")].map(d=>d.dataset.key));
+  const list = items => `<ul class="grid">${items.map(card).join("")}</ul>`;
+  const buckets = new Map();
+  for(const row of rows){
+    if(!buckets.has(row[2])) buckets.set(row[2],[]);
+    buckets.get(row[2]).push(row);
+  }
+  if(needle){
+    cl.innerHTML=list(rows);
+  }else{
+    cl.innerHTML=inds.filter(ind=>buckets.has(ind.k)).map((ind,i)=>{
+      const items=buckets.get(ind.k);
+      return `<details class="group" data-key="${esc(ind.k)}" style="--i:${Math.min(i,8)}" ${opened.has(ind.k)?"open":""}><summary>${esc(ind.l)}<b>${items.length}</b></summary>${list(items)}</details>`;
+    }).join("");
+  }
+  cnt.textContent = `${rows.length} ${plural(rows.length)}`;
   none.hidden = rows.length > 0;
   fru.setAttribute("aria-pressed", String(state.ru)); fbd.setAttribute("aria-pressed", String(state.bd));
   flags.forEach(b => b.setAttribute("aria-pressed", String(!!state[b.dataset.f])));
-  find.hidden = !state.k; find.textContent = state.k ? `${label[state.k] || state.k}  ×` : "";
-  drawSnake();
+
   try { localStorage.setItem("srcFilter", JSON.stringify(state)); } catch (e) {}
 };
 q.value = state.q;
-const pick = g => { state.k = state.k === g.dataset.k ? "" : g.dataset.k; render(); };
-snake.addEventListener("click", e => { const g = e.target.closest(".cm"); if (g) pick(g); });
-snake.addEventListener("keydown", e => { const g = e.target.closest(".cm");
-  if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pick(g); snake.querySelector(`.cm[data-k="${g.dataset.k}"]`)?.focus(); } });
 q.addEventListener("input", () => { state.q = q.value; render(); });
 fru.addEventListener("click", () => { state.ru = !state.ru; render(); });
 fbd.addEventListener("click", () => { state.bd = !state.bd; render(); });
 flags.forEach(b => b.addEventListener("click", () => { state[b.dataset.f] = !state[b.dataset.f]; render(); }));
-find.addEventListener("click", () => { state.k = ""; render(); });
 document.getElementById("reset").addEventListener("click", () => {
   state = {...EMPTY}; q.value = ""; render();
+});
+document.addEventListener("click",e=>{
+  const summary=e.target.closest(".tree details.group > summary");
+  if(!summary)return;
+  const group=summary.parentElement;
+  if(group.open && group.getBoundingClientRect().top<0){
+    e.preventDefault();
+    group.open=false;
+    group.scrollIntoView({block:"start",behavior:"instant"});
+  }
 });
 render();
 const MONTHS = ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"];
 const [mm, yy] = D.date.split(".");
 const updated = MONTHS[Number(mm) - 1] ? `${MONTHS[Number(mm) - 1]} ${yy}` : D.date;
 document.getElementById("foot").innerHTML =
+  `<div class="report"><p class="rt">Нашли ошибку или знаете, что добавить?</p>` +
+  `<p class="btns"><a class="flag" href="https://github.com/ZhdankovAlex/it-jobs-sources/issues/new?title=%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%3A%20&body=%2A%2A%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%B8%D0%BB%D0%B8%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0%3A%2A%2A%0A%0A%2A%2A%D0%A7%D1%82%D0%BE%20%D0%BD%D0%B5%20%D1%82%D0%B0%D0%BA%3A%2A%2A%0A%0A%2A%2A%D0%9A%D0%B0%D0%BA%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%3A%2A%2A%0A" target="_blank" rel="noopener">Сообщить об ошибке</a><a class="flag" href="https://github.com/ZhdankovAlex/it-jobs-sources/issues/new?title=%D0%98%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%3A%20&body=%2A%2A%D0%9D%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3A%2A%2A%0A%0A%2A%2A%D0%A1%D1%81%D1%8B%D0%BB%D0%BA%D0%B0%3A%2A%2A%0A%0A%2A%2A%D0%A7%D0%B5%D0%BC%20%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%B5%D0%BD%3A%2A%2A%0A" target="_blank" rel="noopener">Предложить источник</a></p>` +
+  `<p class="fine">Форма откроется на GitHub, нужен аккаунт. Без аккаунта — напишите в <a href="https://www.linkedin.com/in/alex-zhdankov" target="_blank" rel="noopener">LinkedIn</a>.</p></div>` +
+  `<p>Данные собраны из открытых источников, и ссылки со временем устаревают. Если ссылка не открывается или у компании её нет, поищите раздел Careers на официальном сайте компании — и сообщите мне, я поправлю.</p>` +
+  `<p>Представляете компанию и хотите исправить или удалить информацию о ней — тоже напишите. Знаете хорошую доску, канал или компанию — предложите.</p>` +
   `<p>Собрал Alex Zhdankov — из того, что сам читаю и использую в поиске работы. Компании и job boards помогает находить мой open-source проект <a href="https://github.com/ZhdankovAlex/job_hunter" target="_blank" rel="noopener">job_hunter</a>.</p>` +
   `<p>Список бесплатный и останется бесплатным. Делитесь с теми, кто сейчас ищет работу.</p>` +
   `<p>Связаться: <a href="https://www.linkedin.com/in/alex-zhdankov" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/ZhdankovAlex" target="_blank" rel="noopener">GitHub</a></p>` +
-  `<div class="report"><p class="rt">Нашли ошибку или знаете, что добавить?</p>` +
-  `<p>Данные собраны из открытых источников, и ссылки со временем устаревают. Если ссылка не открывается или у компании её нет, поищите раздел Careers на официальном сайте компании — и сообщите мне, я поправлю.</p>` +
-  `<p>Представляете компанию и хотите исправить или удалить информацию о ней — тоже напишите. Знаете хорошую доску, канал или компанию — предложите.</p>` +
-  `<p class="btns"><a class="flag" href="https://github.com/ZhdankovAlex/it-jobs-sources/issues/new?title=%D0%9E%D1%88%D0%B8%D0%B1%D0%BA%D0%B0%3A%20&body=%2A%2A%D0%9A%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%B8%D0%BB%D0%B8%20%D1%81%D1%81%D1%8B%D0%BB%D0%BA%D0%B0%3A%2A%2A%0A%0A%2A%2A%D0%A7%D1%82%D0%BE%20%D0%BD%D0%B5%20%D1%82%D0%B0%D0%BA%3A%2A%2A%0A%0A%2A%2A%D0%9A%D0%B0%D0%BA%20%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D1%8C%D0%BD%D0%BE%3A%2A%2A%0A" target="_blank" rel="noopener">Сообщить об ошибке</a><a class="flag" href="https://github.com/ZhdankovAlex/it-jobs-sources/issues/new?title=%D0%98%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%3A%20&body=%2A%2A%D0%9D%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%3A%2A%2A%0A%0A%2A%2A%D0%A1%D1%81%D1%8B%D0%BB%D0%BA%D0%B0%3A%2A%2A%0A%0A%2A%2A%D0%A7%D0%B5%D0%BC%20%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%B5%D0%BD%3A%2A%2A%0A" target="_blank" rel="noopener">Предложить источник</a></p>` +
-  `<p class="fine">Форма откроется на GitHub, нужен аккаунт. Без аккаунта — напишите в <a href="https://www.linkedin.com/in/alex-zhdankov" target="_blank" rel="noopener">LinkedIn</a>.</p></div>` +
   `<p><strong>Обновлено: ${esc(updated)}.</strong></p>`;
 }
 </script>
