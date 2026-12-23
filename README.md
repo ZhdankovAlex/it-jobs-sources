@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок, агрегаторов и каталогов — 60, Telegram-каналов — 40, компаний — 1253.
+Досок, агрегаторов и каталогов — 60, Telegram-каналов — 40, компаний — 1256.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -183,7 +183,7 @@
 
 ## Компании по отраслям
 
-### Банки / финтех (134)
+### Банки / финтех (135)
 
 - [1inch Network](https://cryptocurrencyjobs.co/startups/1inch-network/) — RU
 - [Admirals](https://apply.workable.com/admirals/) — RU, борд, ▂▄, en
@@ -317,6 +317,7 @@
 - [Wise](https://job-boards.greenhouse.io/wise) — борд, ▂▄, en
 - [Xsolla](https://jobs.lever.co/xsolla) — RU, борд, ▂▄▆, свежие, релокация, en
 - YouHodler — RU
+- [Zego](https://jobs.ashbyhq.com/zego) — борд, ▂▄▆, свежие, en
 - [ZION Development](https://hh.ru/employer/5398683?hhtmFrom=vacancy) — RU
 - [Àlber Blanc CAPITAL](https://alberblanc.teamtailor.com/jobs) — RU, борд, ▂, en
 - [Банк ЦентрКредит](https://www.bcc.kz/en/career/vacancies/) — RU
@@ -1097,7 +1098,7 @@
 - [Zencoder](https://job-boards.greenhouse.io/zencoder) — RU, борд, ▂, en
 - [ZenPulsar](https://www.linkedin.com/company/zenpulsar/jobs/) — RU
 
-### B2B SaaS (73)
+### B2B SaaS (74)
 
 - [ABBYY](https://job-boards.greenhouse.io/abbyy) — RU, борд, ▂▄▆, en
 - [Acumatica](https://jobs.smartrecruiters.com/Acumatica) — RU, борд
@@ -1169,6 +1170,7 @@
 - [WorkFusion](https://workfusion.bamboohr.com/careers) — RU, борд
 - [Wrike](https://job-boards.greenhouse.io/wrike) — RU, борд, ▂▄▆, свежие, en
 - [Writer](https://jobs.ashbyhq.com/writer) — борд, ▂▄▆, свежие, en
+- [Xero](https://jobs.ashbyhq.com/xero) — борд, ▂▄▆, свежие, релокация, en
 - [Zapier](https://jobs.ashbyhq.com/zapier) — борд, ▂▄, свежие, en
 - [Вэльюсофт](https://valuesoft.by/careers/) — RU
 - [МойСклад](https://www.moysklad.ru/company/careers/) — RU
@@ -1219,7 +1221,7 @@
 - [Usetech](https://usetech.ru/career/) — RU, ru (пример на русском от 2026-12-21)
 - [Zartis](https://jobs.lever.co/zartis) — борд, ▂, en
 
-### Прочее (267)
+### Прочее (268)
 
 - *instinctools — RU
 - [3F Venture](https://www.linkedin.com/company/orbita-vc/jobs/) — RU
@@ -1326,6 +1328,7 @@
 - [Gracia AI](https://graciavr.notion.site/PR-Marketing-Manager-28e5d873688f80698adce0cec0b48b5b) — RU
 - Gradient — RU
 - [Green Growth](https://www.linkedin.com/company/green-growth-tech/jobs/) — RU
+- [Gridwise](https://jobs.ashbyhq.com/gridwise) — борд, ▂▄, en
 - [Grintern](https://grintern-talent.freshteam.com/jobs/) — RU
 - [Handl.ai](https://www.linkedin.com/company/handlai/jobs/) — RU
 - [Hire5.co](https://jobs.hire5.co/jobs) — RU, борд, ▂, en
