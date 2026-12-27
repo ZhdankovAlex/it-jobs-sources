@@ -213,6 +213,22 @@ footer .btns a{white-space:nowrap}
 .tree .group a{scroll-margin-top:88px}
 .tree details.group[open]>summary:after{transform:rotate(225deg)}
 @media(prefers-reduced-motion:no-preference){#cl .group[open] .grid li{animation:unfold .28s backwards}}
+.ctl{padding:16px;border:1px solid var(--rule);border-radius:18px}
+.ctl input[type=search]{flex:1 1 250px;min-width:0}
+#sectors{flex-basis:100%;border-block:1px solid var(--rule)}
+#sectors summary{font-weight:600;font-size:15px}
+#sectorList{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:4px;padding-bottom:12px}
+#sectorList label{display:flex;align-items:center;gap:7px;font-size:14px;cursor:pointer;border-radius:8px;padding:7px}
+#sectorList label:hover{background:var(--soft)}
+#sectorList label:has(:checked){background:var(--accent-soft)}
+#sectorList input{accent-color:var(--red);width:16px;height:16px;flex:none;margin:0}
+#sectorList small{margin-left:auto;font:12px var(--mono);color:var(--mute)}
+#chosen:empty{display:none}
+#chosen,.resultBar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;width:100%}
+.resultBar{border-top:1px solid var(--rule);padding-top:12px}
+.resultBar .count{margin:0 auto 0 0;width:auto;color:var(--ink)}
+#copyList{background:var(--ink);color:var(--soft);border-color:transparent}
+#copyList:disabled{opacity:.45;cursor:default}
 </style>
 </head>
 <body>
@@ -240,15 +256,21 @@ footer .btns a{white-space:nowrap}
 <dl class="key"><div><dt>Компания</dt><dd><span><span class="tag ru">RU</span>русскоязычные корни или команда</span><span><span class="tag bd">борд</span>ссылка ведёт прямо на список вакансий (Greenhouse, Lever, Ashby…)</span></dd></div><div><dt>Активность</dt><dd><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px"></i></span>высокая</span><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px" class=o></i></span>средняя</span><span><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px" class=o></i><i style="height:12px" class=o></i></span>низкая</span></dd></div><div><dt>Вакансии</dt><dd><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11"/></svg>свежие — за последние 14 дней</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3z"/></svg>упоминание релокации или визы</span><span><span class="lang">ru en</span>язык вакансий</span></dd></div></dl>
 
 <div class="ctl">
-<input type="search" id="q" placeholder="Поиск по всем отраслям" aria-label="Поиск по названию">
+<input type="search" id="q" placeholder="Название компании" aria-label="Поиск по названию">
+<button type="button" class="flag" id="reset">сбросить</button>
+<details id="sectors"><summary>Отрасли<b id="sectorCount"></b></summary>
+<div id="sectorList"></div></details>
+<div id="chosen"></div>
 <button type="button" class="flag" id="fru" aria-pressed="false">RU-корни или команда</button>
 <button type="button" class="flag" id="fbd" aria-pressed="false">есть борд</button>
 <button type="button" class="flag" data-f="h" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11"/></svg>свежие</button>
 <button type="button" class="flag" data-f="rl" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 10h4a2 2 0 0 1 0 4h-4l-4 7h-3l2 -7h-4l-2 2h-3l2 -4l-2 -4h3l2 2h4l-2 -7h3z"/></svg>упоминание релокации</button>
 <button type="button" class="flag" data-f="rul" aria-pressed="false"><span class="lang">ru</span>&nbsp;были на русском</button>
 <button type="button" class="flag" data-f="sort" aria-pressed="false"><span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px"></i></span>сначала активные</button>
-<button type="button" class="flag" id="reset">сбросить</button>
-<span class="count" id="cnt"></span>
+<div class="resultBar">
+<span class="count" id="cnt" role="status"></span>
+<button type="button" class="flag" id="copyList" aria-live="polite">Копировать список</button>
+</div>
 </div>
 <div id="cl"></div>
 <p class="empty" id="none" hidden>Ничего не нашлось. Попробуйте другую отрасль или снимите фильтры.</p>
@@ -367,11 +389,15 @@ const BOLT = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13
 const SIG = {A: '<span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px"></i></span>'.replace('aria-hidden="true"', 'title="высокая"'),
   B: '<span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px"></i><i style="height:12px" class=o></i></span>'.replace('aria-hidden="true"', 'title="средняя"'),
   C: '<span class="sig" aria-hidden="true"><i style="height:4px"></i><i style="height:8px" class=o></i><i style="height:12px" class=o></i></span>'.replace('aria-hidden="true"', 'title="низкая"')};
-const EMPTY = {q: "", ru: false, bd: false, h: false, rl: false, rul: false, sort: false};
+const EMPTY = {industries: [], q: "", ru: false, bd: false, h: false, rl: false, rul: false, sort: false};
 let state = {...EMPTY};
 try {
   const saved = JSON.parse(localStorage.getItem("srcFilter") || "{}");
   for (const key of Object.keys(EMPTY)) {
+    if (key === "industries") {
+      if (Array.isArray(saved[key])) state.industries = inds.map(i=>i.k).filter(k=>saved[key].includes(k));
+      continue;
+    }
     if (typeof saved[key] === typeof EMPTY[key]) state[key] = saved[key];
   }
  } catch (e) {}
@@ -379,12 +405,51 @@ const flags = [...document.querySelectorAll(".flag[data-f]")];
 const q = document.getElementById("q"), fru = document.getElementById("fru"), fbd = document.getElementById("fbd");
 const cl = document.getElementById("cl"), cnt = document.getElementById("cnt"), none = document.getElementById("none");
 const plural = n => { const a = n % 10, b = n % 100; return a === 1 && b !== 11 ? "компания" : a >= 2 && a <= 4 && (b < 12 || b > 14) ? "компании" : "компаний"; };
+const sectorList = document.getElementById("sectorList");
+const chosen = document.getElementById("chosen");
+const copyList = document.getElementById("copyList");
+sectorList.innerHTML = inds.map(i =>
+  `<label><input type="checkbox" value="${esc(i.k)}">${esc(i.l)}<small></small></label>`
+).join("");
+const boxes = [...sectorList.querySelectorAll("input")];
+const toggleSector = key => {
+  state.industries = state.industries.includes(key)
+    ? state.industries.filter(k=>k!==key) : [...state.industries,key];
+  render();
+};
+sectorList.addEventListener("change", e=>toggleSector(e.target.value));
+chosen.addEventListener("click", e=>{
+  if(e.target.matches("button")) toggleSector(e.target.value);
+});
+let selection = [];
+copyList.addEventListener("click", async ()=>{
+  const current = selection;
+  const text = current.map(([name,url])=>[name,safe(url) ? url : ""].filter(Boolean).join(" — ")).join("\n");
+  try {
+    await navigator.clipboard.writeText(text);
+    if(current===selection) copyList.textContent = "Скопировано · " + current.length;
+  } catch {
+    window.prompt("Скопируйте список вручную", text);
+  }
+});
 const render = () => {
   const needle = state.q.trim().toLowerCase();
-  const rows = D.co.filter(c => { const s = ST[c[0]] || {};
+  const matches = D.co.filter(c => { const s = ST[c[0]] || {};
     return (!state.ru || c[3]) && (!state.bd || c[4])
       && (!state.h || s.h) && (!state.rl || s.rl) && (!state.rul || (s.l || "").includes("RU"))
       && (!needle || c[0].toLowerCase().includes(needle)); });
+  const selected = new Set(state.industries);
+  const counts = new Map();
+  for(const c of matches) counts.set(c[2],(counts.get(c[2]) || 0)+1);
+  boxes.forEach(box=>{
+    box.checked = selected.has(box.value);
+    box.nextElementSibling.textContent = counts.get(box.value) || 0;
+  });
+  document.getElementById("sectorCount").textContent = selected.size ? "Выбрано · " + selected.size : "Все · " + inds.length;
+  chosen.innerHTML = inds.filter(i=>selected.has(i.k)).map(i=>
+    `<button class="flag" type="button" value="${esc(i.k)}" aria-label="Убрать ${esc(i.l)}">${esc(i.l)} ×</button>`
+  ).join("");
+  const rows = matches.filter(c=>!selected.size || selected.has(c[2]));
   if (state.sort) rows.sort((a, b) => ((RANK[(ST[a[0]] || {}).r] ?? 3) - (RANK[(ST[b[0]] || {}).r] ?? 3)));
   const card = c => {
     const u = safe(c[1]), s = ST[c[0]] || {};
@@ -405,7 +470,11 @@ const render = () => {
     if(!buckets.has(row[2])) buckets.set(row[2],[]);
     buckets.get(row[2]).push(row);
   }
-  if(needle){
+  const flat = needle || selected.size || state.sort;
+  selection = flat ? rows : inds.flatMap(i=>buckets.get(i.k) || []);
+  copyList.disabled = !rows.length;
+  copyList.textContent = "Копировать список";
+  if(flat){
     cl.innerHTML=list(rows);
   }else{
     cl.innerHTML=inds.filter(ind=>buckets.has(ind.k)).map((ind,i)=>{
@@ -413,7 +482,7 @@ const render = () => {
       return `<details class="group" data-key="${esc(ind.k)}" style="--i:${Math.min(i,8)}" ${opened.has(ind.k)?"open":""}><summary>${esc(ind.l)}<b>${items.length}</b></summary>${list(items)}</details>`;
     }).join("");
   }
-  cnt.textContent = `${rows.length} ${plural(rows.length)}`;
+  cnt.textContent = `${rows.length} ${plural(rows.length)} из ${D.co.length}`;
   none.hidden = rows.length > 0;
   fru.setAttribute("aria-pressed", String(state.ru)); fbd.setAttribute("aria-pressed", String(state.bd));
   flags.forEach(b => b.setAttribute("aria-pressed", String(!!state[b.dataset.f])));
