@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок, агрегаторов и каталогов — 60, Telegram-каналов — 40, компаний — 1256.
+Досок, агрегаторов и каталогов — 60, Telegram-каналов — 40, компаний — 1263.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -183,7 +183,7 @@
 
 ## Компании по отраслям
 
-### Банки / финтех (135)
+### Банки / финтех (136)
 
 - [1inch Network](https://cryptocurrencyjobs.co/startups/1inch-network/) — RU
 - [Admirals](https://apply.workable.com/admirals/) — RU, борд, ▂▄, en
@@ -320,6 +320,7 @@
 - [Zego](https://jobs.ashbyhq.com/zego) — борд, ▂▄▆, свежие, en
 - [ZION Development](https://hh.ru/employer/5398683?hhtmFrom=vacancy) — RU
 - [Àlber Blanc CAPITAL](https://alberblanc.teamtailor.com/jobs) — RU, борд, ▂, en
+- [Альфа-Банк Беларусь](https://www.alfabank.by/about/jobs/) — RU, ▂▄▆, свежие, ru (пример на русском от 2026-12-27)
 - [Банк ЦентрКредит](https://www.bcc.kz/en/career/vacancies/) — RU
 
 ### Трейдинг / брокеры (61)
@@ -665,7 +666,7 @@
 - Zabbix — RU
 - [Zyte](https://apply.workable.com/zyte/) — борд, ▂▄, свежие, en
 
-### Безопасность (59)
+### Безопасность (60)
 
 - [1Password](https://jobs.ashbyhq.com/1password) — борд, ▂▄▆, свежие, en
 - Abnormal Security
@@ -713,6 +714,7 @@
 - Qrator Labs — RU
 - Red Shield VPN — RU
 - [ReversingLabs](https://apply.workable.com/reversinglabs/) — борд, ▂▄▆, свежие, en
+- [SearchInform](https://searchinform.ru/company/jobs/) — RU, борд, ▂▄, ru (пример на русском от 2026-12-27)
 - [Security Vision](https://www.securityvision.ru/about/career/) — RU, борд, ru (пример на русском от 2026-12-21)
 - SentinelOne
 - [Snyk](https://jobs.ashbyhq.com/snyk) — борд, ▂▄▆, свежие, en
@@ -779,7 +781,7 @@
 - [Yandex](https://yandex.com/jobs/vacancies) — RU
 - Zalando
 
-### Travel (44)
+### Travel (45)
 
 - [Agoda](https://job-boards.greenhouse.io/agoda) — борд, ▂▄▆, свежие, релокация, en
 - [Airalo](https://jobs.lever.co/airalo) — борд, ▂▄, свежие, en
@@ -793,6 +795,7 @@
 - [Emerging Travel Group](https://apply.workable.com/emerging-travel-group/) — RU, борд, ▂▄▆, свежие, en
 - Flightradar24
 - FlixBus
+- [Freedom Travel (бывш. Aviata)](https://special.freedom-travel.kz/job/) — ru (пример на русском от 2026-12-27)
 - [GetYourGuide](https://jobs.ashbyhq.com/getyourguide) — борд, ▂▄▆, свежие, релокация, en
 - Guesty
 - [Headout](https://jobs.ashbyhq.com/headout) — борд, ▂▄▆, свежие, релокация, en
@@ -1098,7 +1101,7 @@
 - [Zencoder](https://job-boards.greenhouse.io/zencoder) — RU, борд, ▂, en
 - [ZenPulsar](https://www.linkedin.com/company/zenpulsar/jobs/) — RU
 
-### B2B SaaS (74)
+### B2B SaaS (75)
 
 - [ABBYY](https://job-boards.greenhouse.io/abbyy) — RU, борд, ▂▄▆, en
 - [Acumatica](https://jobs.smartrecruiters.com/Acumatica) — RU, борд
@@ -1174,15 +1177,18 @@
 - [Zapier](https://jobs.ashbyhq.com/zapier) — борд, ▂▄, свежие, en
 - [Вэльюсофт](https://valuesoft.by/careers/) — RU
 - [МойСклад](https://www.moysklad.ru/company/careers/) — RU
+- [ПМСОФТ](https://www.pmsoft.ru/about-us/vacancies/) — RU
 
-### Big Tech / корпорации (14)
+### Big Tech / корпорации (17)
 
 - [2ГИС](https://job.2gis.ru/vacancies) — RU, борд, ru (пример на русском от 2026-12-21)
 - [Adobe](https://adobe.wd5.myworkdayjobs.com/external_experienced) — борд
 - [Amazon](https://www.amazon.jobs) — борд
+- [Beeline Казахстан](https://people.beeline.kz/) — RU, борд, ▂▄▆, свежие, ru (пример на русском от 2026-12-27)
 - [Broadcom](https://broadcom.wd1.myworkdayjobs.com/External_Career) — борд
 - [HP](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite) — борд
 - [Intel](https://intel.wd1.myworkdayjobs.com/External) — борд
+- [Kcell](https://jobs.kcell.kz/) — ▂▄▆, свежие, ru (пример на русском от 2026-12-27)
 - [Mastercard](https://mastercard.wd1.myworkdayjobs.com/CorporateCareers) — борд
 - [Microsoft](https://careers.microsoft.com) — борд
 - [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite) — борд
@@ -1190,6 +1196,7 @@
 - [PayPal](https://paypal.wd1.myworkdayjobs.com/jobs) — борд
 - [Salesforce](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site) — борд
 - [Softline](https://softline.ru/job) — RU
+- [Uztelecom](https://uztelecom.uz/ru/vakansii/) — ru (пример на русском от 2026-12-27)
 - [Workday](https://workday.wd5.myworkdayjobs.com/Workday) — борд
 
 ### Аутсорс / аутстафф (26)
