@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок, агрегаторов и каталогов — 60, Telegram-каналов — 40, компаний — 1263.
+Досок, агрегаторов и каталогов — 60, Telegram-каналов — 40, компаний — 1266.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -971,7 +971,7 @@
 - Zynga
 - [Леста Игры](https://join.lesta.team/) — RU, борд, ru (пример на русском от 2026-12-21)
 
-### AI / LLM (126)
+### AI / LLM (127)
 
 - [105kz](https://105.kz/careers) — RU
 - [10Web](https://10web.bamboohr.com/careers) — RU, борд
@@ -1051,6 +1051,7 @@
 - [Optic](https://www.linkedin.com/company/optic-inc/jobs/) — RU
 - [People AI](https://jobs.lever.co/people-ai) — RU, борд, ▂, en
 - [Perplexity](https://jobs.ashbyhq.com/perplexity) — RU, борд, ▂▄▆, свежие, релокация, en
+- [Photoroom](https://jobs.ashbyhq.com/photoroom) — борд
 - [PicsArt](https://job-boards.greenhouse.io/picsart) — RU, борд
 - [Placy](https://www.linkedin.com/company/placy-ai/people/) — RU
 - [Plumerai](https://jobs.ashbyhq.com/plumerai) — борд, ▂▄, свежие, релокация, en
@@ -1199,7 +1200,7 @@
 - [Uztelecom](https://uztelecom.uz/ru/vakansii/) — ru (пример на русском от 2026-12-27)
 - [Workday](https://workday.wd5.myworkdayjobs.com/Workday) — борд
 
-### Аутсорс / аутстафф (26)
+### Аутсорс / аутстафф (28)
 
 - a1qa — RU
 - [Altoros](https://www.linkedin.com/company/altoros-systems/jobs/) — RU
@@ -1207,6 +1208,7 @@
 - [ASTON](https://career.astondev.ru/) — RU
 - [Axenix](https://axenix.pro/career) — RU
 - [Bell Integrator](https://bellintegrator.ru/information/careers) — RU, борд, ru (пример на русском от 2026-12-21)
+- [BlueGrid.io](https://bluegrid.io/careers/) — борд
 - [Devoteam](https://careers.smartrecruiters.com/Devoteam) — борд, ▂▄▆, en
 - [Grid Dynamics](https://careers.griddynamics.com/discover-openings) — RU
 - Holycode
@@ -1220,6 +1222,7 @@
 - [Levi9](https://www.levi9.com/careers/)
 - [Miratech](https://careers.smartrecruiters.com/Miratech1) — борд, ▂▄▆, релокация, en
 - [Notamedia](https://nota.media/career/) — RU
+- [Plus8Soft](https://plus8soft.com/careers/) — борд
 - [red_mad_robot](https://redmadrobot.ru/career) — RU
 - [SaM Solutions](https://www.linkedin.com/company/sam-solutions/jobs/) — RU
 - [Smart IT](https://smart-it.by/#vacancies) — RU
