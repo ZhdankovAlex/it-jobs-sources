@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок, агрегаторов и каталогов — 61, Telegram-каналов — 40, компаний — 1266.
+Досок, агрегаторов и каталогов — 61, Telegram-каналов — 40, компаний — 1314.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -114,7 +114,9 @@
 
 - [idagent.pro — 333 компании с русскоязычными корнями за рубежом](https://www.idagent.pro/companies)
 - [Куда податься — 321 карьерная страница компаний из РФ, KZ, UZ и BY с фильтрами](https://n.belov.design/where-to-go)
-- [Геймдев студии — 788 игровых студий по странам, с языком команды и активностью найма](https://gd.stmihan.com/)
+- [Геймдев студии — каталог игровых студий по странам, с языком команды и активностью найма](https://gd.stmihan.com/)
+
+Часть компаний и ссылок в разделах «Геймдев», «iGaming / беттинг», «E-commerce» и «Adtech / martech» найдена через каталог [Геймдев студии](https://gd.stmihan.com/), лицензия [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Это выборка: взяты названия, ссылки и сведения о русскоязычных командах. Ссылки перепроверены, часть заменена, отрасли и метки расставлены заново, описания не копировались.
 
 ## Telegram-каналы
 
@@ -388,33 +390,36 @@
 - [WorldQuant](https://job-boards.greenhouse.io/worldquant) — борд, ▂▄▆, свежие, релокация, en
 - [XTX Markets](https://job-boards.greenhouse.io/xtxmarketstechnologies) — борд, ▂▄, свежие, en
 
-### iGaming / беттинг (66)
+### iGaming / беттинг (73)
 
 - [01.tech](https://01.tech/career)
 - 1win — RU
 - [3 Oaks Gaming](https://apply.workable.com/3-oaks-gaming/) — борд, ▂▄, свежие, релокация, en
-- 888 Holdings
+- [888 Holdings](https://careers.evokeplc.com/en/jobs/) — борд
 - 8B
 - AdmiralBet
+- [AloPlay](https://aloplay.bamboohr.com/careers) — борд
 - [Altenar](https://altenar.bamboohr.com/careers) — RU, борд, ▂▄, релокация, en
-- ARRISE
+- [ARRISE](https://arrise.com/careers)
 - BC.Game
 - [BCraft Software](https://bcraft.com/careers#open-position) — RU
-- bet365
+- [bet365](https://www.bet365careers.com/all-jobs) — борд
 - BetB2B — RU
 - [Betby](https://betby.com/careers/) — RU, борд, ▂▄▆, свежие, релокация, en
 - BetConstruct
 - [Betsson Group](https://job-boards.greenhouse.io/betsson) — борд, ▂▄▆, свежие, релокация, en
 - [BGaming](https://bgaming.com/careers) — RU, борд
+- [DeepRiver Soft](https://deepriversoft.bamboohr.com/careers) — борд
 - Digitain
 - [Endorphina](https://endorphina.com/career-list) — RU, борд
-- Entain
+- [Entain](https://entaincareers.com/job-search/) — борд
 - [EvenBet Gaming](https://evenbeter.com/careers/) — RU, борд
 - Evenbeter
-- EveryMatrix
-- Evolution Gaming
+- [EveryMatrix](https://everymatrix.teamtailor.com/) — борд
+- [Evolution Gaming](https://careers.smartrecruiters.com/Evolution) — борд
 - [Fliff](https://jobs.lever.co/Fliff) — борд, ▂, en
 - Flutter Entertainment
+- [GameBeat](https://gamebeat.com/careers) — RU
 - GameIQ
 - Gamingsoft
 - GAMMAPLUS
@@ -428,17 +433,18 @@
 - Maxbitsolution
 - [Maxline](https://hr.maxline.by/) — RU
 - Mostbet — RU
-- N1 Partners — RU
-- NetEnt
+- [N1 Partners](https://n1.partners/careers) — RU
+- [NetEnt](https://netent.com/careers) — борд
+- [Nobles Gaming](https://noblesgaming.com/careers) — RU
 - [Novibet](https://apply.workable.com/novibet/) — борд, ▂, en
 - [Patrianna](https://jobs.ashbyhq.com/patrianna) — борд, ▂▄▆, свежие, en
 - Phoenix365
 - [Playson](https://jobs.ashbyhq.com/playson) — борд, ▂▄, свежие, en
-- Playtech
+- [Playtech](https://careers.smartrecruiters.com/Playtech) — борд
 - Pollard Banknote
-- Pragmatic Play
+- [Pragmatic Play](https://jobs.jobvite.com/pragmaticplay/jobs) — борд
 - ProGamingSoftware
-- Relax Gaming
+- [Relax Gaming](https://careers.relax-gaming.com/) — борд
 - [Risk Inc](https://career.risk.inc/jobs) — RU, борд, ▂, en
 - Royal Partners
 - Satoshi Gaming Group
@@ -454,8 +460,11 @@
 - TVBET
 - Uplatform — RU
 - Vegangster
-- Winfinity
-- Yggdrasil Gaming
+- [VGW](https://www.vgw.co/jobs/) — борд
+- [Winfinity](https://winfinity.live/careers)
+- [Wiztech Group](https://wiztech.bamboohr.com/careers) — борд
+- [Yggdrasil Gaming](https://yggdrasilgaming.com/careers)
+- [Zexter](https://careers.zexter.com/) — RU, борд
 
 ### Крипто / web3 (47)
 
@@ -507,7 +516,7 @@
 - [XProtocol](https://destinyx.com/careers) — RU
 - [Zerion](https://jobs.lever.co/zerion) — RU, борд
 
-### Adtech / martech (35)
+### Adtech / martech (36)
 
 - [Adapty](https://adapty.peopleforce.io/careers) — RU
 - Admitad — RU
@@ -542,6 +551,7 @@
 - [Semrush](https://careers.semrush.com/en/jobs/) — RU
 - [SplitMetrics](https://jobs.ashbyhq.com/splitmetrics) — RU, борд, ▂▄, свежие, en
 - [SVMD](https://www.linkedin.com/company/svmd-io/jobs/) — RU
+- [Trapster](https://www.trapster.gg/careers) — RU
 - Windsor.ai
 - YouScan — RU
 
@@ -730,7 +740,7 @@
 - [Yadda](https://jobs.ashbyhq.com/yadda) — RU, борд, ▂, en
 - [Zededa](https://zededa.com/company/careers/) — RU
 
-### E-commerce (49)
+### E-commerce (50)
 
 - [Accel Club](https://careers.accelclub.com/jobs) — RU
 - Allegro
@@ -746,6 +756,7 @@
 - Delivery Hero
 - DoorDash
 - [Ecwid](https://www.linkedin.com/company/ecwid/jobs/) — RU
+- [Eneba](https://jobs.ashbyhq.com/eneba) — борд
 - [Faire](https://job-boards.greenhouse.io/faire) — борд, ▂▄▆, свежие, релокация, en
 - [Farel](https://jobs.ashbyhq.com/farel) — RU, борд, ▂▄, свежие, en
 - [Farfetch](https://jobs.lever.co/farfetch) — борд, ▂▄▆, свежие, релокация, en
@@ -903,73 +914,112 @@
 - [XPANCEO](https://www.linkedin.com/company/xpanceo/jobs/) — RU
 - Zing Coach — RU
 
-### Геймдев (66)
+### Геймдев (105)
 
+- [11 bit studios](https://11bitstudios.recruitee.com/) — борд
 - [110 Industries](https://www.linkedin.com/company/110-industries/jobs/) — RU
+- [4Tale Production](https://4taleproduction.com/vacancies) — RU, борд
 - [AppQuantum](https://appquantum.pinpointhq.com/#js-careers-jobs-block) — RU
 - [Arctic7](https://arctic7.peopleforce.io/careers) — RU
-- Azur Games — RU
+- [Azur Games](https://azurgames.com/ru/jobs/) — RU, борд
 - [Belka Games](https://belka-games.com/careers/vacancy) — RU
+- [Bohemia Interactive](https://careers.bohemia.net/en/open-positions) — борд
 - [Brickit](https://www.linkedin.com/company/brickit-app/jobs/) — RU
-- CD Projekt Red
+- [Casualino](https://casualino.com/#careers)
+- [CD Projekt Red](https://careers.smartrecruiters.com/CDPROJEKTRED) — борд
+- [ChillBase](https://chillbase.net/vacancies/) — RU, борд
+- [CrazyLabs](https://www.crazylabs.com/careers/open-positions) — борд
 - [CRITICAL REFLEX](https://criticalreflex.bamboohr.com/careers) — RU, борд
+- [Crytek](https://jobs.lever.co/crytek) — борд
+- [Dark Cloud Games](https://www.darkcloud.games/careers/) — RU
 - [Easybrain](https://jobs.lever.co/easybrain) — RU, борд, ▂, релокация, en
 - [Epic Games](https://job-boards.greenhouse.io/epicgames) — борд, ▂▄▆, свежие, релокация, en
+- [Epic RP](https://epic-gta.com/vacancy) — RU, борд
 - [Eschatology Entertainment](https://eschatology-entertainment.com/) — RU
 - [ex corp.](https://excorp.gg/career) — RU
 - [Expload](https://www.linkedin.com/company/exploadcom/jobs/) — RU
 - [G5 Entertainment AB](https://jobs.g5e.com/) — RU
 - [G5 Games](https://jobs.g5.com/ru) — RU, ▂, релокация, ru en
 - [Gaijin Entertainment](https://gaijinent.com/job) — RU, ▂, en
+- [Gameloft](https://gameloft.teamtailor.com/) — борд
 - [Gameram](https://www.linkedin.com/company/gameram/jobs/) — RU
 - [GAMETEQ](https://tbilisi.headhunter.ge/employer/9235034) — RU
 - [Gismart](https://jobs.ashbyhq.com/gismart) — RU, борд, ▂▄, свежие, en
-- [Glera Games](https://glera-games.com/jobs/) — RU
+- [Glera Games](https://glerahr.global.huntflow.io/) — RU, борд
 - [Helio Games](https://heliogames.com/careers) — RU
+- [Hitapps](https://hitapps.com/join-us/) — RU
+- [Housemarque](https://job-boards.greenhouse.io/housemarque) — борд
+- [Huuuge Games](https://huuuge.recruitee.com/) — борд
 - [Hypemasters](https://apply.workable.com/hypemasters/) — RU, борд
 - [HyperHug](https://jobs.ashbyhq.com/hyperhug) — RU, борд, ▂▄, свежие, релокация, en
-- King
-- Larian Studios
+- [Joyteractive](https://jobs.ashbyhq.com/Joyteractive) — RU, борд
+- [JustPlay](https://jobs.ashbyhq.com/justplay-gmbh) — борд
+- [Keen Software House](https://job-boards.greenhouse.io/kswh) — борд
+- [King](https://careers.king.com/us/en/search-results) — борд
+- [Kolibri Games](https://jobs.lever.co/kolibrigames) — борд
+- [Larian Studios](https://jobs.lever.co/larian) — борд
 - [Legionfarm](https://job.lfcarry.com/) — RU
+- [Lessmore](https://lessmore.games/lessmore/careers/)
+- [MadOut Games](https://www.madoutgames.com/en/careers/jobs) — RU, борд
 - Melsoft Games — RU
+- [metricminds](https://metricmindsgmbh.bamboohr.com/careers) — борд
+- [Mojang Studios](https://job-boards.greenhouse.io/mojangab) — борд
 - [Mundfish](https://mundfish.com/en/careers) — RU
-- [MY.GAMES](https://my.games/careers) — RU
-- [MYTONA](https://mytona.com/career) — RU
+- [MY.GAMES](https://careers.my.games/all) — RU
+- [MYTONA](https://www.mytona.com/careers) — RU
 - [Nekki](https://nekki.com/#vacancies) — RU
 - [Nexters](https://www.nexters.com/careers/) — RU
 - Niantic
 - [Nordeus](https://job-boards.greenhouse.io/nordeus) — борд, ▂, релокация, en
+- [OpenMyGame](https://openmygame.com/#_jobs) — RU
 - [Outfit7](https://www.outfit7.com/careers/jobs) — борд, ▂▄, релокация, en
-- [Owlcat Games](https://owlcat.games/careers/275) — RU
+- [Owlcat Games](https://owlcat.games/careers) — RU
+- [People Can Fly](https://careers.smartrecruiters.com/PeopleCanFly) — борд
+- [Pet Project Games](https://petprojectgames.com/open-positions/) — борд
 - Pixonic — RU
+- [Playdead](https://playdead.breezy.hr/) — борд
 - [Playgendary](https://playgendary.com/en/careers/) — RU
 - [Playkot](https://playkot.com/jobs) — RU
 - [Playrix](https://playrix.com/job/open/) — RU
 - [Playtika](https://www.playtika.com/careers/) — RU
 - [Polden Publishing](https://www.linkedin.com/company/polden-publishing/jobs/) — RU
+- [Puzzle Point](https://puzzlepoint.com/#jobs) — RU
+- [Qube](https://qube3dstudio.com/careers/)
 - [Realix](https://telegra.ph/Game-designer-v-Realix-04-16) — RU
-- Remedy Entertainment
+- [Remedy Entertainment](https://www.remedygames.com/careers#open-positions)
 - [Riot Games](https://job-boards.greenhouse.io/riotgames) — борд, ▂▄▆, свежие, релокация, en
 - [RJ Games](https://rj-games.com/vacs) — RU
 - Rovio
-- Saber Interactive — RU
+- [Saber Interactive](https://saber.games/careers) — RU, борд
 - [Saygames](https://saygameshr.global.huntflow.io/) — RU, борд
 - [Scorewarrior](https://jobs.ashbyhq.com/scorewarrior) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Seamm](https://www.linkedin.com/company/seamm/jobs/) — RU
+- [Shosha Games](https://shoshagames.com/careers/)
 - [Skich](https://www.linkedin.com/company/skich/jobs/) — RU
+- [Small Giant Games](https://job-boards.greenhouse.io/sggcareers) — борд
+- [Snowprint Studios](https://career.snowprintstudios.com/) — борд
 - [Social Quantum](https://www.linkedin.com/company/social-quantum/jobs/) — RU
 - [Sperasoft](https://apply.workable.com/sperasoft/) — RU, борд, ▂▄▆, свежие, en
+- [SportSpired Games](https://www.sportspired.com/#jobs-ancor) — RU
+- [Stillfront](https://stillfrontgroup.teamtailor.com/) — борд
+- [Sunday](https://jobs.ashbyhq.com/Sunday-GmbH) — борд
 - [Supercell](https://jobs.ashbyhq.com/supercell) — борд, ▂▄▆, свежие, релокация, en
+- [Thoughtfish](https://www.thoughtfish.de/careers/)
 - [tinyBuild GAMES](https://www.tinybuild.com/jobs) — RU
 - [Tripledot](https://job-boards.greenhouse.io/tripledotstudios) — RU, борд, ▂▄▆, свежие, релокация, en
-- Ubisoft
+- [Ubisoft](https://www.ubisoft.com/en-us/company/careers/search) — борд
 - Unity Technologies
+- [VEOM Studio](https://veomstudio.com/career) — RU
 - [Vizor Games](https://vizor-games.com/jobs) — RU, борд
-- VOLKA GAMES — RU
+- [VOLKA GAMES](https://volka.teamtailor.com/) — RU, борд
+- [Voodoo](https://jobs.ashbyhq.com/voodoo) — борд
 - [Wargaming](https://wargaming.com/en/careers/) — RU, борд
-- [ZeptoLab](https://careers.zeptolab.com/join-us/) — RU, ▂, en
+- [Warhorse Studios](https://warhorsestudios.breezy.hr/) — борд
+- [X-FLOW](https://xflow.bamboohr.com/careers) — RU, борд
+- [Zariba](https://zariba.com/careers/)
+- [ZeptoLab](https://apply.workable.com/zeptolab/) — RU, борд, ▂, en
 - [ZiMAD](https://zimad.com/careers/) — RU
-- Zynga
+- [Zynga](https://job-boards.greenhouse.io/zyngacareers) — борд
 - [Леста Игры](https://join.lesta.team/) — RU, борд, ru (пример на русском от 2026-12-21)
 
 ### AI / LLM (127)
