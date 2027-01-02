@@ -2,7 +2,7 @@
 
 [![Открыть страницу с фильтрами](https://img.shields.io/badge/%E2%96%B6%20%D0%9E%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D1%83%20%D1%81%20%D1%84%D0%B8%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D0%BC%D0%B8-2b3038?style=for-the-badge)](https://zhdankovalex.github.io/it-jobs-sources/)
 
-Досок, агрегаторов и каталогов — 61, Telegram-каналов — 40, компаний — 1314.
+Досок, агрегаторов и каталогов — 67, Telegram-каналов — 40, компаний — 1286.
 
 Список источников, которые я сам читаю в поиске работы. Уклон — backend / Python, remote,
 релокация и компании с русскоязычными корнями за пределами РФ, но большинство ссылок подойдёт любой роли.
@@ -38,15 +38,19 @@
 
 - [freehire.me — агрегатор с фильтрами (страна, remote, релокация, виза)](https://freehire.me/jobs)
 - [Remote Rocketship](https://www.remoterocketship.com)
-- [Himalayas](https://himalayas.app)
-- [RemoteOK](https://remoteok.com)
-- [We Work Remotely](https://weworkremotely.com)
+- [Himalayas — удалённые вакансии с фильтром по стране кандидата](https://himalayas.app/jobs)
+- [RemoteOK — удалённая работа в IT и смежных областях, много вакансий для США](https://remoteok.com)
+- [We Work Remotely — удалённая работа. Даже при метке «Anywhere» проверьте список стран на сайте работодателя](https://weworkremotely.com)
 - [Hacker News «Who is hiring?» — ежемесячная ветка](https://news.ycombinator.com/submitted?id=whoishiring)
 - [EU Remote Jobs — удалёнка в Европе; у каждой вакансии список стран, много открытых Сербии](https://euremotejobs.com/)
 - [Jobicy — remote-вакансии с фильтром по регионам (Europe, EMEA), есть открытый API](https://jobicy.com)
 - [RemoteYeah — удалённые вакансии, RSS по стеку](https://remoteyeah.com)
 - [Alion — удалённые роли, доступные из конкретной страны (агрегатор ATS, проверка каждые 48 ч)](https://alion.io/remote-jobs/backend-developer/serbia)
 - [Relocate.me — вакансии с релокацией](https://relocate.me)
+- [Working Nomads — удалённые вакансии по категориям и странам. Часть доступна по подписке Premium](https://www.workingnomads.com/jobs)
+- [Jobspresso — удалённая работа в разработке, дизайне и маркетинге с фильтром по регионам](https://jobspresso.co/remote-work/)
+- [NoDesk — подборка удалённых вакансий с отдельным разделом для Европы](https://nodesk.co/remote-jobs/)
+- [Arc — постоянная работа и фриланс для разработчиков. Для отклика нужен профиль](https://arc.dev/remote-jobs)
 
 **Отдельные страны:**
 
@@ -56,6 +60,7 @@
 - [Astana Hub — вакансии участников казахстанского технопарка](https://astanahub.com/ru/vacancy/)
 - [LetsGo Cyprus — IT-вакансии на Кипре, в том числе с релокацией](https://jobs.letsgo.cy/en/it)
 - [HelloWorld.rs — сербский IT-рынок](https://www.helloworld.rs/oglasi-za-posao/python)
+- [Landing.jobs — IT-вакансии преимущественно в Португалии, есть фильтр по релокации](https://landing.jobs/jobs)
 
 **Стартапы и технологические компании:**
 
@@ -72,6 +77,7 @@
 - [Antler — молодые стартапы: Lovable, NetBird, Airalo; бывает Сербия](https://careers.antler.co/jobs?q=python)
 - [Entrepreneur First — молодые стартапы: Cleo, PolyAI, Omnea](https://portfolio.joinef.com/jobs?q=python)
 - [imec.istart — молодые стартапы Бельгии](https://jobs.imecistart.com/jobs?q=python)
+- [Wellfound — вакансии стартапов, бывший AngelList Talent. Многие позиции только для США, для отклика нужен аккаунт](https://wellfound.com/remote)
 
 **Русскоязычные:**
 
@@ -184,43 +190,40 @@
 
 ## Компании по отраслям
 
-### Банки / финтех (136)
+### Банки / финтех (130)
 
-- [1inch Network](https://cryptocurrencyjobs.co/startups/1inch-network/) — RU
 - [Admirals](https://apply.workable.com/admirals/) — RU, борд, ▂▄, en
 - [Adyen](https://job-boards.greenhouse.io/adyen) — борд, ▂▄▆, свежие, релокация, en
 - [Affirm](https://job-boards.greenhouse.io/affirm) — RU, борд, ▂▄▆, свежие, релокация, en
 - [ANNA Money](https://anna.money/careers/) — RU
 - [Apron](https://apply.workable.com/apron/) — RU, борд
-- [Archaway Finance](https://www.linkedin.com/company/archwayfinance/jobs/) — RU
-- [Archway Finance](https://www.linkedin.com/company/archway-finance/jobs/) — RU
+- [Archway Finance](https://www.linkedin.com/company/archwayfinance/jobs/) — RU
 - [Arival Bank](https://arival.com/careers/) — RU
 - [B9](https://www.linkedin.com/company/b-nine/jobs/) — RU
 - Bank of Georgia
 - [BPC](https://www.bpcbt.com/careers) — RU
 - [Brex](https://job-boards.greenhouse.io/brex) — борд, ▂▄▆, свежие, релокация, en
 - [BROXUS](https://www.linkedin.com/company/broxus/jobs/) — RU
-- Bunq
+- [Bunq](https://careers.bunq.com/positions)
 - [Capital.com](https://jobs.lever.co/capital) — RU, борд, ▂▄▆, свежие, релокация, en
 - Cardaq
 - [Chime](https://job-boards.greenhouse.io/chime) — борд, ▂▄▆, свежие, en
 - [Choise.com](https://wellfound.com/company/choise-dot-com) — RU
 - Cindicator — RU
-- [CoinsPaid](https://jobs.lever.co/coinspaid) — RU, борд, ▂▄, релокация, en
+- [CoinsPaid](https://jobs.eu.lever.co/coinspaid) — RU, борд, ▂▄, релокация, en
 - [Colibrix](https://apply.workable.com/colibrix-one/) — борд, ▂▄▆, свежие, en
 - [Collectly](https://jobs.lever.co/CollectlyInc) — RU, борд, ▂, en
 - [Comfi Payments](https://www.linkedin.com/company/comfi-payments/jobs/) — RU
 - [Creem](https://jobs.ashbyhq.com/creem) — борд, ▂, релокация, en
 - [Crezu](https://crezu.com/careers/#join) — RU
-- Cryptopay — RU
+- [Cryptopay](https://cryptopay.global.huntflow.io/) — RU, борд
 - [DataArt](https://www.dataart.team/vacancies) — RU, ▂▄, en
-- [DestinyX](https://www.remotehub.com/company/destinyx/jobs) — RU
+- DestinyX — RU
 - [Devexperts](https://careers.devexperts.com/) — RU
 - [Ecommpay](https://careers.ecommpay.com/jobs) — RU, борд, ▂▄, свежие, en
-- [EPAM](https://www.epam.com/careers/job-listings) — RU
 - [Eqvilent](https://job-boards.greenhouse.io/eqvilentjobs) — RU, борд, ▂, релокация, en
 - [Exinity](https://www.exinity.com/about-us#work-with-us) — RU
-- [Feedzai](https://job-boards.greenhouse.io/feedzai) — борд, ▂▄▆, свежие, en
+- [Feedzai](https://careers.feedzai.com/) — ▂▄▆, свежие, en
 - [fin.dev](https://fin.dev/career/open-positions/) — RU, борд
 - [Finery Markets](https://finerymarkets.com/careers.html) — RU
 - FinHarbor — RU
@@ -230,7 +233,7 @@
 - [Freedom Finance](https://freedomfinance.bamboohr.com/careers) — RU, борд
 - [Freedom Holding](https://dreamjob.ru/employers/5173175/vakansii) — RU
 - [Freedom Pay](https://freedompay.kz/en/largebusiness/career) — RU
-- [Freedom24](https://www.linkedin.com/company/freedom24eu/jobs/) — RU
+- [Freedom24](https://apply.workable.com/freedomfinanceeu/) — RU, борд
 - [Gaviti](https://gaviti.com/careers/) — RU
 - [Halyk Bank](https://halykbank.kz/about/career) — RU
 - [HAPIC](https://www.linkedin.com/company/hapic-ltd/jobs/) — RU
@@ -241,11 +244,11 @@
 - [Inxy](https://www.inxy.io/careers) — RU
 - Kadmos — RU
 - [Kaspi.kz](https://job.kaspi.kz/) — RU
-- Klarna
-- [Kriya](https://www.linkedin.com/company/kriyafinance/jobs/) — RU
-- Lidion Bank
+- [Klarna](https://jobs.deel.com/job-boards/klarna) — борд
+- [Kriya](https://jobs.ashbyhq.com/allica-bank) — RU, борд
+- [Lidion Bank](https://lidion-bank-p-l-c.talexio.com/jobs) — борд
 - [MADFIN Tech](https://apply.workable.com/madfintech/) — борд
-- mano.bank
+- [mano.bank](https://manobank.teamtailor.com/) — борд
 - [Maroo](https://www.ycombinator.com/companies/maroo/jobs) — RU
 - [Mbanq](https://apply.workable.com/mbanq/) — RU, борд
 - [Mediacube](https://mediacube.io/en-AR/vacancies) — RU
@@ -261,26 +264,23 @@
 - [Nium](https://jobs.lever.co/nium) — борд, ▂▄▆, свежие, en
 - [Noda](https://join.noda.live/jobs) — RU, борд, ▂, en
 - [Nubank](https://jobs.ashbyhq.com/nubank) — борд, ▂▄▆, свежие, релокация, en
-- OneMarketData — RU
+- [OneMarketData](https://www.onetick.com/careers) — RU
 - [Osome](https://careers.osome.com/jobs) — RU, борд, ▂▄▆, свежие, en
 - [OXORIO](https://oxorioteam.notion.site/Careers-da7d5b13b81b495b9a8b3eaacdd424ab) — RU
 - [Oxygen](https://www.ycombinator.com/companies/oxygen/jobs) — RU
-- [P2P Validator](https://www.p2p.org/career) — RU
 - [Para](https://www.linkedin.com/company/paraducer/jobs/) — RU
 - [payabl.](https://apply.workable.com/payabl/) — борд, ▂▄▆, свежие, релокация, en
 - [Payme](https://payme-3.breezy.hr) — борд
 - [Payoneer](https://job-boards.greenhouse.io/payoneer) — борд, ▂▄▆, свежие, en
 - [Payop](https://payop.com/careers) — борд
-- Paysend — RU
-- Paysera
-- PAYSTRAX
-- payswix
+- [Paysend](https://paysend.com/careers) — RU
+- [Paysera](https://www.paysera.com/v2/en/career)
+- [PAYSTRAX](https://paystrax.com/career/)
+- [payswix](https://payswix.com/careers)
 - [PI UNION](https://www.linkedin.com/company/piunion/jobs/) — RU
 - Pile — RU
 - [Plaid](https://jobs.ashbyhq.com/plaid) — борд, ▂▄▆, свежие, en
-- [Plata Card](https://job-boards.greenhouse.io/platacard) — RU, борд, ▂▄▆, свежие, релокация, en
-- [Plata Card (ex
-  Different Technologies)](https://career.platacard.mx/join-the-team) — RU
+- [Plata Card (ex Different Technologies)](https://job-boards.greenhouse.io/platacard) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Praxis Tech](https://praxistech.bamboohr.com/careers) — борд, ▂, en
 - [Punto Pago](https://www.linkedin.com/company/punto-pago-s-a-/jobs/) — RU
 - [PVG Indonesia](https://pvg.co.id/job) — RU
@@ -290,7 +290,7 @@
 - [Revolut](https://www.revolut.com/careers/) — RU
 - [Rho](https://jobs.ashbyhq.com/rho) — борд, ▂▄▆, свежие, en
 - [RoboMarkets](https://robo.bamboohr.com/careers) — RU, борд, ▂▄, свежие, релокация, en
-- [Salmon](https://www.linkedin.com/company/salmonphilippines/jobs/) — RU
+- [Salmon](https://jobs.ashbyhq.com/salmon-group) — RU, борд
 - [Scalable Solutions](https://scalablesolutions.io/careers/vacancies) — RU, ▂, релокация, en
 - [Sibedge](https://sibedge.com/vacancy/) — RU
 - [Skyro](https://www.skyro.ph/vacancies) — RU
@@ -300,24 +300,23 @@
 - [Sumsub](https://careers.sumsub.com/jobs) — RU, борд, ▂▄▆, свежие, en
 - [Tabby](https://tabby.ai/en-AE/careers) — RU
 - [TAG](https://www.linkedin.com/company/tagmepk/jobs/) — RU
-- [Tangem](https://www.linkedin.com/company/tangem/jobs/) — RU
-- TaxDome — RU
+- [Tangem](https://join-tangem.careers.hibob.com/) — RU, борд
+- [TaxDome](https://careers.taxdome.com/) — RU
 - [TBC Bank](https://tbcbank.uz/ru/career/)
 - [Tide](https://job-boards.greenhouse.io/tide) — борд, ▂▄▆, свежие, en
 - TON Foundation — RU
 - [Tonik](https://tonikbank.com/careers) — RU
 - [Truv](https://jobs.lever.co/truv) — RU, борд, ▂, en
 - [Unlimit](https://jobs.lever.co/unlimit) — RU, борд, ▂▄▆, свежие, релокация, en
-- [Utorg](https://utorg.bamboohr.com/careers) — RU, борд
+- [Utorg](https://utorg.teamtailor.com/) — RU, борд
 - [UZCARD](https://tashkent.hh.uz/employer/4477948?tab=VACANCIES) — RU
 - [Vivid Money](https://careers.vivid.money/#vacancies) — RU
-- [Wallester](https://wallester.breezy.hr) — RU, борд
-- Wert — RU
+- [Wallester](https://wallester.bamboohr.com/careers) — RU, борд
 - [Wert.io](https://wert-io.notion.site/Careers-at-Wert-3554f1e5631f425295f979ad9926a296) — RU
-- Wirex — RU
+- [Wirex](https://wirex.bamboohr.com/careers) — RU, борд
 - [Wise](https://job-boards.greenhouse.io/wise) — борд, ▂▄, en
 - [Xsolla](https://jobs.lever.co/xsolla) — RU, борд, ▂▄▆, свежие, релокация, en
-- YouHodler — RU
+- [YouHodler](https://youhodler.bamboohr.com/careers) — RU, борд
 - [Zego](https://jobs.ashbyhq.com/zego) — борд, ▂▄▆, свежие, en
 - [ZION Development](https://hh.ru/employer/5398683?hhtmFrom=vacancy) — RU
 - [Àlber Blanc CAPITAL](https://alberblanc.teamtailor.com/jobs) — RU, борд, ▂, en
@@ -326,81 +325,81 @@
 
 ### Трейдинг / брокеры (61)
 
-- 3Commas — RU
+- [3Commas](https://jobs.ashbyhq.com/3commas) — RU, борд
 - [Akuna Capital](https://job-boards.greenhouse.io/akunacapital) — борд, ▂▄, свежие, en
 - Alpari — RU
-- AQR Capital
-- B2BROKER — RU
-- Balyasny Asset Management
+- [AQR Capital](https://job-boards.greenhouse.io/aqr) — борд
+- [B2BROKER](https://b2broker.com/careers/) — RU
+- [Balyasny Asset Management](https://www.bamfunds.com/careers)
 - [Belvedere Trading](https://jobs.lever.co/belvederetrading) — борд, ▂▄▆, свежие, en
-- BHFT — RU
+- [BHFT](https://careers.smartrecruiters.com/BHFT) — RU, борд
 - [Bitvavo](https://jobs.ashbyhq.com/bitvavo) — борд, ▂▄▆, свежие, релокация, en
 - [BlockTech](https://jobs.ashbyhq.com/blocktech) — борд, ▂▄, релокация, en
-- CFI Financial Group
+- [CFI Financial Group](https://apply.workable.com/cfi/) — борд
 - Citadel Securities
-- Currency.com — RU
-- Deriv
-- DRW
+- [Currency.com](https://careers.currency.com/) — RU
+- [Deriv](https://join.deriv.careers/)
+- [DRW](https://job-boards.greenhouse.io/drweng) — борд
 - Elm Trading
 - [Exactpro](https://careers.exactpro.com/careers) — RU
 - [EXANTE](https://careers.exante.eu/) — RU
 - [Exness](https://exness-careers.com) — RU, ▂▄▆, свежие, релокация, en
 - [ExodusPoint](https://job-boards.greenhouse.io/exoduspoint) — борд, ▂, en
-- Five Rings
+- [Five Rings](https://job-boards.greenhouse.io/fiveringsllc) — борд
 - [Flow Traders](https://job-boards.greenhouse.io/flowtraders) — борд, ▂▄▆, свежие, релокация, en
 - [FxPro](https://job-boards.greenhouse.io/fxpro) — RU, борд, ▂▄▆, свежие, релокация, en
 - [GSA Capital](https://job-boards.greenhouse.io/gsacapital) — борд, ▂, релокация, en
-- Headlands Technologies
-- Hudson River Trading
-- IMC Trading
+- [Headlands Technologies](https://job-boards.greenhouse.io/headlandstechnologiesllc) — борд
+- [Hudson River Trading](https://job-boards.greenhouse.io/wehrtyou) — борд
+- [IMC Trading](https://job-boards.greenhouse.io/imc) — борд
 - [Jane Street](https://job-boards.greenhouse.io/janestreet) — борд, ▂▄▆, свежие, релокация, en
 - [Jump Trading](https://job-boards.greenhouse.io/jumptrading) — борд, ▂▄▆, свежие, релокация, en
 - [JustMarkets](https://job-boards.greenhouse.io/justmarkets) — RU, борд, ▂▄▆, свежие, релокация, en
-- Libertex — RU
-- LiteFinance — RU
+- [Libertex](https://apply.workable.com/libertexgroup/) — RU, борд
+- [LiteFinance](https://www.litefinance.org/company/vacancy/) — RU
 - [Man Group](https://job-boards.greenhouse.io/mangroup) — борд, ▂▄▆, свежие, релокация, en
-- Millennium Management
+- [Millennium Management](https://career.mlp.com/careers)
 - Octa — RU
 - [Old Mission Capital](https://jobs.ashbyhq.com/old-mission-capital) — борд, ▂▄, свежие, en
 - Olymp Trade — RU
-- Optiver
+- [Optiver](https://www.optiver.com/join-us/jobs/)
 - [Point72](https://job-boards.greenhouse.io/point72) — борд, ▂▄▆, свежие, en
-- [QuadCode](https://jobs.lever.co/quadcode) — RU, борд, ▂▄, свежие, en
+- [QuadCode](https://jobs.eu.lever.co/quadcode) — RU, борд, ▂▄, свежие, en
 - [Quantlane](https://jobs.lever.co/quantlane) — борд, ▂, en
-- QuantRes
-- Qube Research & Technologies
-- Radix Trading
+- [QuantRes](https://quantres.com/Careers)
+- [Qube Research & Technologies](https://job-boards.greenhouse.io/quberesearchandtechnologies) — борд
+- [Radix Trading](https://job-boards.greenhouse.io/radixexperienced) — борд
 - [Robinhood](https://job-boards.greenhouse.io/robinhood) — борд, ▂▄▆, свежие, релокация, en
 - RoboForex — RU
-- Scalable Capital
+- [Scalable Capital](https://careers.smartrecruiters.com/ScalableGmbH) — борд
 - [Space307](https://space307.team/) — RU
 - [Squarepoint Capital](https://job-boards.greenhouse.io/squarepointcapital) — борд, ▂▄, релокация, en
-- Susquehanna
+- [Susquehanna](https://sig.com/careers/)
 - [Tower Research Capital](https://job-boards.greenhouse.io/towerresearchcapital) — борд, ▂▄▆, свежие, en
-- [Trade Republic](https://job-boards.greenhouse.io/traderepublic) — борд
+- [Trade Republic](https://job-boards.greenhouse.io/traderepublicbank) — борд
 - [Trading 212](https://jobs.ashbyhq.com/trading212) — борд, ▂▄▆, свежие, en
 - [TradingView](https://tradingview.teamtailor.com/jobs) — RU, борд, ▂▄▆, свежие, релокация, en
-- Two Sigma
-- Vatic Investments
-- Virtu Financial
+- [Two Sigma](https://careers.twosigma.com/)
+- [Vatic Investments](https://job-boards.greenhouse.io/vaticlabs) — борд
+- [Virtu Financial](https://job-boards.greenhouse.io/virtu) — борд
 - [Wincent](https://jobs.ashbyhq.com/wincent) — борд, ▂▄, свежие, релокация, en
-- Wolverine Trading
+- [Wolverine Trading](https://www.wolve.com/open-positions)
 - [WorldQuant](https://job-boards.greenhouse.io/worldquant) — борд, ▂▄▆, свежие, релокация, en
 - [XTX Markets](https://job-boards.greenhouse.io/xtxmarketstechnologies) — борд, ▂▄, свежие, en
 
-### iGaming / беттинг (73)
+### iGaming / беттинг (72)
 
 - [01.tech](https://01.tech/career)
 - 1win — RU
 - [3 Oaks Gaming](https://apply.workable.com/3-oaks-gaming/) — борд, ▂▄, свежие, релокация, en
 - [888 Holdings](https://careers.evokeplc.com/en/jobs/) — борд
-- 8B
+- [8B](https://www.8b.world/careers)
 - AdmiralBet
 - [AloPlay](https://aloplay.bamboohr.com/careers) — борд
 - [Altenar](https://altenar.bamboohr.com/careers) — RU, борд, ▂▄, релокация, en
 - [ARRISE](https://arrise.com/careers)
 - BC.Game
-- [BCraft Software](https://bcraft.com/careers#open-position) — RU
+- BCraft Software — RU
 - [bet365](https://www.bet365careers.com/all-jobs) — борд
 - BetB2B — RU
 - [Betby](https://betby.com/careers/) — RU, борд, ▂▄▆, свежие, релокация, en
@@ -408,23 +407,22 @@
 - [Betsson Group](https://job-boards.greenhouse.io/betsson) — борд, ▂▄▆, свежие, релокация, en
 - [BGaming](https://bgaming.com/careers) — RU, борд
 - [DeepRiver Soft](https://deepriversoft.bamboohr.com/careers) — борд
-- Digitain
+- [Digitain](https://www.digitain.com/open-vacancies/)
 - [Endorphina](https://endorphina.com/career-list) — RU, борд
 - [Entain](https://entaincareers.com/job-search/) — борд
-- [EvenBet Gaming](https://evenbeter.com/careers/) — RU, борд
-- Evenbeter
+- [Evenbeter (EvenBet Gaming)](https://evenbeter.com/careers/) — RU
 - [EveryMatrix](https://everymatrix.teamtailor.com/) — борд
 - [Evolution Gaming](https://careers.smartrecruiters.com/Evolution) — борд
 - [Fliff](https://jobs.lever.co/Fliff) — борд, ▂, en
-- Flutter Entertainment
+- [Flutter Entertainment](https://flutter.com/careers/)
 - [GameBeat](https://gamebeat.com/careers) — RU
 - GameIQ
-- Gamingsoft
+- [Gamingsoft](https://www.gamingsoft.com/careers)
 - GAMMAPLUS
 - [Heliocore](https://heliocore.net/) — борд, ▂▄, en
 - IN8INITY
-- [InkTech](https://inktech.org/career) — RU
-- Kendoo
+- InkTech — RU
+- [Kendoo](https://kendoo.com/careers)
 - [Kindred Group](https://jobs.ashbyhq.com/kindred) — борд, ▂▄, свежие, en
 - Leon — RU
 - [LeoVegas Group](https://jobs.ashbyhq.com/leovegasgroup) — борд, ▂▄▆, свежие, en
@@ -447,7 +445,7 @@
 - Royal Partners
 - Satoshi Gaming Group
 - SBTech
-- Skywind — RU
+- [Skywind](https://careers.skywindgroup.com/) — RU
 - [Slotegrator](https://slotegrator.pro/careers/) — RU, борд
 - [Soft2Bet](https://job-boards.greenhouse.io/soft2bet) — RU, борд, ▂▄▆, свежие, релокация, en
 - [SoftConstruct](https://peopleforce.softconstruct.com/careers) — RU, борд
@@ -455,7 +453,7 @@
 - [SoftSwiss](https://careers.softswiss.com/vacancies/) — RU, борд
 - [Sporty Group](https://job-boards.greenhouse.io/sportygroup) — борд, ▂▄▆, свежие, релокация, en
 - [Torrero](https://torrero.bamboohr.com/careers) — RU, борд, ▂▄▆, en
-- TVBET
+- [TVBET](https://tvbet.tv/karera/)
 - Uplatform — RU
 - Vegangster
 - [VGW](https://www.vgw.co/jobs/) — борд
@@ -467,19 +465,20 @@
 ### Крипто / web3 (47)
 
 - 1010 trading — RU
-- [1inch](https://jobs.lever.co/1inch) — RU, борд, ▂▄, свежие, релокация, en
-- Anchorage Digital
+- [1inch (1inch Network)](https://jobs.lever.co/1inch) — RU, борд, ▂▄, свежие, релокация, en
+- [Anchorage Digital](https://jobs.lever.co/anchorage) — борд
 - [Aurora Labs](https://www.linkedin.com/company/auroralabs/jobs/) — RU
 - [Binance](https://jobs.lever.co/binance) — борд, ▂, en
 - [Bitfury](https://www.linkedin.com/company/bitfury/jobs/) — RU
-- Bitget
+- [Bitget](https://www.bitget.com/hire)
 - [Bitsgap](https://www.linkedin.com/company/bitsgap/jobs/) — RU
-- [Blockchain family](https://github.com/blockchain-family) — RU
+- Blockchain family — RU
 - [Bvnk](https://job-boards.greenhouse.io/bvnk) — борд, ▂▄▆, свежие, en
 - [Bybit](https://job-boards.greenhouse.io/bybit) — борд, ▂▄▆, свежие, релокация, en
-- Chainalysis
+- [Chainalysis](https://jobs.ashbyhq.com/chainalysis-careers) — борд
 - [Chainlink Labs](https://chainlinklabs.com/open-roles) — RU
 - [Circle](https://circle.wd1.myworkdayjobs.com/Circle) — борд
+- [Cloudless Labs (Fluence Labs, Fluence Cloud)](https://cloudless.dev/careers/) — RU
 - [Coinbase](https://job-boards.greenhouse.io/coinbase) — борд, ▂▄▆, свежие, релокация, en
 - [CoinStats](https://jobs.smartrecruiters.com/CoinStats) — RU, борд
 - [Crypto.com](https://jobs.lever.co/crypto) — борд, ▂▄▆, свежие, en
@@ -487,14 +486,13 @@
 - [EMCD](https://www.careers-page.com/emcd#openings) — RU
 - Fanzee Labs — RU
 - [Fireblocks](https://job-boards.greenhouse.io/fireblocks) — борд, ▂▄▆, свежие, en
-- [Gate.io](https://jobs.lever.co/gate) — борд, ▂, en
+- Gate.io
 - [Gemini](https://job-boards.greenhouse.io/gemini) — борд, ▂▄, свежие, en
-- Hacken
+- [Hacken](https://hacken.io/careers/)
 - [Helius](https://jobs.ashbyhq.com/helius) — борд, ▂▄, en
-- HTX
-- Huobi/HTX
-- Kraken
-- KuCoin
+- HTX (ex Huobi)
+- [Kraken](https://jobs.ashbyhq.com/Payward) — борд
+- [KuCoin](https://www.kucoin.com/careers)
 - [LATOKEN](https://latoken.com/careers) — RU
 - [Ledger](https://jobs.ashbyhq.com/ledger) — борд, ▂▄, en
 - [Matter Labs (zkSync)](https://jobs.ashbyhq.com/matter-labs) — RU, борд
@@ -502,23 +500,23 @@
 - [MoonPay](https://jobs.lever.co/moonpay) — RU, борд, ▂▄▆, свежие, релокация, en
 - [OKX](https://job-boards.greenhouse.io/okx) — борд, ▂▄▆, свежие, en
 - [OpenZeppelin](https://job-boards.greenhouse.io/openzeppelin) — борд, ▂▄▆, свежие, en
-- [P2P.org](https://apply.workable.com/p2p/) — RU, борд
+- [P2P.org (P2P Validator)](https://apply.workable.com/p2p/) — RU, борд
 - [Paybis](https://paybis.com/uk/career/) — RU, ▂, en
 - [Phantom](https://jobs.ashbyhq.com/phantom) — борд, ▂▄▆, свежие, en
 - [Sensorium](https://www.linkedin.com/company/sensoriumxr/jobs/) — RU
-- [Sweatcoin](https://www.linkedin.com/company/sweatcoin/jobs/) — RU
+- [Sweatcoin](https://sweatcoin.teamtailor.com/) — RU, борд
 - [TRM Labs](https://jobs.ashbyhq.com/trm-labs) — борд, ▂▄▆, свежие, en
-- Wallet — RU
+- [Walt (ex Wallet)](https://top.co/careers?company=Walt) — RU
 - [WhiteBIT](https://job-boards.greenhouse.io/wgroup) — RU, борд, ▂▄▆, свежие, en
-- Wintermute
+- [Wintermute](https://www.wintermute.com/company/opportunities)
 - [XProtocol](https://destinyx.com/careers) — RU
 - [Zerion](https://jobs.lever.co/zerion) — RU, борд
 
-### Adtech / martech (36)
+### Adtech / martech (37)
 
-- [Adapty](https://adapty.peopleforce.io/careers) — RU
-- Admitad — RU
-- [AdTech Holding](https://www.linkedin.com/company/adtech-holding/jobs/) — RU
+- [Adapty](https://adapty.io/careers/) — RU
+- [Admitad](https://careers.mitgo.com/vacancies/) — RU
+- [AdTech Holding](https://adtechholding.bamboohr.com/careers) — RU, борд
 - [Ahrefs](https://job-boards.greenhouse.io/ahrefsjobs) — RU, борд, ▂▄, свежие, en
 - [AI Digital](https://aidigital.recruitee.com) — RU, борд, ▂▄▆, en
 - Aitarget — RU
@@ -528,30 +526,31 @@
 - [Appodeal](https://job-boards.greenhouse.io/appodeal) — RU, борд, ▂▄, свежие, релокация, en
 - [Braze](https://job-boards.greenhouse.io/braze) — борд, ▂▄▆, свежие, релокация, en
 - [Buffer](https://jobs.ashbyhq.com/buffer) — борд, ▂, en
+- [Bïrch (Birch, ex Revealbot)](https://birch-team.notion.site/Careers-at-B-rch-63ba4c64498e4bb39d91d53087fab75b) — RU
 - [Carrot quest](https://www.carrotquest.io/vacancy/) — RU
 - [Criteo](https://careers.criteo.com/en/jobs) — RU
 - [Customer.io](https://job-boards.greenhouse.io/customerio) — борд, ▂▄▆, свежие, en
 - [Disqo](https://jobs.lever.co/disqo) — RU, борд, ▂, en
 - [Evido](https://job.evido.me/#rec183886406) — RU
-- HubSpot
+- [HubSpot](https://job-boards.greenhouse.io/hubspotjobs) — борд
 - [Influ2](https://jobs.lever.co/influ2) — RU, борд, ▂▄, свежие, en
 - [Iterable](https://jobs.ashbyhq.com/iterable) — борд, ▂▄▆, свежие, en
 - [Lemon AI](https://www.linkedin.com/company/lemon-ai/jobs/) — RU
 - [Mindbox](https://jobs.mindbox.ru/) — RU
 - [Mixpanel](https://job-boards.greenhouse.io/mixpanel) — борд, ▂▄▆, свежие, en
-- Optimizely
-- [PropellerAds](https://www.linkedin.com/company/propeller-ads-media/jobs/) — RU
+- [Optimizely](https://careers.smartrecruiters.com/Optimizely) — борд
+- [PropellerAds](https://adtechholding.bamboohr.com/careers) — RU, борд
 - [RedTrack](https://join.com/companies/redtrackio) — RU
 - [ReelPilot](https://www.linkedin.com/company/reelpilot/jobs/) — RU
 - [RTB House](https://job-boards.greenhouse.io/rtbhouse) — борд, ▂▄▆, свежие, en
 - [Scalefinal](https://team.scalefinal.com/job-openings/) — RU
-- Segment
+- [Segment](https://jobs.twilio.com/careers)
 - [Semrush](https://careers.semrush.com/en/jobs/) — RU
 - [SplitMetrics](https://jobs.ashbyhq.com/splitmetrics) — RU, борд, ▂▄, свежие, en
 - [SVMD](https://www.linkedin.com/company/svmd-io/jobs/) — RU
 - [Trapster](https://www.trapster.gg/careers) — RU
-- Windsor.ai
-- YouScan — RU
+- [Windsor.ai](https://windsor.ai/careers/)
+- [YouScan](https://youscan.io/careers/) — RU
 
 ### Devtools / инфраструктура (119)
 
@@ -560,9 +559,9 @@
 - [Akuity](https://job-boards.greenhouse.io/akuity) — борд, ▂▄, свежие, en
 - [Apify](https://jobs.ashbyhq.com/apify) — борд, ▂▄▆, свежие, en
 - [Astronomer](https://jobs.ashbyhq.com/astronomer) — борд, ▂▄▆, свежие, релокация, en
-- Auth0
+- [Auth0](https://www.okta.com/company/careers/)
 - [Azul](https://jobs.lever.co/azul) — борд, ▂▄, свежие, релокация, en
-- Banuba — RU
+- [Banuba](https://www.banuba.com/careers) — RU
 - [Baseten](https://jobs.ashbyhq.com/baseten) — борд, ▂▄▆, свежие, en
 - [Camunda](https://jobs.ashbyhq.com/camunda) — борд, ▂▄▆, свежие, en
 - [Canonical](https://job-boards.greenhouse.io/canonical) — борд, ▂▄▆, свежие, en
@@ -573,50 +572,51 @@
 - [ClickHouse](https://jobs.ashbyhq.com/clickhouse) — RU, борд, ▂▄▆, свежие, en
 - [Cloudflare](https://job-boards.greenhouse.io/cloudflare) — борд, ▂▄▆, свежие, en
 - [CloudLinux](https://apply.workable.com/cloudlinux-1/) — RU, борд, ▂▄, свежие, en
-- Cloudsmith
+- [Cloudsmith](https://cloudsmith.com/careers)
 - [Coder](https://jobs.ashbyhq.com/coder) — борд, ▂▄▆, свежие, en
 - CodeSandbox
 - [Cognition](https://jobs.ashbyhq.com/cognition) — борд, ▂▄▆, свежие, релокация, en
 - [Confluent](https://jobs.ashbyhq.com/confluent) — борд
 - [CoreWeave](https://job-boards.greenhouse.io/coreweave) — борд, ▂▄▆, свежие, релокация, en
-- Crusoe Energy
-- Cursor
+- [Crusoe Energy](https://jobs.ashbyhq.com/Crusoe) — борд
+- [Cursor](https://cursor.com/careers)
 - [CVAT](https://www.cvat.ai/careers) — борд, ▂▄, релокация, en
-- Dagster Labs
+- [Dagster Labs](https://www.prefect.io/careers)
 - [Dalaran AI](https://www.dalaranai.com/careers.html) — RU
 - [Databricks](https://job-boards.greenhouse.io/databricks) — борд, ▂▄▆, свежие, релокация, en
 - [Datadog](https://job-boards.greenhouse.io/datadog) — борд, ▂▄▆, свежие, релокация, en
-- dbt Labs
+- [dbt Labs](https://www.getdbt.com/about-us/careers)
 - Deno
-- DigitalOcean
-- Dynatrace
+- [DigitalOcean](https://job-boards.greenhouse.io/digitalocean98) — борд
+- [Dynatrace](https://www.dynatrace.com/careers/jobs/)
 - [Elastic](https://job-boards.greenhouse.io/elastic) — борд, ▂▄▆, свежие, en
 - [Fastly](https://job-boards.greenhouse.io/fastly) — борд, ▂▄▆, свежие, en
 - [Fireworks AI](https://jobs.ashbyhq.com/fireworks) — борд, ▂▄▆, свежие, релокация, en
 - [Fivetran](https://job-boards.greenhouse.io/fivetran) — борд, ▂▄▆, свежие, en
-- FusionAuth
+- [FusionAuth](https://fusionauth.io/careers)
 - [Gcore](https://careers.smartrecruiters.com/Gcore) — RU, борд, ▂▄▆, en
-- GitHub
+- [Gel (ex EdgeDB / Edge DB)](https://www.geldata.com/careers) — RU
+- [GitHub](https://github.com/about/careers)
 - [GitLab](https://job-boards.greenhouse.io/gitlab) — RU, борд, ▂▄▆, свежие, en
 - [Grafana Labs](https://job-boards.greenhouse.io/grafanalabs) — борд, ▂▄▆, свежие, en
-- Groq
-- Harness
-- HashiCorp
+- [Groq](https://jobs.gem.com/groq) — борд
+- [Harness (Split.io)](https://job-boards.greenhouse.io/harnessinc) — борд
+- [HashiCorp](https://www.hashicorp.com/careers)
 - [Honeycomb](https://job-boards.greenhouse.io/honeycomb) — борд, ▂▄, свежие, en
 - [Hugging Face](https://apply.workable.com/huggingface/) — борд, ▂, en
 - [Imply](https://job-boards.greenhouse.io/imply) — борд, ▂, en
-- Insomnia
+- [Insomnia](https://careers.konghq.com/)
 - [ISPsystem](https://job.ispsystem.ru/) — RU, ru (пример на русском от 2026-12-21)
 - [JetBrains](https://job-boards.greenhouse.io/jetbrains) — RU, борд, ▂▄, свежие, релокация, en
 - [JFrog](https://job-boards.greenhouse.io/jfrog) — борд, ▂▄▆, свежие, en
 - [Lambda Labs](https://jobs.ashbyhq.com/lambda) — борд, ▂▄▆, свежие, en
 - [LangChain](https://jobs.ashbyhq.com/langchain) — борд, ▂▄▆, свежие, en
 - [LaunchDarkly](https://job-boards.greenhouse.io/launchdarkly) — борд, ▂▄▆, свежие, en
-- Linode
+- [Linode](https://www.akamai.com/careers)
 - [LlamaIndex](https://jobs.ashbyhq.com/llamaindex) — борд, ▂▄, en
 - [Lokalise](https://job-boards.greenhouse.io/lokalise) — RU, борд, ▂, en
 - [Materialize](https://jobs.ashbyhq.com/materialize) — борд, ▂▄, en
-- Mirantis — RU
+- [Mirantis](https://www.mirantis.com/careers/) — RU
 - [Modal](https://jobs.ashbyhq.com/modal) — борд, ▂▄▆, свежие, релокация, en
 - [n8n](https://jobs.ashbyhq.com/n8n) — борд, ▂▄▆, свежие, релокация, en
 - [Nebius](https://job-boards.greenhouse.io/nebius) — RU, борд, ▂▄▆, свежие, релокация, en
@@ -624,24 +624,24 @@
 - [Neon](https://jobs.lever.co/neon) — RU, борд, ▂, en
 - [Netlify](https://job-boards.greenhouse.io/netlify) — борд, ▂, en
 - [New Relic](https://job-boards.greenhouse.io/newrelic) — борд, ▂▄▆, свежие, релокация, en
-- NGINX (F5) — RU
+- [NGINX (F5)](https://ffive.wd5.myworkdayjobs.com/f5jobs) — RU, борд
 - [Nutrient](https://ats.rippling.com/nutrient/jobs) — борд, ▂▄, en
 - [PagerDuty](https://job-boards.greenhouse.io/pagerduty) — борд, ▂▄▆, свежие, en
-- Parallels — RU
+- [Parallels](https://www.parallels.com/careers/) — RU
 - [Percona](https://jobs.ashbyhq.com/percona) — RU, борд, ▂▄▆, свежие, en
 - [Pinecone](https://jobs.ashbyhq.com/pinecone) — борд, ▂▄, en
 - [Plesk](https://webpros.rec.pro.ukg.net/WEB1501WEBP/JobBoard/1c6cf7c0-2d14-4575-906b-78213c1ced24/?q=&o=postedDateDesc&w=&wc=&we=&wpst=) — RU
-- [PostHog](https://jobs.ashbyhq.com/posthog) — борд, ▂▄, свежие, en
-- Postman
+- [PostHog](https://posthog.com/careers) — ▂▄, свежие, en
+- [Postman](https://www.postman.com/company/careers/open-positions/)
 - [Prefect](https://jobs.ashbyhq.com/prefect) — борд, ▂, en
-- ProxySQL
+- [ProxySQL](https://proxysql.com/careers)
 - [Qdrant](https://apply.workable.com/qdrant/) — RU, борд
 - [Railway](https://jobs.ashbyhq.com/railway) — борд, ▂, en
 - [Render](https://jobs.ashbyhq.com/render) — борд, ▂▄▆, свежие, en
-- Replicate
+- [Replicate](https://replicate.com/about)
 - [Replit](https://jobs.ashbyhq.com/replit) — борд, ▂▄▆, свежие, релокация, en
 - [Resend](https://jobs.ashbyhq.com/resend) — борд, ▂▄▆, свежие, en
-- Retool
+- [Retool](https://retool.com/careers)
 - [RevenueCat](https://jobs.ashbyhq.com/revenuecat) — борд, ▂▄▆, свежие, en
 - Rockset
 - [Sentry](https://jobs.ashbyhq.com/sentry) — борд, ▂▄, релокация, en
@@ -649,14 +649,13 @@
 - [SigNoz](https://jobs.ashbyhq.com/signoz) — борд, ▂▄▆, свежие, en
 - [SingleStore](https://job-boards.greenhouse.io/singlestore) — RU, борд, ▂▄, en
 - [Snowflake](https://jobs.ashbyhq.com/snowflake) — борд, ▂▄▆, свежие, релокация, en
-- Sourcegraph
-- Split.io
-- Splunk
+- [Sourcegraph](https://job-boards.greenhouse.io/sourcegraph91) — борд
+- [Splunk](https://careers.cisco.com/global/en/splunk)
 - [StackBlitz](https://job-boards.greenhouse.io/stackblitz) — борд, ▂, en
 - [StarTree](https://job-boards.greenhouse.io/startree) — борд, ▂▄, en
 - [Stream](https://jobs.ashbyhq.com/stream) — борд, ▂▄, свежие, релокация, en
 - [Supabase](https://jobs.ashbyhq.com/supabase) — борд, ▂▄▆, свежие, en
-- SuperTokens
+- [SuperTokens](https://supertokens.com/careers)
 - [Tailscale](https://job-boards.greenhouse.io/tailscale) — борд, ▂▄▆, свежие, en
 - [Teleport](https://jobs.ashbyhq.com/goteleport) — RU, борд, ▂▄▆, свежие, en
 - [Temporal](https://jobs.ashbyhq.com/temporal) — RU, борд, ▂▄▆, свежие, en
@@ -668,31 +667,31 @@
 - [Vectara](https://job-boards.greenhouse.io/vectara) — борд, ▂▄, en
 - [Vercel](https://job-boards.greenhouse.io/vercel) — борд, ▂▄▆, свежие, релокация, en
 - [Virtuozzo](https://apply.workable.com/virtuozzo/) — RU, борд
-- Voximplant — RU
+- [Voximplant](https://voximplant.com/careers) — RU
 - [Weaviate](https://jobs.ashbyhq.com/weaviate) — борд, ▂, en
-- Weights & Biases
+- [Weights & Biases](https://job-boards.greenhouse.io/coreweave) — борд
 - [WorkOS](https://jobs.ashbyhq.com/workos) — борд, ▂▄, свежие, en
-- Zabbix — RU
+- [Zabbix](https://www.zabbix.com/career) — RU
 - [Zyte](https://apply.workable.com/zyte/) — борд, ▂▄, свежие, en
 
 ### Безопасность (60)
 
 - [1Password](https://jobs.ashbyhq.com/1password) — борд, ▂▄▆, свежие, en
-- Abnormal Security
+- [Abnormal Security](https://abnormal.ai/careers/open-roles)
 - [Acronis](https://www.acronis.com/en-us/careers/) — RU
 - [Action1](https://www.action1.com/career/) — RU, ▂▄▆, свежие, en
 - AdGuard — RU
-- Amnezia — RU
-- [Armis Security](https://job-boards.greenhouse.io/armissecurity) — RU, борд
+- [Amnezia](https://amnezia.org/careers) — RU
+- [Armis Security](https://careers.servicenow.com/jobs/?search=armis&origin=global) — RU
 - Astrill
 - [BigID](https://job-boards.greenhouse.io/bigid) — RU, борд, ▂▄▆, свежие, en
-- Bright Data
-- Cossack Labs — RU
-- CrowdStrike
-- Decodo
+- [Bright Data](https://brightdata.com/careers)
+- [Cossack Labs](https://www.cossacklabs.com/job/) — RU
+- [CrowdStrike](https://www.crowdstrike.com/careers/)
+- [Decodo](https://decodo.com/careers)
 - [Drata](https://jobs.ashbyhq.com/drata) — борд, ▂▄, свежие, en
-- EasyDMARC
-- ExpressVPN
+- [EasyDMARC](https://easydmarc.com/careers)
+- [ExpressVPN](https://www.expressvpn.com/jobs)
 - [Genesis Systems](https://genesis-systems.by/vakansii/) — борд
 - [Group-IB](https://job-boards.greenhouse.io/groupib) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Hack The Box](https://apply.workable.com/hack-the-box-ltd) — борд, ▂▄▆, свежие, релокация, en
@@ -702,21 +701,21 @@
 - Hide.me
 - hidemy.name — RU
 - [Ideco](https://ideco.ru/career) — RU
-- Infatica
-- IPRoyal
+- [Infatica](https://job-boards.greenhouse.io/infaticaltd) — борд
+- [IPRoyal](https://iproyal.com/careers/)
 - Kape Technologies
-- Kaspersky — RU
+- [Kaspersky](https://careers.kaspersky.ru/vacancies) — RU
 - Lacework
-- Lantern
+- [Lantern](https://lantern.io/careers)
 - [Material Security](https://jobs.ashbyhq.com/materialsecurity) — борд, ▂▄, свежие, en
-- Mullvad
+- [Mullvad](https://www.mullvad.careers/)
 - [Netwrix](https://www.netwrix.com/careers.html) — RU
 - [Nord Security](https://jobs.ashbyhq.com/nord-security) — борд, ▂▄▆, свежие, en
-- [Object First](https://www.linkedin.com/company/objectfirst/jobs/) — RU
+- [Object First](https://job-boards.greenhouse.io/objectfirsts) — RU, борд
 - [Orca Security](https://job-boards.greenhouse.io/orcasecurity) — борд, ▂▄▆, свежие, en
 - [Oxylabs](https://career.oxylabs.io/) — борд, ▂, en
-- Pango
-- Pomerium
+- [Pango](https://jobs.ashbyhq.com/point-wild) — борд
+- [Pomerium](https://www.pomerium.com/careers)
 - [Proton](https://job-boards.greenhouse.io/proton) — борд, ▂▄▆, свежие, en
 - Psiphon
 - PureVPN
@@ -725,7 +724,7 @@
 - [ReversingLabs](https://apply.workable.com/reversinglabs/) — борд, ▂▄▆, свежие, en
 - [SearchInform](https://searchinform.ru/company/jobs/) — RU, борд, ▂▄, ru (пример на русском от 2026-12-27)
 - [Security Vision](https://www.securityvision.ru/about/career/) — RU, борд, ru (пример на русском от 2026-12-21)
-- SentinelOne
+- [SentinelOne](https://job-boards.greenhouse.io/sentinellabs) — борд
 - [Snyk](https://jobs.ashbyhq.com/snyk) — борд, ▂▄▆, свежие, en
 - [SOAX](https://soax.com/career) — RU
 - StormWall — RU
@@ -733,33 +732,32 @@
 - [Tines](https://job-boards.greenhouse.io/tines) — борд, ▂▄▆, свежие, en
 - [Vanta](https://jobs.ashbyhq.com/vanta) — борд, ▂▄▆, свежие, en
 - [Wallarm](https://wallarm.recruitee.com) — RU, борд
-- Windscribe
-- Wiz
+- [Windscribe](https://windscribe.com/jobs)
+- [Wiz](https://job-boards.greenhouse.io/wizinc) — борд
 - [Yadda](https://jobs.ashbyhq.com/yadda) — RU, борд, ▂, en
 - [Zededa](https://zededa.com/company/careers/) — RU
 
-### E-commerce (50)
+### E-commerce (49)
 
 - [Accel Club](https://careers.accelclub.com/jobs) — RU
-- Allegro
+- [Allegro](https://jobs.allegro.eu/offer/)
 - Ananas E-commerce
-- ASOS
-- BigCommerce
-- Bol
+- [ASOS](https://www.asoscareers.com/job-search)
+- [BigCommerce](https://www.commerce.com/careers/)
+- [Bol](https://careers.bol.com/en/jobs/)
 - [Bolt](https://bolt.eu/en/careers/positions/) — RU, борд
 - [Chocofamily](https://chocofamily.kz/vacancies/) — RU
-- Competera — RU
+- [Competera](https://competera.ai/company/careers) — RU
 - [Constructor](https://jobs.ashbyhq.com/constructor) — RU, борд, ▂▄▆, свежие, en
 - [DataMilk](https://www.linkedin.com/company/datamilkapp/jobs/) — RU
-- Delivery Hero
-- DoorDash
-- [Ecwid](https://www.linkedin.com/company/ecwid/jobs/) — RU
+- [Delivery Hero](https://careers.deliveryhero.com/jobs)
+- [DoorDash](https://job-boards.greenhouse.io/doordashusa) — борд
 - [Eneba](https://jobs.ashbyhq.com/eneba) — борд
 - [Faire](https://job-boards.greenhouse.io/faire) — борд, ▂▄▆, свежие, релокация, en
 - [Farel](https://jobs.ashbyhq.com/farel) — RU, борд, ▂▄, свежие, en
 - [Farfetch](https://jobs.lever.co/farfetch) — борд, ▂▄▆, свежие, релокация, en
 - [FYUL](https://careers.fyul.com/jobs) — борд, ▂▄▆, свежие, en
-- Glovo
+- [Glovo](https://careers.glovoapp.com/careers/)
 - [GoPuff](https://jobs.lever.co/gopuff) — RU, борд, ▂▄▆, свежие, en
 - [HelloFresh](https://job-boards.greenhouse.io/hellofresh) — борд, ▂▄▆, свежие, релокация, en
 - [Instacart](https://job-boards.greenhouse.io/instacart) — борд, ▂▄▆, свежие, релокация, en
@@ -767,18 +765,18 @@
 - [Joom](https://apply.workable.com/joom/) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Kolesa Group](https://kolesa.group/career/job) — RU
 - [Kufar](https://kufar.huntflow.io/) — RU
-- Lightspeed (ex-Ecwid) — RU
+- [Lightspeed (ex Ecwid)](https://www.lightspeedhq.com/careers/openings/) — RU, ▂▄, en
 - [Lyka](https://lyka.com.au/careers) — RU, ▂▄, свежие, en
 - [Mercaux](https://mercaux.com/careers.html) — RU
 - [Monetha](https://www.monetha.io/careers/) — RU, ▂, en
-- [OLX Group](https://jobs.lever.co/olx) — борд, ▂▄▆, свежие, релокация, en
+- [OLX Group](https://jobs.eu.lever.co/olx) — RU, борд, ▂▄▆, свежие, релокация, en
 - [OUTSIDE DIGITAL (ex Kodix)](https://outside.digital/career) — RU
-- Ozon Tech — RU
-- Picnic
-- Rakuten
+- [Ozon Tech](https://career.ozon.ru/) — RU
+- [Picnic](https://jobs.picnic.app/en/jobs)
+- [Rakuten](https://global.rakuten.com/corp/careers/)
 - [Refurbed](https://job-boards.greenhouse.io/refurbed) — борд, ▂▄, свежие, en
-- Scentbird — RU
-- Shopify
+- [Scentbird](https://ats.rippling.com/scentbird/jobs) — RU, борд
+- [Shopify](https://www.shopify.com/careers)
 - [Spryker](https://job-boards.greenhouse.io/spryker) — RU, борд, ▂▄, свежие, en
 - [Syncle](https://careers.syncle.com/jobs) — RU, борд
 - [Uzum](https://people.uzum.com/career/ru/vacancies) — RU, борд
@@ -789,73 +787,74 @@
 - [Wolt](https://job-boards.greenhouse.io/wolt) — борд, ▂▄▆, свежие, релокация, ru en
 - [YallaHub](https://www.linkedin.com/company/yallahub/jobs/) — RU
 - [Yandex](https://yandex.com/jobs/vacancies) — RU
-- Zalando
+- [Zalando](https://jobs.zalando.com/en/jobs)
 
-### Travel (45)
+### Travel (46)
 
 - [Agoda](https://job-boards.greenhouse.io/agoda) — борд, ▂▄▆, свежие, релокация, en
 - [Airalo](https://jobs.lever.co/airalo) — борд, ▂▄, свежие, en
 - [Atlys](https://jobs.ashbyhq.com/atlys) — борд, ▂▄▆, свежие, релокация, en
 - [Aviasales](https://www.aviasales.com/about/vacancies) — RU, борд
-- Bnovo — RU
-- Booking.com
+- [Bnovo](https://bnovo.ru/jobs/) — RU
+- [Booking.com](https://careers.booking.com/)
 - [Cloudbeds](https://job-boards.greenhouse.io/cloudbeds) — борд, ▂▄▆, свежие, en
 - [Duffel](https://jobs.ashbyhq.com/duffel) — борд, ▂▄, свежие, en
-- eDreams ODIGEO
+- [eDreams ODIGEO](https://www.edreamsodigeocareers.com/jobs/)
 - [Emerging Travel Group](https://apply.workable.com/emerging-travel-group/) — RU, борд, ▂▄▆, свежие, en
-- Flightradar24
-- FlixBus
+- [Flightradar24](https://careers.flightradar24.com/jobs)
+- [FlixBus](https://job-boards.greenhouse.io/flix) — борд
 - [Freedom Travel (бывш. Aviata)](https://special.freedom-travel.kz/job/) — ru (пример на русском от 2026-12-27)
 - [GetYourGuide](https://jobs.ashbyhq.com/getyourguide) — борд, ▂▄▆, свежие, релокация, en
-- Guesty
+- [Guesty](https://www.guesty.com/careers/)
 - [Headout](https://jobs.ashbyhq.com/headout) — борд, ▂▄▆, свежие, релокация, en
-- Holafly
+- [Holafly](https://careers.holafly.com/jobs)
 - [Holidu](https://jobs.ashbyhq.com/holidu) — борд, ▂▄▆, свежие, en
 - HomeToGo
 - [Hopper](https://jobs.ashbyhq.com/hopper) — борд, ▂▄▆, свежие, en
-- Hostaway
-- Hostelworld
-- Hotelbeds
+- [Hostaway](https://hostaway.recruitee.com/) — борд
+- [Hostelworld](https://people.hostelworld.com/)
+- [Hotelbeds](https://www.hbxgroup.com/careers)
 - [Kiwi.com](https://jobs.ashbyhq.com/kiwi-com) — борд, ▂, релокация, en
-- Klook
+- [Klook](https://www.klook.com/careers/)
 - [Kupibilet](https://kupibilet.pro/) — RU, борд, ▂, ru
-- lastminute.com
+- [lastminute.com](https://corporate.lastminute.com/careers/jobs/)
 - Level.Travel — RU
 - [Lodgify](https://jobs.lever.co/lodgify) — борд, ▂▄▆, свежие, релокация, en
-- Mews
-- Navan
+- [Mews](https://www.mews.com/en/careers)
+- [Navan](https://job-boards.greenhouse.io/tripactions) — борд
 - Omio
 - [OneTwoTrip](https://team.onetwotrip.com/vacancies) — RU, борд
 - [RateHawk](https://apply.workable.com/ratehawk/) — RU, борд, ▂▄▆, свежие, релокация, en
 - [SiteMinder](https://jobs.ashbyhq.com/siteminder) — борд, ▂▄▆, свежие, en
-- Skyscanner
-- Tiqets
+- [Skyscanner](https://www.skyscanner.net/jobs)
+- [Tiqets](https://jobs.tiqets.work/)
 - [Tourlane](https://jobs.ashbyhq.com/tourlane) — борд, ▂▄, свежие, en
 - Travelata — RU
-- TravelLine — RU
-- Travelperk
+- [TravelLine](https://www.travelline.ru/career/) — RU
+- [Travelperk](https://jobs.ashbyhq.com/perk) — борд
 - [Tripadvisor](https://job-boards.greenhouse.io/tripadvisor) — борд, ▂▄▆, свежие, en
 - [Tripster](https://tripster.huntflow.io/) — RU, борд
 - [Trivago](https://job-boards.greenhouse.io/trivago) — борд, ▂▄▆, свежие, релокация, en
 - Tutu — RU
+- [YouTravel.me (Tripsider)](https://ytme.atlassian.net/wiki/spaces/TM/overview?homepageId=1142587551) — RU
 
-### Edtech (34)
+### Edtech (33)
 
 - Algonova School — RU
 - [Almanax - Education Architecture](https://www.linkedin.com/company/almanaxlondon/jobs/) — RU
-- [Buddy.ai](https://wellfound.com/company/buddyai) — RU
+- [Buddy.ai](https://buddy.ai/en/careers) — RU
 - [Careerist](https://www.careerist.com/jobs) — RU
 - [Coding Invaders](https://www.linkedin.com/company/codinginvaders/jobs/) — RU
-- [Coursera](https://job-boards.greenhouse.io/coursera) — борд
-- [DelighteX](https://delightex.com/#All-openings) — RU
+- [Coursera](https://careers.coursera.com/)
+- DelighteX — RU
 - [Duolingo](https://job-boards.greenhouse.io/duolingo) — борд, ▂▄▆, свежие, релокация, en
 - [EBAC](https://www.linkedin.com/school/ebaconline/jobs/) — RU
 - [Enki](https://www.linkedin.com/company/enki-com/jobs/) — RU
 - [EWA Learn Languages](https://appewa.bamboohr.com/careers) — RU, борд
-- [Fluently](https://getfluently.notion.site/2916a9ce04d980018c74d881e05c86cd?v=2916a9ce04d9809999aa000c8b4d88e2) — RU
+- [Fluently](https://getfluently.app/careers) — RU
 - [Geeklama](https://hh.ru/employer/4616034) — RU
 - [Headway](https://jobs.ashbyhq.com/headway) — RU, борд, ▂▄▆, свежие, en
-- [Hyperskill](https://hi.hyperskill.org/careers) — RU
+- [Hyperskill](https://hyperskill.org/careers) — RU
 - [IntellectoKids](https://career.intellectokids.com/career) — RU
 - [Kodland](https://kodlandcareer.notion.site/kodlandcareer/Jobs-at-Kodland-32dbf4cd9577449bab2a6945f89c47ba) — RU
 - [Laoshi](https://laoshi.io/careers/) — RU
@@ -865,15 +864,14 @@
 - [Novakid](https://novakidteachers.recruitee.com) — RU, борд, ▂, en
 - [Oneday](https://www.linkedin.com/school/onedayio/jobs/) — RU
 - [Outschool](https://jobs.ashbyhq.com/outschool) — RU, борд, ▂, en
-- Praktika.аi — RU
+- [Praktika.ai](https://praktika.teamtailor.com/) — RU, борд
 - [Preply](https://jobs.ashbyhq.com/preply) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Refocus](https://www.linkedin.com/company/refocusme/) — RU
 - [Reinvention Academy](https://reinvention-academy.notion.site/join-our-amazing-team-at-reinvention-academy-program-manager) — RU
 - [Skillshare](https://apply.workable.com/skillshare/) — борд, ▂, en
-- Skyeng — RU
-- TripleTen — RU
-- [TripleTen (ex Practicum)](https://www.comeet.com/jobs/tripleten/98.008) — RU
-- Udemy
+- [Skyeng](https://vacancies.skyeng.ru/) — RU
+- [TripleTen (ex Practicum)](https://www.comeet.com/jobs/tripleten/98.008) — RU, борд
+- [Udemy](https://about.udemy.com/careers/)
 - [Ultima.School](https://www.linkedin.com/company/ultimaschool/jobs/) — RU
 
 ### Healthtech (33)
@@ -881,9 +879,9 @@
 - [amma pregnancy tracker](https://amma-family.breezy.hr) — RU, борд
 - [Aspect App](https://www.linkedin.com/company/aspectapp/jobs/) — RU
 - [Benchling](https://jobs.ashbyhq.com/benchling) — борд, ▂▄▆, свежие, релокация, en
-- BetterMe — RU
+- [BetterMe](https://betterme.breezy.hr) — RU, борд
 - Carbon Health
-- Cedar
+- [Cedar](https://job-boards.greenhouse.io/careportalinc) — борд
 - [Compass Pathways](https://job-boards.greenhouse.io/compasspathways) — RU, борд, ▂▄▆, свежие, en
 - [Corti](https://jobs.ashbyhq.com/corti) — борд, ▂▄▆, свежие, релокация, en
 - [Endel](https://www.linkedin.com/company/endelsound/jobs/) — RU
@@ -891,28 +889,28 @@
 - [Flo Health](https://job-boards.greenhouse.io/flohealth) — RU, борд, ▂▄▆, свежие, en
 - [FORMEL Skin](https://www.linkedin.com/company/formelskin/) — RU
 - [i-BrainTech](https://www.i-brain.tech/careers) — RU
-- [Imperfect Tech](https://imperfect-tech.notion.site/Job-Board-b75d9553e4224d29a5de52ebe26264ed) — RU
-- [Impress](https://www.linkedin.com/company/impress-orthodontics/jobs/) — RU
+- Imperfect Tech — RU
+- [Impress](https://impress.teamtailor.com/) — RU, борд
 - [LIFEMOST](https://most-team.notion.site/LIFEMOST-HIRES-33da8841c5de4fab922ec9a3b7343789) — RU
 - [Loóna](https://loonaapp.notion.site/Work-at-Lo-na-fa2a632a634b4bf5967843897e3d09ec) — RU
 - [Luxoft](https://career.luxoft.com/jobs) — RU, ▂, en
 - [Medvidi](https://medvidi.com/careers/#open-roles) — RU, ▂▄, en
 - [Neatsy](https://neatsy.notion.site/neatsy/Careers-at-Neatsy-d100c73967b44a7292da17b2daf6b27d) — RU
-- [Noom](https://job-boards.greenhouse.io/noomgrowth) — RU, борд
+- [Noom](https://jobs.ashbyhq.com/noom-inc) — RU, борд
 - [Nozomi](https://speckled-shame-010.notion.site/Project-Manager-2f386905ce35804ea3d2ffd93d9ff8ac) — RU
 - [ornament](https://ornament.health/ru/career) — RU
-- Oscar Health
+- [Oscar Health](https://job-boards.greenhouse.io/oscar) — борд
 - PharmBonus — RU
 - [Ro](https://jobs.lever.co/ro) — борд, ▂▄▆, свежие, en
 - [SleepDoctor](https://job-boards.greenhouse.io/sleepdoctor) — RU, борд, ▂▄, en
 - [SLSBMB](https://www.linkedin.com/company/slsbmb/jobs/) — RU
 - [Sword Health](https://job-boards.greenhouse.io/swordhealth) — борд, ▂▄▆, свежие, en
-- Tempus AI
+- [Tempus AI](https://www.tempus.com/about-us/#careers)
 - [Welltory](https://welltory.notion.site/Welltory-Careers-566fd899967c49dfa45c7b7b7cb04931) — RU
 - [XPANCEO](https://www.linkedin.com/company/xpanceo/jobs/) — RU
 - Zing Coach — RU
 
-### Геймдев (105)
+### Геймдев (104)
 
 - [11 bit studios](https://11bitstudios.recruitee.com/) — борд
 - [110 Industries](https://www.linkedin.com/company/110-industries/jobs/) — RU
@@ -933,15 +931,14 @@
 - [Easybrain](https://jobs.lever.co/easybrain) — RU, борд, ▂, релокация, en
 - [Epic Games](https://job-boards.greenhouse.io/epicgames) — борд, ▂▄▆, свежие, релокация, en
 - [Epic RP](https://epic-gta.com/vacancy) — RU, борд
-- [Eschatology Entertainment](https://eschatology-entertainment.com/) — RU
+- Eschatology Entertainment — RU
 - [ex corp.](https://excorp.gg/career) — RU
 - [Expload](https://www.linkedin.com/company/exploadcom/jobs/) — RU
-- [G5 Entertainment AB](https://jobs.g5e.com/) — RU
-- [G5 Games](https://jobs.g5.com/ru) — RU, ▂, релокация, ru en
+- [G5 Games (G5 Entertainment)](https://jobs.g5.com/ru) — RU, ▂, релокация, ru en
 - [Gaijin Entertainment](https://gaijinent.com/job) — RU, ▂, en
 - [Gameloft](https://gameloft.teamtailor.com/) — борд
 - [Gameram](https://www.linkedin.com/company/gameram/jobs/) — RU
-- [GAMETEQ](https://tbilisi.headhunter.ge/employer/9235034) — RU
+- [GAMETEQ](https://gameteq.com/career) — RU
 - [Gismart](https://jobs.ashbyhq.com/gismart) — RU, борд, ▂▄, свежие, en
 - [Glera Games](https://glerahr.global.huntflow.io/) — RU, борд
 - [Helio Games](https://heliogames.com/careers) — RU
@@ -956,7 +953,7 @@
 - [King](https://careers.king.com/us/en/search-results) — борд
 - [Kolibri Games](https://jobs.lever.co/kolibrigames) — борд
 - [Larian Studios](https://jobs.lever.co/larian) — борд
-- [Legionfarm](https://job.lfcarry.com/) — RU
+- Legionfarm — RU
 - [Lessmore](https://lessmore.games/lessmore/careers/)
 - [MadOut Games](https://www.madoutgames.com/en/careers/jobs) — RU, борд
 - Melsoft Games — RU
@@ -967,7 +964,7 @@
 - [MYTONA](https://www.mytona.com/careers) — RU
 - [Nekki](https://nekki.com/#vacancies) — RU
 - [Nexters](https://www.nexters.com/careers/) — RU
-- Niantic
+- [Niantic](https://careers.scopely.com/us/en)
 - [Nordeus](https://job-boards.greenhouse.io/nordeus) — борд, ▂, релокация, en
 - [OpenMyGame](https://openmygame.com/#_jobs) — RU
 - [Outfit7](https://www.outfit7.com/careers/jobs) — борд, ▂▄, релокация, en
@@ -985,9 +982,9 @@
 - [Qube](https://qube3dstudio.com/careers/)
 - [Realix](https://telegra.ph/Game-designer-v-Realix-04-16) — RU
 - [Remedy Entertainment](https://www.remedygames.com/careers#open-positions)
-- [Riot Games](https://job-boards.greenhouse.io/riotgames) — борд, ▂▄▆, свежие, релокация, en
+- [Riot Games](https://www.riotgames.com/en/work-with-us) — ▂▄▆, свежие, релокация, en
 - [RJ Games](https://rj-games.com/vacs) — RU
-- Rovio
+- [Rovio](https://www.rovio.com/open-positions/)
 - [Saber Interactive](https://saber.games/careers) — RU, борд
 - [Saygames](https://saygameshr.global.huntflow.io/) — RU, борд
 - [Scorewarrior](https://jobs.ashbyhq.com/scorewarrior) — RU, борд, ▂▄▆, свежие, релокация, en
@@ -1001,12 +998,12 @@
 - [SportSpired Games](https://www.sportspired.com/#jobs-ancor) — RU
 - [Stillfront](https://stillfrontgroup.teamtailor.com/) — борд
 - [Sunday](https://jobs.ashbyhq.com/Sunday-GmbH) — борд
-- [Supercell](https://jobs.ashbyhq.com/supercell) — борд, ▂▄▆, свежие, релокация, en
+- [Supercell](https://supercell.com/en/careers/) — ▂▄▆, свежие, релокация, en
 - [Thoughtfish](https://www.thoughtfish.de/careers/)
 - [tinyBuild GAMES](https://www.tinybuild.com/jobs) — RU
 - [Tripledot](https://job-boards.greenhouse.io/tripledotstudios) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Ubisoft](https://www.ubisoft.com/en-us/company/careers/search) — борд
-- Unity Technologies
+- [Unity Technologies](https://unity.com/careers)
 - [VEOM Studio](https://veomstudio.com/career) — RU
 - [Vizor Games](https://vizor-games.com/jobs) — RU, борд
 - [VOLKA GAMES](https://volka.teamtailor.com/) — RU, борд
@@ -1020,7 +1017,7 @@
 - [Zynga](https://job-boards.greenhouse.io/zyngacareers) — борд
 - [Леста Игры](https://join.lesta.team/) — RU, борд, ru (пример на русском от 2026-12-21)
 
-### AI / LLM (127)
+### AI / LLM (125)
 
 - [105kz](https://105.kz/careers) — RU
 - [10Web](https://10web.bamboohr.com/careers) — RU, борд
@@ -1034,10 +1031,10 @@
 - [Axelera AI](https://jobs.ashbyhq.com/axelera) — борд, ▂▄▆, свежие, релокация, en
 - [Babylon Voice](https://wellfound.com/company/manan-ai/jobs) — RU
 - [Behavox](https://job-boards.greenhouse.io/behavox) — RU, борд, ▂▄▆, свежие, en
-- [Brask AI](https://www.linkedin.com/company/brask-ai/jobs/) — RU
-- [BuildBuild](https://www.linkedin.com/company/buildbuild-sarl/jobs/) — RU
+- [Brask AI (Rask AI)](https://www.linkedin.com/company/brask-ai/jobs/) — RU
+- [BuildBuild](https://www.buildbuild.io/careers) — RU
 - [Character.AI](https://jobs.ashbyhq.com/character) — борд
-- Claid.ai — RU
+- [Claid.ai](https://careers.letsenhance.io/) — RU
 - [Clera](https://jobs.ashbyhq.com/Clera) — борд, ▂▄▆, свежие, релокация, en
 - [Cohere](https://jobs.ashbyhq.com/cohere) — борд, ▂▄▆, свежие, релокация, en
 - [Conte.ai&Postoplan](https://www.linkedin.com/company/conte-ai/jobs/) — RU
@@ -1053,17 +1050,16 @@
 - [Electroneek](https://electroneek.com/careers/) — RU
 - [ElevenLabs](https://jobs.ashbyhq.com/elevenlabs) — борд, ▂▄▆, свежие, en
 - [ENDGAME](https://jobs.ashbyhq.com/endgame) — RU, борд
-- [Everseen](https://jobs.lever.co/everseen) — борд, ▂▄▆, свежие, en
+- [Everseen](https://jobs.eu.lever.co/everseen) — борд, ▂▄▆, свежие, en
 - [Evolwe AI](https://evolwe.ai/join-the-team/) — RU
 - [Ex-human](https://www.linkedin.com/company/ex-human/jobs/) — RU
 - [Exactly.аi](https://exactly.ai/career) — RU
 - [Field Materials](https://jobs.ashbyhq.com/fieldmaterials) — RU, борд, ▂, en
-- [Fjor](https://fjor.notion.site/Formula-Fjor-Health-Job-Board-8935637ca0d7428abe8f6364f8fdd9db) — RU
 - [Gestures Inc](https://www.linkedin.com/company/gestures-space/jobs/) — RU
 - Glam AI — RU
 - [Glanit](https://glanit.by/careers) — RU
 - [Haut.AI](https://jobs.ashbyhq.com/haut-ai) — RU, борд, ▂, en
-- [HerculesAI](https://www.hercules.ai/careers) — RU
+- [HerculesAI (ex Zero Systems)](https://www.hercules.ai/careers) — RU
 - [Higgsfield AI](https://jobs.ashbyhq.com/higgsfieldai) — RU, борд, ▂▄▆, свежие, релокация, en
 - [House of Pitch](https://www.linkedin.com/company/house-of-pitch/jobs/) — RU
 - [HumanSignal (ex
@@ -1077,7 +1073,7 @@
 - [Jasper](https://apply.workable.com/jasper/) — борд
 - [Kazdream](https://kazdream.kz/careers) — RU
 - [Kiefer](https://jobs.ashbyhq.com/kiefer) — борд, ▂▄, релокация, en
-- [Krisp](https://krisp.ai/careers/#job_listings https://staff.am/en/company/krisp) — RU
+- [Krisp](https://krisp.ai/careers/) — RU
 - [Linguix.com](https://www.linkedin.com/company/textly/jobs/) — RU
 - [Luminai](https://jobs.ashbyhq.com/luminai) — RU, борд, ▂, релокация, en
 - [Lunchclub](https://wellfound.com/company/lunchclub/jobs) — RU
@@ -1085,7 +1081,7 @@
 - [Mento.vc](https://viridian-collar-8bf.notion.site/3195d4dc732f80bfba7ccd334200160e) — RU
 - [Mimica](https://jobs.ashbyhq.com/mimica) — борд, ▂▄, свежие, en
 - [Minders Studio](https://orwelll.notion.site/Remote-Senior-Account-Executive-Minders-vc-33bb785ea4d580f1b5cdc2e2f2bbdc1c) — RU
-- Mistral AI
+- [Mistral AI](https://jobs.ashbyhq.com/mistral.ai) — борд
 - [Mitek](https://jobs.lever.co/miteksystems-2) — RU, борд, ▂▄▆, свежие, en
 - [Monolith](https://www.linkedin.com/company/ai-monolith/jobs/) — RU
 - [Narrative BI](https://narrativebi.notion.site/Work-at-Narrative-BI-2724d8946b7c4835916446cb57263117) — RU
@@ -1098,37 +1094,36 @@
 - [Ollama](https://jobs.ashbyhq.com/ollama) — борд, ▂▄, свежие, en
 - [OpenAI](https://jobs.ashbyhq.com/openai) — борд, ▂▄▆, свежие, релокация, en
 - [Optic](https://www.linkedin.com/company/optic-inc/jobs/) — RU
-- [People AI](https://jobs.lever.co/people-ai) — RU, борд, ▂, en
+- [People AI](https://www.backstory.ai/about-us/careers) — RU, ▂, en
 - [Perplexity](https://jobs.ashbyhq.com/perplexity) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Photoroom](https://jobs.ashbyhq.com/photoroom) — борд
-- [PicsArt](https://job-boards.greenhouse.io/picsart) — RU, борд
+- [PicsArt](https://picsart.com/careers/) — RU
 - [Placy](https://www.linkedin.com/company/placy-ai/people/) — RU
 - [Plumerai](https://jobs.ashbyhq.com/plumerai) — борд, ▂▄, свежие, релокация, en
 - [Podcastle](https://podcastle.ai/careers) — RU
-- [Prisma Labs](https://prismalabs.notion.site/Careers-at-Prisma-Labs-eb709e36aba8405c8c189fad1c226389) — RU
+- [Prisma Labs](https://prisma-ai.com/career) — RU
 - [Provectus](https://jobs.lever.co/provectus) — RU, борд, ▂▄▆, свежие, en
 - [Pygmalion AI](https://www.linkedin.com/company/pygmalion-ai/jobs/) — RU
 - [Quantori](https://career.quantori.com/) — RU, ▂, en
 - [Raised](https://meetraised.notion.site/Recruiter-Recruiter-analyst-sourcer-2c5543d77a4280bf8288d1e724d1f690) — RU
-- [Rask AI](https://brask.notion.site/HR-Admin-People-Ops-Specialist-31636b54bdcf45fd8a6d5f8cb7f1aed8) — RU
 - [Realiste](https://realiste.global/tpost/oe6tu514t1-vacancy-internal-pr-team-lead) — RU
 - [Realytics](https://www.linkedin.com/company/askrealytics/jobs/) — RU
 - [Recraft](https://jobs.ashbyhq.com/recraft) — RU, борд, ▂, релокация, en
 - [Redpine](https://jobs.ashbyhq.com/redpine) — борд, ▂▄▆, en
-- Reface — RU
+- [Reface](https://jobs.dou.ua/companies/reface/vacancies/) — RU
 - [Remanence](https://jobs.ashbyhq.com/remanence) — борд, ▂▄, свежие, релокация, en
-- [Remedy Logic](https://spb.hh.ru/employer/5342882?hhtmFrom=vacancy) — RU
+- [Remedy Logic](https://remedylogic.com/careers) — RU
 - [Renderforest](https://www.renderforest.com/careers) — RU
-- [Replika](https://www.ycombinator.com/companies/replika/jobs) — RU
-- Respeecher — RU
-- [Runway](https://jobs.ashbyhq.com/runway) — борд, ▂, en
+- [Replika](https://careers.replika.com/) — RU
+- [Respeecher](https://www.respeecher.com/careers) — RU
+- [Runway](https://jobs.ashbyhq.com/runway-ml) — борд
 - [Sally – AI Sales Representative](https://sally-saas.notion.site/B2B-outbound-lead-generation-via-Email-LinkedIn-c4483bc1645d49cea921daf19a883fb3) — RU
-- Sanas — RU
+- [Sanas](https://ats.rippling.com/sanas/jobs) — RU, борд
 - [Saola](https://joinsaola.notion.site/HR-Manager-Recruiter-AI-Saola-21d3f35a906c4d15b57c8a36be332331) — RU
 - SavantChat — RU
 - SegmentStream — RU
 - Sensemitter — RU
-- Simple — RU
+- [Simple](https://jobs.simple.life/jobs) — RU
 - [Smartcat](https://www.smartcat.com/career/) — RU
 - [SPARKLO](https://www.sparklo.com/company#Vacancies) — RU
 - [Speechify](https://job-boards.greenhouse.io/speechify) — борд, ▂, en
@@ -1136,10 +1131,10 @@
 - [Spiry](https://amusing-share-49e.notion.site/Content-Manager-SMM-Copywriter-English-C1-2c49fed73ebb80e7b753f9af29513951) — RU
 - [SuperAnnotate](https://jobs.lever.co/superannotate) — RU, борд, ▂, en
 - [Synthesia](https://jobs.ashbyhq.com/synthesia) — борд, ▂▄▆, свежие, en
-- [Synthesized](https://www.synthesized.io/careers) — RU
+- [Synthesized](https://synthesized.teamtailor.com/) — RU, борд
 - [Tabula](https://www.linkedin.com/company/tabula-io/jobs/) — RU
 - [telli](https://jobs.ashbyhq.com/telli) — борд, ▂▄▆, свежие, релокация, en
-- [Unimatch AI](https://www.linkedin.com/company/unimatch-ai/jobs/) — RU
+- [Unimatch AI](https://unimatch.ai/careers) — RU
 - [Unleashing AI](https://www.linkedin.com/company/unleashingai/jobs/) — RU
 - [Vektor AI](https://vektor-ai.notion.site/Vektor-AI-Careers-549753aef2dd44d3911e9c6be2911106) — RU
 - [Veryfi](https://www.ycombinator.com/companies/veryfi-inc/jobs) — RU
@@ -1151,7 +1146,7 @@
 - [Zencoder](https://job-boards.greenhouse.io/zencoder) — RU, борд, ▂, en
 - [ZenPulsar](https://www.linkedin.com/company/zenpulsar/jobs/) — RU
 
-### B2B SaaS (75)
+### B2B SaaS (74)
 
 - [ABBYY](https://job-boards.greenhouse.io/abbyy) — RU, борд, ▂▄▆, en
 - [Acumatica](https://jobs.smartrecruiters.com/Acumatica) — RU, борд
@@ -1160,66 +1155,65 @@
 - [Apaleo](https://job-boards.greenhouse.io/apaleo) — борд, ▂▄, свежие, en
 - [Asana](https://job-boards.greenhouse.io/asana) — борд, ▂▄▆, свежие, en
 - [Attio](https://jobs.ashbyhq.com/attio) — борд, ▂▄▆, свежие, en
-- Automattic
-- Basecamp
+- [Automattic](https://automattic.com/work-with-us/jobs/)
+- [Basecamp](https://37signals.com/jobs)
 - Bitrix24 — RU
 - [Calendly](https://job-boards.greenhouse.io/calendly) — борд, ▂▄, свежие, en
-- Canva
+- [Canva](https://careers.smartrecruiters.com/Canva) — борд
 - [Celonis](https://job-boards.greenhouse.io/celonis) — борд, ▂▄▆, свежие, релокация, en
-- [Chatfuel](https://careers.chatfuel.com/) — RU
+- Chatfuel — RU
 - [ClickUp](https://jobs.ashbyhq.com/clickup) — борд, ▂▄▆, свежие, релокация, en
 - [CodeSignal](https://jobs.gem.com/codesignal/) — RU
 - [Contentful](https://job-boards.greenhouse.io/contentful) — борд, ▂▄, en
 - [Contentsquare](https://jobs.lever.co/contentsquare) — борд, ▂▄▆, свежие, en
 - [Decagon](https://jobs.ashbyhq.com/decagon) — борд, ▂▄▆, свежие, en
-- Deel
+- [Deel](https://www.deel.com/careers/)
 - [Documentolog](https://documentolog.com/en/vacancies) — RU
-- Doist
-- Factorial
+- [Doist](https://www.todoist.com/careers)
+- [Factorial](https://careers.factorial.com/)
 - [Fibery](https://fibery.io/blog/we-are-hiring/) — RU
 - [Figma](https://job-boards.greenhouse.io/figma) — борд, ▂▄▆, свежие, en
-- Framer
-- Front
-- Glean
+- [Framer](https://www.framer.com/careers/)
+- [Front](https://jobs.ashbyhq.com/frontcareers) — борд
+- [Glean](https://job-boards.greenhouse.io/gleanwork) — борд
 - [Gurtam](https://gurtam.com/career) — RU, борд
 - [Gusto](https://job-boards.greenhouse.io/gusto) — борд, ▂▄▆, свежие, en
 - [Harvey AI](https://jobs.ashbyhq.com/harvey) — борд, ▂▄▆, свежие, релокация, en
 - [Hexact](https://hexact.io/careers/) — RU
 - [Intercom](https://job-boards.greenhouse.io/intercom) — борд, ▂▄▆, свежие, релокация, en
-- InVision
 - [Knowledge Space](https://im.systems/about/career/) — RU
-- Kommo — RU
+- [Kommo](https://apply.workable.com/kommo/) — RU, борд
 - [Linear](https://jobs.ashbyhq.com/linear) — борд, ▂▄▆, свежие, en
-- Loom
+- [Loom](https://www.atlassian.com/company/careers/all-jobs)
 - [Make](https://job-boards.greenhouse.io/make) — борд, ▂▄▆, en
-- [Miro](https://jobs.ashbyhq.com/miro) — RU, борд, ▂▄, свежие, en
-- Monday.com
+- [Miro (InVision)](https://job-boards.greenhouse.io/realtimeboardglobal) — RU, борд, ▂▄, свежие, en
+- [Monday.com](https://jobs.ashbyhq.com/monday.com) — борд
 - [Motive](https://job-boards.greenhouse.io/motive) — борд, ▂▄, en
 - NAKIVO — RU
 - [NavVis](https://job-boards.eu.greenhouse.io/navvis) — борд, ▂▄▆, свежие, релокация, en
 - [Netcracker](https://job-boards.greenhouse.io/netcracker) — RU, борд, ▂▄, en
 - [Notion](https://jobs.ashbyhq.com/notion) — борд, ▂▄▆, свежие, релокация, en
 - [Odoo](https://www.odoo.com/jobs) — борд, ▂▄▆, релокация, en
-- OutSystems
-- [PandaDoc](https://job-boards.greenhouse.io/pandadoc) — RU, борд, ▂▄, свежие, en
+- [OutSystems](https://www.outsystems.com/careers)
+- [PandaDoc](https://jobs.ashbyhq.com/pandadoc) — RU, борд, ▂▄, свежие, en
 - [Paychex](https://careers.paychex.com) — борд
-- [Personio](https://www.personio.com/about-personio/careers/) — RU
+- [Personio](https://personio.jobs.personio.com/) — RU, борд
 - [Project44](https://job-boards.greenhouse.io/project44) — борд, ▂▄, en
-- [Remote.com](https://job-boards.greenhouse.io/remote) — борд, ▂, en
+- [Remote.com](https://remote.com/openings) — ▂, en
 - [Reply.io](https://jobs.lever.co/reply) — RU, борд, ▂▄▆, свежие, en
-- RingCentral
-- Rippling
+- [RingCentral](https://www.ringcentral.com/company/careers)
+- [Rippling](https://www.rippling.com/careers/open-roles)
 - [Samsara](https://job-boards.greenhouse.io/samsara) — борд, ▂▄▆, свежие, релокация, en
 - [Scale AI](https://job-boards.greenhouse.io/scaleai) — борд, ▂▄▆, свежие, релокация, en
 - [ServiceTitan](https://jobs.ashbyhq.com/servicetitan) — RU, борд, ▂▄▆, свежие, en
 - [Sierra AI](https://jobs.ashbyhq.com/sierra) — борд, ▂▄▆, свежие, en
-- Talkdesk
+- [Talkdesk](https://careers.talkdesk.com/)
 - [Teamdash](https://www.linkedin.com/company/teamdash-software/jobs/) — релокация, en
-- Toggl
+- [Toggl](https://toggl.com/jobs)
 - [Typeform](https://job-boards.greenhouse.io/typeform) — борд, ▂, en
-- Unbabel
+- [Unbabel](https://www.transperfect.com/careers/)
 - [Veeam](https://careers.veeam.com/vacancies) — RU, ▂▄, en
-- [Webflow](https://job-boards.greenhouse.io/webflow) — RU, борд
+- [Webflow](https://jobs.ashbyhq.com/webflow) — RU, борд
 - [WorkFusion](https://workfusion.bamboohr.com/careers) — RU, борд
 - [Wrike](https://job-boards.greenhouse.io/wrike) — RU, борд, ▂▄▆, свежие, en
 - [Writer](https://jobs.ashbyhq.com/writer) — борд, ▂▄▆, свежие, en
@@ -1249,50 +1243,51 @@
 - [Uztelecom](https://uztelecom.uz/ru/vakansii/) — ru (пример на русском от 2026-12-27)
 - [Workday](https://workday.wd5.myworkdayjobs.com/Workday) — борд
 
-### Аутсорс / аутстафф (28)
+### Аутсорс / аутстафф (29)
 
 - a1qa — RU
 - [Altoros](https://www.linkedin.com/company/altoros-systems/jobs/) — RU
-- Amdaris
+- [Amdaris](https://amdaris.com/jobs/)
 - [ASTON](https://career.astondev.ru/) — RU
 - [Axenix](https://axenix.pro/career) — RU
 - [Bell Integrator](https://bellintegrator.ru/information/careers) — RU, борд, ru (пример на русском от 2026-12-21)
 - [BlueGrid.io](https://bluegrid.io/careers/) — борд
 - [Devoteam](https://careers.smartrecruiters.com/Devoteam) — борд, ▂▄▆, en
+- [EPAM Systems](https://careers.epam.com/en/jobs) — RU
 - [Grid Dynamics](https://careers.griddynamics.com/discover-openings) — RU
-- Holycode
+- [Holycode](https://www.holycode.com/careers/)
 - InDev Solutions
 - [Intellias](https://career.intellias.com/vacancies/) — борд, ▂▄▆, en
-- Intetics
+- [Intetics](https://apply.workable.com/intetics-2/) — борд
 - [IntexSoft](https://www.intexsoft.by/vacancies/) — RU
 - [ISsoft](https://issoft.by/vacancies/) — RU
-- [iTechArt (Vention)](https://www.itechart.com/careers/) — RU
 - [Itexus](https://itexus.com/careers/) — борд, ▂, en
 - [Levi9](https://www.levi9.com/careers/)
 - [Miratech](https://careers.smartrecruiters.com/Miratech1) — борд, ▂▄▆, релокация, en
 - [Notamedia](https://nota.media/career/) — RU
 - [Plus8Soft](https://plus8soft.com/careers/) — борд
 - [red_mad_robot](https://redmadrobot.ru/career) — RU
-- [SaM Solutions](https://www.linkedin.com/company/sam-solutions/jobs/) — RU
+- [SaM Solutions](https://sam-solutions.com/career/) — RU
 - [Smart IT](https://smart-it.by/#vacancies) — RU
 - [Softeq](https://www.softeq.com/careers) — RU
 - [Surf](https://career.surf.ru/) — RU
 - [Usetech](https://usetech.ru/career/) — RU, ru (пример на русском от 2026-12-21)
+- [Vention (ex iTechArt)](https://join.ventionteams.com/job-openings) — RU
 - [Zartis](https://jobs.lever.co/zartis) — борд, ▂, en
 
-### Прочее (268)
+### Прочее (250)
 
-- *instinctools — RU
+- [*instinctools](https://www.instinctools.eu/vacancies/) — RU
 - [3F Venture](https://www.linkedin.com/company/orbita-vc/jobs/) — RU
 - [AIBY](https://aiby.com/careers/jobs/) — RU, борд
 - [Akvelon](https://akvelon.com/careers/) — RU
 - [All3](https://www.linkedin.com/company/all3/jobs/) — RU
-- Allformance — RU
-- [Altegio](https://alteg.io/en/) — RU
+- [Allformance](https://allformance.com/jobs) — RU
+- [Altegio](https://altegio.peopleforce.io/careers) — RU
 - [Altium](https://careers.altium.com/ru/) — RU
-- Andersen — RU
+- [Andersen](https://people-andersenlab.com/vacancies) — RU
 - [Anymaster](https://mixed-porter-ecb.notion.site/Jobs-at-Anymaster-05c778cd95fa4132bbdc617d1c7802fe) — RU
-- Apoddo
+- [Apoddo](https://www.apoddo.com/careers)
 - [AppMagic](https://hh.ru/employer/2562833?hhtmFrom=vacancy) — RU
 - [Arrival](https://www.linkedin.com/company/arrival/jobs/) — RU
 - [Artec 3D](https://careers.artec3d.com/#positions) — RU
@@ -1301,18 +1296,16 @@
 - [Autodoc](https://career.autodoc.group/en/?careers_page=2) — RU
 - [Beamery](https://jobs.ashbyhq.com/beamery) — RU, борд, ▂▄▆, свежие, en
 - [Beau](https://www.ycombinator.com/companies/beau/jobs/) — RU
-- Belitsoft — RU
+- [Belitsoft](https://belitsoft.com/careers) — RU
 - [Between](https://www.linkedin.com/company/btwn-app/) — RU
 - [Binarly](https://www.linkedin.com/company/binarlyinc/jobs/) — RU
-- [Birch](https://birch-team.notion.site/Product-Marketing-Lead-28e3f04940a380f6bc7cf31b1121aaf9) — RU
-- [Bonrepublic](https://join.com/companies/bonrepublic) — RU
 - [Boomerangme](https://www.linkedin.com/company/boomerangme/jobs/) — RU
 - [Borzo](https://www.linkedin.com/company/borzodelivery/jobs/) — RU
 - [BrainRocket](https://www.brainrocket.com/career) — RU
+- [Bratte (ex Locals.org)](https://jobs.ashbyhq.com/bratte) — RU, борд, ▂▄, свежие, en
 - [Browsec](https://www.linkedin.com/company/browsec/jobs/) — RU
 - [BTS Digital](https://btsdigital.kz/kz/career) — RU
 - [Bumble](https://bumble.wd3.myworkdayjobs.com/Bumble_Careers) — RU
-- [Bïrch (ex Revealbot)](https://www.linkedin.com/company/birchbirch/jobs/) — RU
 - [C Teleport](https://careers.cteleport.com/jobs) — RU, борд, ▂▄, свежие, en
 - [Cabify](https://job-boards.greenhouse.io/cabify) — борд, ▂▄▆, свежие, en
 - [Cartwheel](https://www.linkedin.com/company/trycartwheel/jobs/) — RU
@@ -1323,79 +1316,71 @@
 - [Chattermill](https://jobs.ashbyhq.com/chattermill) — RU, борд
 - [Clay](https://apply.workable.com/clayglobal/) — RU, борд, ▂, en
 - Cloudaware — RU
-- [Cloudless](https://cloudless.dev/join.html) — RU
-- [Cloudless Labs](https://cloudless.dev/join.html) — RU
 - [Coherent Solutions](https://job-boards.greenhouse.io/coherentsolutions) — RU, борд, ▂▄▆, свежие, en
 - [Colife](https://www.linkedin.com/company/colifeglobal/jobs/) — RU
-- [Cooper Pet Care](https://justrussel.recruitee.com) — RU, борд, ▂▄, en
 - [Crypton Studio](https://www.linkedin.com/company/cryptonstudio/jobs/) — RU
-- [Crystal Blockchain](https://www.linkedin.com/company/crystalintelligence/jobs/) — RU
+- [Crystal Blockchain](https://crystalintelligence.teamtailor.com/) — RU, борд
 - [CURVES](https://curves.notion.site/Digital-Project-Manager-CURVES-a0c8934b8b804665866361fc6738cbca) — RU
 - [Data Driven Lab](https://ddl.com/#vacancies) — RU
 - [Data Never Lies](https://www.linkedin.com/company/dataneverlies/jobs/) — RU
 - [Datafold](https://jobs.ashbyhq.com/datafold) — RU, борд, ▂▄, свежие, en
 - [DataGrid Solutions](https://www.datagrid.com/careers) — RU
 - [DBeaver](https://job-boards.greenhouse.io/dbeaver) — RU, борд, ▂▄, en
-- [Dbrain](https://jobs.dbrain.io/) — RU
-- Depositphotos — RU
+- Dbrain — RU
+- [Depositphotos](https://depositphotos.com/careers.html) — RU
 - [DialLink](https://inperium.com/careers) — RU
-- [Dodobrands](https://dodobrands.io/ru/) — RU
+- [Dodobrands](https://dodoteam.ru/vacancies) — RU
 - [Doge Flat](https://spb.hh.ru/employer/10746320) — RU
 - [DoubleCloud](https://www.linkedin.com/company/doublecloudplatform/jobs/) — RU
 - [Dubformer](https://www.linkedin.com/company/dubformer/jobs/) — RU
 - [Dwelly](https://job-boards.greenhouse.io/dwelly) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Ecoplatform](https://azure-protest-54e.notion.site/Ecoplatform-Job-Board-752512919da24a6cb0669e12caf2004f) — RU
-- [Edge DB](https://www.edgedb.com/careers) — RU
 - [eesee.io](https://www.linkedin.com/company/eesee-io/jobs/) — RU
-- Effective Soft — RU
+- [Effective Soft](https://www.effectivesoft.com/careers.html) — RU
 - [Elementaree](https://www.linkedin.com/company/elementaree/jobs/) — RU
-- Elinext — RU
-- [Elly Analytics](https://ellyanalytics.notion.site/Power-BI-Analyst-9bec682776cf47d3bb91537016427a2f) — RU
+- [Elinext](https://www.elinext.com/careers/) — RU
 - [Embacy](https://www.embacy.io/career) — RU
 - [EMEX](https://www.linkedin.com/company/emexsoftware/jobs/) — RU
-- [Ennabl](https://ennabl.notion.site/Data-Analyst-Middle-Senior-1374bbb796888067a3bbeecf753e6d17) — RU
+- [Ennabl](https://ennabl.ai/careers) — RU
 - [Enty.io](https://www.linkedin.com/company/entyio/jobs/) — RU
-- EPAM Systems — RU
 - [Epic Web3](https://www.linkedin.com/company/epicweb3/jobs/) — RU
 - [European Dynamics](https://apply.workable.com/european-dynamics/) — борд, ▂▄▆, свежие, en
 - [Everhour](https://www.linkedin.com/company/everhour/jobs/) — RU
 - [Evil Martians](https://evilmartians.com/careers) — RU
-- Evrone — RU
-- Exadel — RU
+- [Evrone](https://jobs.evrone.com/) — RU
+- [Exadel](https://exadel.com/careers/work-with-us) — RU
 - [FaceApp](https://www.faceapp.com/careers/) — RU, ▂, релокация, en
 - [Find My Kids](https://www.linkedin.com/company/findmykids/jobs/) — RU
 - [Fireart Studio](https://fireart.studio/careers/#vacancies) — RU, ▂▄, en
-- First Line Software — RU
+- [First Line Software](https://careers.firstlinesoftware.com/) — RU
 - [Flexport](https://job-boards.greenhouse.io/flexport) — борд, ▂▄▆, свежие, релокация, en
 - [Flipper Devices](https://flipperdevices.com/jobs) — RU
 - [Flowwow](https://www.linkedin.com/company/flowwow/jobs/) — RU
-- [Fluence Cloud](https://cloudless.dev/join.html) — RU
-- [Fluence Labs](https://cloudless.dev/join.html) — RU
 - [Formlabs](https://job-boards.greenhouse.io/formlabs) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Fortis](https://careers.skailer.com/fortis) — RU
 - [FunCorp](https://funcorp.dev/?unit=ifunny#vacancies) — RU, ▂, en
 - [Fundraise Up](https://hh.ru/employer/3463642?hhtmFrom=vacancy) — RU
-- Fuse Energy
+- [Fuse Energy](https://apply.workable.com/fuseenergy/) — борд
 - [Garage IT](https://gara.ge/careers/) — RU
 - [Geex Arts](https://geexarts.notion.site/Careers-9f236198489c4bee9291875b7116c383) — RU
-- [Gel](https://www.edgedb.com/careers) — RU
 - [Genestack](https://genestack-ltd.breezy.hr) — RU, борд, ▂, en
 - [Gero](https://gero.ai/about#careers) — RU
-- Gitmax
+- [Gitmax](https://gitmax.com/career)
 - [Globbing](https://edu.globbing.com/careers#rec552065764) — RU
-- Godel Technologies — RU
-- [Gracia AI](https://graciavr.notion.site/PR-Marketing-Manager-28e5d873688f80698adce0cec0b48b5b) — RU
+- [Godel Technologies](https://careers.godeltech.com/) — RU
+- [Gracia AI](https://gracia.ai/careers) — RU
 - Gradient — RU
 - [Green Growth](https://www.linkedin.com/company/green-growth-tech/jobs/) — RU
 - [Gridwise](https://jobs.ashbyhq.com/gridwise) — борд, ▂▄, en
-- [Grintern](https://grintern-talent.freshteam.com/jobs/) — RU
+- Grintern — RU
 - [Handl.ai](https://www.linkedin.com/company/handlai/jobs/) — RU
 - [Hire5.co](https://jobs.hire5.co/jobs) — RU, борд, ▂, en
 - [HomeBuddy](https://www.homebuddy.com/careers) — RU
 - [HOOLOOVOO](https://apply.workable.com/hooloovoo/) — борд, ▂, en
+- [HRworks Austria (ex Bonrepublic)](https://join.com/companies/bonrepublic) — RU
 - [Humanoid AI](https://jobs.ashbyhq.com/humanoid) — RU, борд, ▂▄▆, свежие, en
 - [HUMANS](https://www.linkedin.com/company/humanswork/jobs/) — RU
-- IBA Group — RU
+- [IBA Group](https://careers.ibagroupit.com) — RU
 - Idealista
 - [iDWELL](https://www.idwell.com/career) — RU
 - iFarm — RU
@@ -1403,28 +1388,27 @@
 - [Improvado](https://improvado.io/company/jobs#one-scroll) — RU
 - [inDrive](https://indrive.com/en/career/) — RU
 - [Infomediji](https://infomediji.com/careers/) — RU
-- [Innowise](https://www.linkedin.com/company/innowise-group/jobs/) — RU
+- [Innowise](https://innowise.com/careers/) — RU
 - [Insense](https://www.linkedin.com/company/insense.pro/jobs/) — RU
 - [Instories](https://hh.ru/employer/4069546?hhtmFrom=vacancy) — RU
-- Inument
+- [Inument](https://inument.com/careers/)
 - [InvestEngine](https://careers.investengine.com/) — RU
-- Itransition — RU
+- [Itransition](https://www.itransition.com/careers/vacancies) — RU
 - [JET](https://razdvatri.notion.site/Senior-Android-29c4a1a5464b80bab191f0d35286dfbd) — RU
-- [Jet Admin](https://www.employbl.com/companies/Jet-Admin/jobs) — RU
+- [Jet Admin](https://jetadmin.notion.site/Join-one-of-the-fastest-growing-No-code-companies-b2a4650246614d95adc6c5fe9b1a99b5) — RU
 - [Jetdocs](https://www.linkedin.com/company/jetdocs/jobs/) — RU
 - [JettyCloud](https://www.jettycloud.com/vacancies) — RU, ▂, en
+- [Just Russel (ex Cooper Pet Care)](https://justrussel.recruitee.com) — RU, борд, ▂▄, en
 - [KateMedia](https://www.linkedin.com/company/katemedia/about/) — RU
 - [Kewazo](https://www.kewazo.com/company#career) — RU
 - [KEYGO](https://www.linkedin.com/company/keygolimited/jobs/) — RU
 - [Larixon Сlassifieds](https://careers.skailer.com/lc-hq) — RU
 - [LeverX](https://career.leverx.com/vacancies) — RU
 - [LF.Group](https://www.linkedin.com/company/lfgtool/jobs/) — RU
-- [Liepa Limited](https://liepa.ltd/) — RU
-- Lightpoint Global — RU
-- [Lightspeed](https://www.lightspeedhq.com/careers/openings/) — борд, ▂▄, en
+- Liepa Limited — RU
+- [Lightpoint Global](https://careers.lightpointglobal.com/) — RU
 - Linked Helper — RU
-- [Locals.org](https://jobs.ashbyhq.com/bratte) — RU, борд, ▂▄, свежие, en
-- [Lovi](https://www.linkedin.com/company/lovi-care/jobs/) — RU
+- [Lovi](https://lovi.care/careers) — RU
 - [Lyft](https://job-boards.greenhouse.io/lyft) — борд, ▂▄▆, свежие, en
 - [Machinet.net](https://www.linkedin.com/company/machinet-net/jobs/) — RU
 - [Mad Curve](https://www.linkedin.com/company/mad-curve/jobs/) — RU
@@ -1433,7 +1417,6 @@
 - [Marine Digital](https://wellfound.com/company/marine-digital/jobs) — RU
 - [Mayflower](https://mayflower.work/vacancies) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Mellow](https://jobs.friend.work/mellow/) — RU
-- [Meracux](https://mercaux.com/careers.html) — RU
 - [Mighty Buildings](https://www.mightybuildings.com/careers#joblist) — RU
 - [MigRun](https://www.migrun.tech/jobs) — RU
 - [Mirror](https://paragraphxyz.notion.site/Mirror-Paragraph-are-Hiring-12821a9b6c0d80fdb5cecf0c1a7c4df9) — RU
@@ -1442,23 +1425,22 @@
 - [Movchan’s Group](https://www.linkedin.com/company/movchan-s-group/jobs/) — RU
 - [NeuraLoom](https://www.linkedin.com/company/neuraloom/jobs/) — RU
 - [Nexign](https://job.nexign.com/jobs) — RU, ru (пример на русском от 2026-12-21)
-- [NGINX](https://ffive.wd5.myworkdayjobs.com/f5jobs) — RU
 - [Nil Foundation](https://nil.foundation/careers/) — RU
 - [not8](https://www.linkedin.com/company/not8/jobs/) — RU
 - [Nuanu](https://nuanu.notion.site/Nuanu-is-Hiring-d981d76df05549aca435fa6149743266) — RU
-- [OCSiAl Group](https://www.linkedin.com/company/ocsial-group/jobs/) — RU
-- [OLX](https://jobs.lever.co/olx) — RU, борд, ▂▄▆, свежие, релокация, en
+- [OCSiAl Group](https://ocsial.com/careers/) — RU
 - [Onde](https://onde.app/careers) — RU
 - [OpenCover](https://opencover.notion.site/Backend-Blockchain-Engineer-1d1d42a29d2080ed8c2bca2956872e60) — RU
 - [Orion Innovation](https://job-boards.greenhouse.io/orioninnovation) — RU, борд, ▂▄▆, свежие, релокация, en
 - Overhood — RU
 - Oxagile — RU
 - [Pagoda (ex NEAR Protocol)](https://careers.near.org/jobs) — RU
-- [Parsimonia FZ](http://parsimonia.tech/#rec548047983) — RU
+- Parsimonia FZ — RU
 - [PitchMe.co](https://www.linkedin.com/company/pitchmeco/jobs/) — RU
 - [Pixel Point](https://www.linkedin.com/company/pixel-point-inc./jobs/) — RU
 - [Pixellu](https://www.linkedin.com/company/pixellu/jobs/) — RU
 - [Planner 5D](https://jobs.lever.co/planner5d) — RU, борд, ▂, en
+- [Plurio (ex Elly Analytics)](https://www.plurio.ai/careers) — RU
 - [Polymedia](https://www.polymedia.ru/o-kompanii/rabota-v-kompanii/) — RU, борд, ru (пример на русском от 2026-12-21)
 - [Prequel](https://www.ycombinator.com/companies/prequel/jobs) — RU
 - [Prodly](https://job-boards.greenhouse.io/prodlyjobs) — RU, борд
@@ -1466,34 +1448,33 @@
 - [Pure](https://jobs.ashbyhq.com/pure-app) — RU, борд
 - [Qase](https://wellfound.com/company/qase-1/jobs) — RU
 - [QIC digital hub](https://www.qic.digital/careers) — RU
-- [Qonversion](https://angel.co/company/qonversion/jobs) — RU
+- [Qonversion](https://qonversion.io/jobs) — RU
 - [QuickNode](https://jobs.ashbyhq.com/quicknode) — RU, борд, ▂▄, свежие, en
-- Qulix Systems — RU
+- [Qulix Systems](https://www.qulix.com/career/) — RU
 - [Raft](https://job-boards.greenhouse.io/raft) — борд, ▂▄▆, свежие, релокация, en
 - Rarible — RU
 - [Raya](https://jobs.lever.co/raya) — борд, ▂▄, свежие, en
-- Readdle — RU
+- [Readdle](https://readdle.com/careers) — RU
 - [Readymag](https://readymag.com/careers) — RU
 - [RED](https://www.linkedin.com/company/red-worldwide/jobs/) — RU
 - [Relogate](https://alpine-scene-4c1.notion.site/Relogate-585a28e60d3142468a53e12aa47d917b) — RU
-- [Remofirst](https://www.linkedin.com/company/remofirst/jobs/) — RU
+- [Remofirst](https://apply.workable.com/remofirst/) — RU, борд
 - [Restream](https://jobs.ashbyhq.com/restream) — RU, борд, ▂, en
-- Revealbot — RU
 - [Rhino](https://www.linkedin.com/company/vamosrhino/jobs/) — RU
 - [Right Balance](https://rightbalance.io/join) — RU
 - [Rivian](https://careers.rivian.com) — борд
 - [Ruby Labs](https://jobs.ashbyhq.com/ruby-labs) — RU, борд, ▂▄▆, свежие, en
-- ScienceSoft — RU
+- [ScienceSoft](https://www.scnsoft.com/about/careers) — RU
 - [SIDESTREAM](https://join.com/companies/sidestream) — RU
 - [Sila Nanotechnologies](https://job-boards.greenhouse.io/silananotechnologies) — RU, борд, ▂▄▆, свежие, релокация, en
 - [Siren Group](https://www.sirenltd.com/careers/) — RU, ▂, en
 - [Skipp](https://www.skipp.dev/talent) — RU
-- Skylum — RU
+- [Skylum](https://skylum.com/careers) — RU
 - SlideSpiel — RU
-- [Social Discovery Group](https://social-discovery-ventures.breezy.hr) — RU, борд
+- [Social Discovery Group](https://sdg.teamtailor.com/) — RU, борд
 - SODA.Auto — RU
 - [Softr](https://www.softr.io/jobs) — RU
-- SoftTeco — RU
+- [SoftTeco](https://softteco.com/current-job-openings) — RU
 - Solvify
 - [SpatialChat](https://www.linkedin.com/company/spatialchat/jobs/) — RU
 - [Spines.com](https://spines.com/career/) — RU
@@ -1502,24 +1483,22 @@
 - [Superdao](https://jobs.superdao.co/) — RU
 - [Synder](https://synder.bamboohr.com/careers) — RU, борд
 - [Talentway](https://www.linkedin.com/company/talentwayio/jobs/) — RU
-- [Tango](https://jobs.ashbyhq.com/tango) — борд, ▂, en
+- [Tango](https://www.comeet.com/jobs/tango/B7.007) — борд, ▂, en
 - [TappAds](https://tappads.notion.site/Business-Development-Manager-135129a503c1801ab50dcab9bed4d65e) — RU
 - [Tele2 / ALTEL Казахстан](https://job.tele2.kz/)
 - [Telegram](https://telegram.org/jobs) — RU
-- [Teleperformance](https://www.linkedin.com/company/teleperformance2030/jobs/) — RU
+- [Teleperformance](https://www.tp.com/en-us/careers/job-opportunities/) — RU
 - [Tempo Software](https://jobs.ashbyhq.com/tempo-io) — RU, борд, ▂▄, свежие, en
 - [The Soul Publishing](https://www.jointhesoul.com/jobs/) — RU, ▂, en
 - [Tiggy](https://www.linkedin.com/company/gotiggy/jobs/) — RU
 - [Toldy](https://www.linkedin.com/company/toldy-io/jobs/) — RU
 - [Tomi.ai](https://tomi.ai/careers/) — RU
 - [TraceAir](https://careers.traceair.net/) — RU
-- [Tripsider](https://ytme.atlassian.net/wiki/spaces/TM/overview) — RU
-- Turo
-- Uber
+- [Turo](https://turo.com/us/en/careers)
+- [Uber](https://jobs.uber.com/en/)
 - [UCRAFT](https://www.linkedin.com/company/ucraft/jobs/) — RU
 - [Universal Hydrogen](https://www.linkedin.com/company/uh2/jobs/) — RU
 - [Valiotti Analytics](https://valiotti.com/open-roles/) — RU
-- Vention — RU
 - [Victa](https://www.linkedin.com/company/victa-fitness-adventure/) — RU
 - [VisaRight](https://wellfound.com/company/visaright/jobs) — RU
 - [VIVA](https://vivaarmenia.spark.work/career/jobs?lang=en) — RU
@@ -1527,26 +1506,24 @@
 - [Voyagu](https://voyagu.breezy.hr) — RU, борд, ▂▄, свежие, en
 - [WayRay](https://wayray.com/culture/#jobs) — RU
 - [Wayvee](https://www.linkedin.com/company/wayvee/jobs/) — RU
-- [Web Design Sun](https://www.linkedin.com/company/web-design-sun/jobs/) — RU
+- [Web Design Sun](https://webdesignsun.com/careers) — RU
 - [WeLoveNoCode](https://welovenocode.notion.site/Open-Positions-in-Welovenocode-public-4aaf2271b6404be39a92893ccdc58b0d) — RU
 - [Wheely](https://job-boards.greenhouse.io/wheely) — RU, борд, ▂▄▆, свежие, релокация, en
-- [Whizz](https://www.linkedin.com/company/getwhizz/jobs/) — RU
+- [Whizz](https://www.getwhizz.com/careers) — RU
 - [Whoosh](https://whoosh.bike/job/en) — RU
 - [WindyApp](https://www.linkedin.com/company/windyapp/jobs/) — RU
 - [Wisebits](https://wisebits.com/vacancies) — RU, борд, ▂▄▆, релокация, en
 - [Workclass](https://www.linkedin.com/company/workclass/jobs/) — RU
-- [WOTS](https://www.wots-tr.com/) — RU
+- WOTS — RU
 - [Yango](https://yango.com/career) — RU, борд
 - [Yoffix](https://join.com/companies/yoffix) — RU
 - Yofy
-- YoloPrice — RU
-- [YouTravel.me](https://ytme.atlassian.net/wiki/spaces/TM/overview?homepageId=1142587551) — RU
+- [YoloPrice](https://yoloprice.com/career) — RU
 - [Zarta](https://www.linkedin.com/company/zarta/jobs/) — RU
-- [Zero](https://zerosystems.com/about/careers/) — RU
 - [ZERO10](https://zero10.notion.site/ZERO10-JOBS-01b95b15ea114748a4e40fe87b767cb2) — RU
 - [ZeroAvia](https://apply.workable.com/zeroavia/) — RU, борд, ▂, релокация, en
 - [Zesty](https://zesty.co/careers/) — RU
-- [ZINIT](https://www.linkedin.com/company/zinit/jobs/) — RU
+- [ZINIT](https://zinit.com/careers) — RU
 - [АСКОН](https://ascon.ru/team/) — RU
 - [СДЭК](https://rabota.cdek.ru/digital) — RU, ru (пример на русском от 2026-12-21)
 - [Стрим Лабс](https://www.streamlabs.ru/vacancies/) — RU, борд, ru (пример на русском от 2026-12-21)
